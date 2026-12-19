@@ -1,0 +1,744 @@
+{
+  "updatedAt": "2026-12-19T18:24:26+09:00",
+  "date": "2026-12-19",
+  "charts": {
+    "ytm_kr": {
+      "label": "YT Music 한국 Top 30",
+      "updated": "2026-12-19",
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "fLVljxUkolM",
+          "artist": "MEOMURU",
+          "title": "꿈꾸던 어른이 되었나요?",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:31"
+        },
+        {
+          "rank": 2,
+          "id": "0hzYOtdtBsc",
+          "artist": "베스티",
+          "title": "연애의 조건 (Love Options)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:06"
+        },
+        {
+          "rank": 3,
+          "id": "UVHz23YE1nY",
+          "artist": "ILLIT",
+          "title": "You’re Under Arrest",
+          "distributor": "Official Audio",
+          "duration": "3:02"
+        },
+        {
+          "rank": 4,
+          "id": "rlYOsUfpi3M",
+          "artist": "A2O, A2O LITE",
+          "title": "NEON",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:28"
+        },
+        {
+          "rank": 5,
+          "id": "rodFpxo7wkE",
+          "artist": "RESCENE",
+          "title": "With",
+          "distributor": "",
+          "duration": "3:11"
+        },
+        {
+          "rank": 6,
+          "id": "i0zqeEAJEx8",
+          "artist": "최유리",
+          "title": "When I stop thinking",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:21"
+        },
+        {
+          "rank": 7,
+          "id": "SEU4gUmXxrk",
+          "artist": "소연 (SOYEON)",
+          "title": "퇴사할게여 (Narr. 기안84)",
+          "distributor": "Official Audio",
+          "duration": "3:32"
+        },
+        {
+          "rank": 8,
+          "id": "_IZiw5uqFz8",
+          "artist": "RESCENE",
+          "title": "RESCENE(리센느) _ LOVE ATTACK",
+          "distributor": "Official Audio",
+          "duration": "3:02"
+        },
+        {
+          "rank": 9,
+          "id": "re8HXvsK3xM",
+          "artist": "RESCENE",
+          "title": "Inside Out",
+          "distributor": "Official Audio",
+          "duration": "3:31"
+        },
+        {
+          "rank": 10,
+          "id": "R5By6ms2a3Y",
+          "artist": "I.O.I",
+          "title": "Suddenly",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:15"
+        },
+        {
+          "rank": 11,
+          "id": "6gkpqbiGfYk",
+          "artist": "RESCENE(리센느)",
+          "title": "Deja Vu",
+          "distributor": "Official Audio",
+          "duration": "3:05"
+        },
+        {
+          "rank": 12,
+          "id": "v39uoOIoOhI",
+          "artist": "WOODZ",
+          "title": "Drowning",
+          "distributor": "Official Audio",
+          "duration": "4:05"
+        },
+        {
+          "rank": 13,
+          "id": "tSSI7ntBKIs",
+          "artist": "CORTIS",
+          "title": "REDRED",
+          "distributor": "Official Audio",
+          "duration": "2:44"
+        },
+        {
+          "rank": 14,
+          "id": "eWEDcMHDdJY",
+          "artist": "IVE",
+          "title": "Looks Can Kill",
+          "distributor": "Official Audio",
+          "duration": "3:16"
+        },
+        {
+          "rank": 15,
+          "id": "M0krEnQSBw0",
+          "artist": "ShadowByYoongi",
+          "title": "BIGBANG 'GiiiRIP' Lyrics (빅뱅 기립 가사) [Color Coded Han_Rom_Eng] | ShadowByYoongi",
+          "distributor": "Topic 공식 음원",
+          "duration": "5:06"
+        },
+        {
+          "rank": 16,
+          "id": "dFCjLmloWHs",
+          "artist": "ATEEZ",
+          "title": "BAD (Japanese Ver.)",
+          "distributor": "Official Audio",
+          "duration": "2:36"
+        },
+        {
+          "rank": 17,
+          "id": "9FisSGtzlTE",
+          "artist": "Rescene 리센느 Pretty Girl",
+          "title": "Lyrics [Color Coded/ENG/HAN/ROM/가사]",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:33"
+        },
+        {
+          "rank": 18,
+          "id": "LKQbJiaYjtw",
+          "artist": "TAEYEON",
+          "title": "BANSANKA",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:21"
+        },
+        {
+          "rank": 19,
+          "id": "h2tGeLiN-LM",
+          "artist": "Crush",
+          "title": "seesaw",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:24"
+        },
+        {
+          "rank": 20,
+          "id": "mLa4bzMxUg8",
+          "artist": "AKMU",
+          "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지(How can I love the heartbreak, you're the one I love)",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:47"
+        },
+        {
+          "rank": 21,
+          "id": "BWzm2DwGPg0",
+          "artist": "Jinyoung",
+          "title": "One-sided love",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:25"
+        },
+        {
+          "rank": 22,
+          "id": "jqbtZ25qJX0",
+          "artist": "Sung Si Kyung",
+          "title": "Every Moment Of You",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:13"
+        },
+        {
+          "rank": 23,
+          "id": "TZ1RBJBe2q0",
+          "artist": "HWASA",
+          "title": "Good Goodbye",
+          "distributor": "Official Audio",
+          "duration": "3:43"
+        },
+        {
+          "rank": 24,
+          "id": "yrG9LlpXuCY",
+          "artist": "ILLIT",
+          "title": "It's Me",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:43"
+        },
+        {
+          "rank": 25,
+          "id": "kKf4_VMlKec",
+          "artist": "HANRORO",
+          "title": "사랑하게 될 거야",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:13"
+        },
+        {
+          "rank": 26,
+          "id": "YvHJWZBfUJs",
+          "artist": "Roy Kim",
+          "title": "If You Ask Me What Love Is",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:30"
+        },
+        {
+          "rank": 27,
+          "id": "IHtHIipVldQ",
+          "artist": "AKMU",
+          "title": "Joy, Sorrow, A Beautiful Heart",
+          "distributor": "Official Audio",
+          "duration": "4:38"
+        },
+        {
+          "rank": 28,
+          "id": "gUUt5uTmXhQ",
+          "artist": "CODE KUNST, Jung Kook",
+          "title": "Love is Blind",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:14"
+        },
+        {
+          "rank": 29,
+          "id": "QD1fDRVEGUs",
+          "artist": "EXO",
+          "title": "初雪 The First Snow",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:08"
+        },
+        {
+          "rank": 30,
+          "id": "AXx3pu6YQmQ",
+          "artist": "HANRORO",
+          "title": "0+0",
+          "distributor": "Official Audio",
+          "duration": "3:13"
+        }
+      ]
+    },
+    "ytm_us": {
+      "label": "YT Music 미국 Top 30",
+      "updated": "2026-12-19",
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "1PJ7lbi11FA",
+          "artist": "Lady Gaga, Bruno Mars",
+          "title": "Die With A Smile",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:10"
+        },
+        {
+          "rank": 2,
+          "id": "byxFUKxhT3s",
+          "artist": "Alex Warren",
+          "title": "Ordinary",
+          "distributor": "Official Audio",
+          "duration": "3:06"
+        },
+        {
+          "rank": 3,
+          "id": "4ihp0n_JcDE",
+          "artist": "Taylor Swift",
+          "title": "The Fate of Ophelia",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:43"
+        },
+        {
+          "rank": 4,
+          "id": "TuzfXgUpboA",
+          "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI",
+          "title": "Golden",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:15"
+        },
+        {
+          "rank": 5,
+          "id": "XGNmfEoThx8",
+          "artist": "Morgan Wallen, Tate McRae",
+          "title": "What I Want",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:07"
+        },
+        {
+          "rank": 6,
+          "id": "7sxVHYZ_PnA",
+          "artist": "Harry Styles",
+          "title": "Aperture",
+          "distributor": "",
+          "duration": "5:52"
+        },
+        {
+          "rank": 7,
+          "id": "msGuqelopMA",
+          "artist": "Justin Bieber",
+          "title": "DAISIES (Audio)",
+          "distributor": "Official Audio",
+          "duration": "2:57"
+        },
+        {
+          "rank": 8,
+          "id": "PpBzlRZ6VAE",
+          "artist": "Bruno Mars",
+          "title": "Risk It All",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:13"
+        },
+        {
+          "rank": 9,
+          "id": "yzuhqY-RoIM",
+          "artist": "SIENNA SPIRO",
+          "title": "Die On This Hill",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:34"
+        },
+        {
+          "rank": 10,
+          "id": "h_3poofTbKc",
+          "artist": "Teddy Swims",
+          "title": "Lose Control",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:27"
+        },
+        {
+          "rank": 11,
+          "id": "NeUdqW2X9c0",
+          "artist": "Sabrina Carpenter",
+          "title": "Tears",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:40"
+        },
+        {
+          "rank": 12,
+          "id": "10XoeA5vQXQ",
+          "artist": "Olivia Rodrigo",
+          "title": "drop dead",
+          "distributor": "Official Audio",
+          "duration": "3:46"
+        },
+        {
+          "rank": 13,
+          "id": "zLhDdFGkvzI",
+          "artist": "Morgan Wallen",
+          "title": "I Got Better (Audio)",
+          "distributor": "Official Audio",
+          "duration": "3:26"
+        },
+        {
+          "rank": 14,
+          "id": "qKOMEWKrvb4",
+          "artist": "Benson Boone",
+          "title": "Beautiful Things",
+          "distributor": "Official Audio",
+          "duration": "2:57"
+        },
+        {
+          "rank": 15,
+          "id": "R_J3pz33Qwc",
+          "artist": "Laufey",
+          "title": "Madwoman",
+          "distributor": "Official Audio",
+          "duration": "4:00"
+        },
+        {
+          "rank": 16,
+          "id": "WB8_iCbRWVI",
+          "artist": "Dave, Tems",
+          "title": "Raindance",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:15"
+        },
+        {
+          "rank": 17,
+          "id": "ejEzHE5ZMT8",
+          "artist": "Leon Thomas",
+          "title": "MUTT (Audio)",
+          "distributor": "Official Audio",
+          "duration": "3:14"
+        },
+        {
+          "rank": 18,
+          "id": "hnOcJIa85sw",
+          "artist": "Tyla",
+          "title": "CHANEL",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:47"
+        },
+        {
+          "rank": 19,
+          "id": "VMZstrEx71E",
+          "artist": "Doechii, SZA",
+          "title": "girl, get up.",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:07"
+        },
+        {
+          "rank": 20,
+          "id": "lh_BpPNIlek",
+          "artist": "Shaboozey",
+          "title": "A Bar Song (Tipsy)",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:53"
+        },
+        {
+          "rank": 21,
+          "id": "Wj6cJhJxyVc",
+          "artist": "Cameron Whitcomb",
+          "title": "Kingdom of Fear",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:04"
+        },
+        {
+          "rank": 22,
+          "id": "iREsvkj12Hw",
+          "artist": "Kanye West, Ye",
+          "title": "FATHER",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:16"
+        },
+        {
+          "rank": 23,
+          "id": "oyK-5gF91Ss",
+          "artist": "Heaven Marina, HoodTrophy Bino",
+          "title": "Drip Drop",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:23"
+        },
+        {
+          "rank": 24,
+          "id": "8kXEvjYpSnA",
+          "artist": "Dua Lipa",
+          "title": "Training Season",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:33"
+        },
+        {
+          "rank": 25,
+          "id": "4coEImJ9JIs",
+          "artist": "Ella Langley",
+          "title": "Choosin' Texas",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:54"
+        },
+        {
+          "rank": 26,
+          "id": "LccxmyX9kdo",
+          "artist": "The 046",
+          "title": "I.S.P.",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:44"
+        },
+        {
+          "rank": 27,
+          "id": "RFYdNGHhkzc",
+          "artist": "Bebe Rexha, Faithless",
+          "title": "New Religion",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:57"
+        },
+        {
+          "rank": 28,
+          "id": "akiAh12Vt-U",
+          "artist": "Jamie Miller",
+          "title": "Babydoll",
+          "distributor": "Official Audio",
+          "duration": "2:59"
+        },
+        {
+          "rank": 29,
+          "id": "3PJC6uPIekc",
+          "artist": "Taylor Swift",
+          "title": "Opalite",
+          "distributor": "Official Audio",
+          "duration": "3:59"
+        },
+        {
+          "rank": 30,
+          "id": "PsNckSIjamU",
+          "artist": "BigXthaPlug, Post Malone",
+          "title": "Cold",
+          "distributor": "Official Audio",
+          "duration": "3:09"
+        }
+      ]
+    },
+    "apple_kr": {
+      "label": "Apple Music 한국 Top 30",
+      "updated": "2026-12-19",
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "y_CNnZ3j4IU",
+          "artist": "베스티",
+          "title": "Love Options",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:31"
+        },
+        {
+          "rank": 2,
+          "id": "eCNPRJr0svY",
+          "artist": "코드 쿤스트 & 정국",
+          "title": "Love is Blind",
+          "distributor": "Official Audio",
+          "duration": "3:19"
+        },
+        {
+          "rank": 3,
+          "id": "UVHz23YE1nY",
+          "artist": "아일릿",
+          "title": "체포하겠어",
+          "distributor": "Official Audio",
+          "duration": "3:02"
+        },
+        {
+          "rank": 4,
+          "id": "rlYOsUfpi3M",
+          "artist": "A2O & A2O LITE",
+          "title": "NEON",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:28"
+        },
+        {
+          "rank": 5,
+          "id": "70F5Bq8kPLg",
+          "artist": "aespa",
+          "title": "KISS N TELL",
+          "distributor": "Official Audio",
+          "duration": "2:46"
+        },
+        {
+          "rank": 6,
+          "id": "uQ_f4Jswwrk",
+          "artist": "머무르",
+          "title": "꿈꾸던 어른이 되었나요?",
+          "distributor": "Official Audio",
+          "duration": "3:28"
+        },
+        {
+          "rank": 7,
+          "id": "rodFpxo7wkE",
+          "artist": "리센느",
+          "title": "With",
+          "distributor": "",
+          "duration": "3:11"
+        },
+        {
+          "rank": 8,
+          "id": "Ss_D2XHk_PI",
+          "artist": "식케이 & 릴 모쉬핏",
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "distributor": "Official Audio",
+          "duration": "4:41"
+        },
+        {
+          "rank": 9,
+          "id": "tSSI7ntBKIs",
+          "artist": "코르티스",
+          "title": "REDRED",
+          "distributor": "Official Audio",
+          "duration": "2:44"
+        },
+        {
+          "rank": 10,
+          "id": "WPNxfUe16MI",
+          "artist": "NMIXX",
+          "title": "Heavy Serenade",
+          "distributor": "Official Audio",
+          "duration": "3:00"
+        },
+        {
+          "rank": 11,
+          "id": "wF4m652p_G4",
+          "artist": "검정치마",
+          "title": "Ling Ling",
+          "distributor": "Official Audio",
+          "duration": "3:51"
+        },
+        {
+          "rank": 12,
+          "id": "CgmGJZjLmes",
+          "artist": "팀",
+          "title": "사랑한 만큼",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:42"
+        },
+        {
+          "rank": 13,
+          "id": "-sl_uVo6WiE",
+          "artist": "Hearts2Hearts",
+          "title": "RUDE!",
+          "distributor": "Official Audio",
+          "duration": "3:20"
+        },
+        {
+          "rank": 14,
+          "id": "re8HXvsK3xM",
+          "artist": "리센느",
+          "title": "백화요란 (Inside Out)",
+          "distributor": "Official Audio",
+          "duration": "3:31"
+        },
+        {
+          "rank": 15,
+          "id": "tnW1pYx5xxk",
+          "artist": "코드 쿤스트 & DPR IAN",
+          "title": "Prankstar",
+          "distributor": "Official Audio",
+          "duration": "3:59"
+        },
+        {
+          "rank": 16,
+          "id": "pHRm5nhl5AE",
+          "artist": "리센느",
+          "title": "LOVE ATTACK",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:59"
+        },
+        {
+          "rank": 17,
+          "id": "RwUKqYWyzNc",
+          "artist": "아일릿",
+          "title": "It's Me",
+          "distributor": "Official Audio",
+          "duration": "2:15"
+        },
+        {
+          "rank": 18,
+          "id": "Hrev6_qSnnE",
+          "artist": "GOT7",
+          "title": "하지하지마",
+          "distributor": "Official Audio",
+          "duration": "3:17"
+        },
+        {
+          "rank": 19,
+          "id": "TvfqqAAXtQY",
+          "artist": "Mariah Carey",
+          "title": "All I Want for Christmas Is You",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:58"
+        },
+        {
+          "rank": 20,
+          "id": "u_lrlvbsiPg",
+          "artist": "최정철",
+          "title": "사랑은 왜 해",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:54"
+        },
+        {
+          "rank": 21,
+          "id": "P9uWE81TXao",
+          "artist": "Crush",
+          "title": "삐그덕 (feat. 아이유)",
+          "distributor": "Official Audio",
+          "duration": "3:01"
+        },
+        {
+          "rank": 22,
+          "id": "ETQC8le93l8",
+          "artist": "투모로우바이투게더",
+          "title": "Angel Bite",
+          "distributor": "Official Audio",
+          "duration": "2:36"
+        },
+        {
+          "rank": 23,
+          "id": "rdsuwP8cI2I",
+          "artist": "검정치마",
+          "title": "한시 오분 (1:05)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:56"
+        },
+        {
+          "rank": 24,
+          "id": "i0zqeEAJEx8",
+          "artist": "진영",
+          "title": "외사랑 (feat. 최유리)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:21"
+        },
+        {
+          "rank": 25,
+          "id": "AjBn-3tV4x0",
+          "artist": "Hearts2Hearts",
+          "title": "Lemon Tang",
+          "distributor": "Official Audio",
+          "duration": "2:43"
+        },
+        {
+          "rank": 26,
+          "id": "651aIqnyuOI",
+          "artist": "에이티즈",
+          "title": "BAD",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:15"
+        },
+        {
+          "rank": 27,
+          "id": "FGtCRKZrlk0",
+          "artist": "식케이 & 릴 모쉬핏",
+          "title": "OK OK OK (feat. ZICO)",
+          "distributor": "Official Audio",
+          "duration": "3:02"
+        },
+        {
+          "rank": 28,
+          "id": "qlEKdz-ql-c",
+          "artist": "튜이드",
+          "title": "SUN KISS",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:44"
+        },
+        {
+          "rank": 29,
+          "id": "RKHfhecEIbU",
+          "artist": "aespa",
+          "title": "LEMONADE",
+          "distributor": "Official Audio",
+          "duration": "3:07"
+        },
+        {
+          "rank": 30,
+          "id": "YVMUjAE-0SM",
+          "artist": "아일릿",
+          "title": "Magnetic",
+          "distributor": "Official Audio",
+          "duration": "2:41"
+        }
+      ]
+    }
+  }
+}

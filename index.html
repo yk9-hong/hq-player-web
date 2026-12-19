@@ -110,18 +110,33 @@
     }
     .header h1 {
       margin: 0;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 700;
       letter-spacing: -0.02em;
+      white-space: nowrap;
     }
-    .badge-date {
-      font-size: 12px;
-      color: var(--muted);
-      background: var(--card);
+    .chart-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: var(--card);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%2398a2b3' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 9px center;
+      color: var(--text);
       border: 1px solid var(--border);
-      padding: 4px 9px;
-      border-radius: 6px;
+      border-radius: 8px;
+      padding: 6px 25px 6px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
       flex-shrink: 0;
+      max-width: 185px;
+      text-overflow: ellipsis;
+    }
+    .chart-select:focus {
+      outline: none;
+      border-color: var(--accent);
     }
     /* 기본값 display: block — JS가 차단된 모바일 기본 HTML 뷰어에서도 안내 배너가 반드시 보이도록 반전 설계 */
     .notice {
@@ -177,6 +192,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
+      white-space: nowrap;
       transition: background 0.15s ease, border-color 0.15s ease;
     }
     button:hover, a.btn:hover { background: #2e3647; }
@@ -434,9 +450,15 @@
   <div class="app">
     <div class="top-pane">
       <div class="header">
-      <h1 id="page-heading">고음질 아트트랙 플레이어</h1>
-      <span id="badge-date" class="badge-date">기본 TOP 30</span>
-    </div>
+        <h1 id="page-heading">고음질 아트트랙 플레이어</h1>
+        <select id="chart-select" class="chart-select" aria-label="차트 선택">
+          <option value="default">기본 TOP 30</option>
+          <option value="ytm_kr">YT Music 한국 Top 30</option>
+          <option value="ytm_us">YT Music 미국 Top 30</option>
+          <option value="apple_kr">Apple Music 한국 Top 30</option>
+          <option value="custom" id="chart-opt-custom" hidden>사용자 목록</option>
+        </select>
+      </div>
 
     <!-- Android 앱 내부에서만 표시되는 배터리 최적화 해제 안내 (일반 브라우저 및 권한 허용 후 자동 숨김) -->
     <div id="android-bg-bar" class="notice" style="display:none;">
@@ -1250,13 +1272,16 @@
 
       const YT_ID_RE = /^[A-Za-z0-9_-]{11}$/;
       const STORAGE_KEY = "hq_arttrack_saved_ids_v1";
+      const CHART_STORAGE_KEY = "hq_selected_chart_v1";
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
+      const PRESET_CHART_KEYS = new Set(["default", "ytm_kr", "ytm_us", "apple_kr"]);
       const HOSTED_BASE_URL = "https://yk9-hong.github.io/hq-player-web/";
       const DEFAULT_TRACK_MAP = new Map(DEFAULT_TRACKS.map((t) => [t.id, t]));
       const isHttpOrigin = window.location.protocol === "http:" || window.location.protocol === "https:";
 
       const envNoticeEl = document.getElementById("env-notice");
-      const badgeDateEl = document.getElementById("badge-date");
+      const chartSelectEl = document.getElementById("chart-select");
+      const chartOptCustomEl = document.getElementById("chart-opt-custom");
       const pageHeadingEl = document.getElementById("page-heading");
       const playerMountEl = document.getElementById("player-mount");
       const nowTitleEl = document.getElementById("now-title");
@@ -1282,6 +1307,23 @@
       let forceEmbedInLocal = false;
       let consecutiveErrors = 0;
       let pendingAutoPlay = false;
+      let remoteChartsData = null;
+      let remoteChartsPromise = null;
+      let activeChartKey = "default";
+      let activeChartUpdatedDate = "";
+
+      function setDropdownMode(modeKey, customLabel) {
+        if (modeKey === "custom") {
+          chartOptCustomEl.hidden = false;
+          chartOptCustomEl.textContent = customLabel || "사용자 목록";
+          chartSelectEl.value = "custom";
+          activeChartKey = "custom";
+        } else {
+          chartOptCustomEl.hidden = true;
+          chartSelectEl.value = PRESET_CHART_KEYS.has(modeKey) ? modeKey : "default";
+          activeChartKey = chartSelectEl.value;
+        }
+      }
 
       function appendLog(msg) {
         const time = new Date().toLocaleTimeString("ko-KR", { hour12: false });
@@ -1392,11 +1434,15 @@
 
       function buildCanonicalShareUrl(idsArray) {
         const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
-        const query = idsArray.length > 0 ? "?ids=" + idsArray.join(",") : "";
-        if (isHttpOrigin) {
-          return window.location.origin + cleanPath + query;
+        const base = isHttpOrigin ? window.location.origin + cleanPath : HOSTED_BASE_URL;
+        if (activeChartKey === "default") {
+          return base;
         }
-        return HOSTED_BASE_URL + query;
+        if (PRESET_CHART_KEYS.has(activeChartKey)) {
+          return base + "?chart=" + encodeURIComponent(activeChartKey);
+        }
+        const query = idsArray.length > 0 ? "?ids=" + idsArray.join(",") : "";
+        return base + query;
       }
 
       function updateShareUrlPreview() {
@@ -1425,7 +1471,8 @@
           const parsed = decodeBase64UrlJson(dataParam);
           const list = Array.isArray(parsed) ? parsed : (parsed && Array.isArray(parsed.tracks) ? parsed.tracks : null);
           if (list && list.length > 0) {
-            if (parsed.date) badgeDateEl.textContent = String(parsed.date).slice(0, 24);
+            activeChartUpdatedDate = "";
+            setDropdownMode("custom", parsed.date ? String(parsed.date).slice(0, 24) : "TOP " + list.length + " (URL)");
             const built = [];
             list.forEach((item) => {
               if (item && YT_ID_RE.test(item.id)) {
@@ -1470,7 +1517,8 @@
             }
           });
           if (built.length > 0) {
-            badgeDateEl.textContent = dateParam ? dateParam.slice(0, 24) : "TOP " + built.length + " (URL)";
+            activeChartUpdatedDate = "";
+            setDropdownMode("custom", dateParam ? dateParam.slice(0, 24) : "TOP " + built.length + " (URL)");
             return built.map(hydrateCachedMetadata);
           }
         }
@@ -1483,7 +1531,8 @@
             const titles = (merged.get("titles") || "").split("|");
             const artists = (merged.get("artists") || "").split("|");
             const dists = (merged.get("dist") || "").split("|");
-            badgeDateEl.textContent = dateParam ? dateParam.slice(0, 24) : "TOP " + ids.length + " (URL)";
+            activeChartUpdatedDate = "";
+            setDropdownMode("custom", dateParam ? dateParam.slice(0, 24) : "TOP " + ids.length + " (URL)");
             return ids.map((id, i) => {
               const tTitle = (titles[i] || "").trim();
               const tArtist = (artists[i] || "").trim();
@@ -1509,7 +1558,8 @@
           if (savedRaw) {
             const savedIds = extractVideoIds(savedRaw);
             if (savedIds.length > 0) {
-              badgeDateEl.textContent = "TOP " + savedIds.length + " (저장된 목록)";
+              activeChartUpdatedDate = "";
+              setDropdownMode("custom", "TOP " + savedIds.length + " (저장된 목록)");
               return savedIds.map((id, i) => hydrateCachedMetadata({
                 rank: i + 1,
                 id,
@@ -1525,7 +1575,8 @@
           }
         } catch (_) {}
 
-        badgeDateEl.textContent = dateParam ? dateParam.slice(0, 24) : "기본 TOP 30";
+        activeChartUpdatedDate = "";
+        setDropdownMode("default");
         return DEFAULT_TRACKS.map((t) => Object.assign({}, t));
       }
 
@@ -1578,7 +1629,126 @@
       }
 
       function updateTrackCount() {
-        trackCountLabelEl.textContent = "수록곡 목록 (" + tracks.length + "곡)";
+        const suffix = activeChartUpdatedDate ? " · " + activeChartUpdatedDate : "";
+        trackCountLabelEl.textContent = "수록곡 목록 (" + tracks.length + "곡" + suffix + ")";
+      }
+
+      async function loadRemoteChartsJson() {
+        if (remoteChartsData) return remoteChartsData;
+        if (remoteChartsPromise) return remoteChartsPromise;
+        remoteChartsPromise = (async () => {
+          try {
+            const res = await fetch("./charts.json", { cache: "no-cache" });
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const data = await res.json();
+            remoteChartsData = (data && data.charts) ? data.charts : {};
+            const cache = loadMetaCache();
+            let cacheDirty = false;
+            Object.values(remoteChartsData).forEach((entry) => {
+              if (!entry || !Array.isArray(entry.tracks)) return;
+              entry.tracks.forEach((tr) => {
+                if (tr && YT_ID_RE.test(tr.id) && tr.title && tr.artist) {
+                  cache[tr.id] = {
+                    title: tr.title,
+                    artist: tr.artist,
+                    distributor: tr.distributor || "",
+                    duration: tr.duration || ""
+                  };
+                  cacheDirty = true;
+                }
+              });
+            });
+            if (cacheDirty) saveMetaCache(cache);
+            return remoteChartsData;
+          } catch (err) {
+            appendLog("차트 JSON 로드 실패: " + (err && err.message ? err.message : "네트워크 오류"));
+            return null;
+          } finally {
+            remoteChartsPromise = null;
+          }
+        })();
+        return remoteChartsPromise;
+      }
+
+      async function switchPresetChart(chartKey, preservePlayState, updateHistory) {
+        const prevKey = activeChartKey;
+        const shouldAutoPlay =
+          preservePlayState &&
+          isPlayerReady &&
+          player &&
+          typeof player.getPlayerState === "function" &&
+          player.getPlayerState() === window.YT.PlayerState.PLAYING;
+
+        if (chartKey === "default") {
+          activeChartUpdatedDate = "";
+          setDropdownMode("default");
+          try {
+            window.localStorage.setItem(CHART_STORAGE_KEY, "default");
+            window.localStorage.removeItem(STORAGE_KEY);
+          } catch (_) {}
+          const list = DEFAULT_TRACKS.map((t) => Object.assign({}, t));
+          customIdsInput.value = list.map((t) => t.id).join(", ");
+          const sp = document.getElementById("scroll-pane");
+          if (sp) sp.scrollTop = 0;
+          applyNewTrackList(list, false);
+          if (shouldAutoPlay && player) player.loadVideoById(list[0].id);
+          if (updateHistory) {
+            const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
+            try { window.history.replaceState(null, "", cleanPath); } catch (_) {}
+          }
+          updateShareUrlPreview();
+          appendLog("기본 TOP 30 차트로 전환했습니다.");
+          return true;
+        }
+
+        const charts = await loadRemoteChartsJson();
+        const entry = charts && charts[chartKey];
+        if (!entry || !Array.isArray(entry.tracks) || entry.tracks.length === 0) {
+          appendLog("선택한 차트 데이터를 불러오지 못했습니다.");
+          chartSelectEl.value = prevKey;
+          return false;
+        }
+
+        const mapped = entry.tracks
+          .filter((tr) => tr && YT_ID_RE.test(tr.id))
+          .map((tr, idx) => ({
+            rank: idx + 1,
+            id: tr.id,
+            title: tr.title ? String(tr.title) : "곡 정보 불러오는 중...",
+            artist: tr.artist ? String(tr.artist) : "Topic 채널 확인 중",
+            distributor: tr.distributor ? String(tr.distributor) : "",
+            duration: tr.duration ? String(tr.duration) : "",
+            status: "대기",
+            statusType: "",
+            needsMeta: !tr.title || !tr.artist
+          }));
+
+        if (mapped.length === 0) {
+          appendLog("선택한 차트에 유효한 트랙이 없습니다.");
+          chartSelectEl.value = prevKey;
+          return false;
+        }
+
+        activeChartUpdatedDate = entry.updated || "";
+        setDropdownMode(chartKey);
+        try {
+          window.localStorage.setItem(CHART_STORAGE_KEY, chartKey);
+          window.localStorage.removeItem(STORAGE_KEY);
+        } catch (_) {}
+        customIdsInput.value = mapped.map((t) => t.id).join(", ");
+        const sp = document.getElementById("scroll-pane");
+        if (sp) sp.scrollTop = 0;
+        applyNewTrackList(mapped, false);
+        if (shouldAutoPlay && player) player.loadVideoById(mapped[0].id);
+        if (updateHistory) {
+          const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
+          try {
+            window.history.replaceState(null, "", cleanPath + "?chart=" + encodeURIComponent(chartKey));
+          } catch (_) {}
+        }
+        updateShareUrlPreview();
+        appendLog((entry.label || chartKey) + " (" + mapped.length + "곡" + (entry.updated ? " · " + entry.updated : "") + ") 로드 완료");
+        return true;
       }
 
       function updateMediaSession() {
@@ -2036,9 +2206,11 @@
           statusType: "",
           needsMeta: true
         }));
-        badgeDateEl.textContent = "TOP " + built.length + " (저장된 목록)";
+        activeChartUpdatedDate = "";
+        setDropdownMode("custom", "TOP " + built.length + " (저장된 목록)");
         try {
           window.localStorage.setItem(STORAGE_KEY, ids.join(","));
+          window.localStorage.setItem(CHART_STORAGE_KEY, "custom");
         } catch (_) {}
         applyNewTrackList(built, true);
 
@@ -2066,19 +2238,15 @@
         }
       });
 
+      chartSelectEl.addEventListener("change", () => {
+        const val = chartSelectEl.value;
+        if (PRESET_CHART_KEYS.has(val)) {
+          switchPresetChart(val, true, true);
+        }
+      });
+
       resetIdsBtn.addEventListener("click", () => {
-        customIdsInput.value = "";
-        badgeDateEl.textContent = "기본 TOP 30";
-        const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
-        try {
-          window.localStorage.removeItem(STORAGE_KEY);
-          window.history.replaceState(null, "", cleanPath);
-        } catch (_) {}
-        applyNewTrackList(
-          DEFAULT_TRACKS.map((t) => Object.assign({}, t)),
-          false
-        );
-        appendLog("기본 TOP 30 목록으로 초기화했습니다.");
+        switchPresetChart("default", false, true);
       });
 
       // 초기 실행 환경 분기
@@ -2152,9 +2320,36 @@
       };
       syncAndroidBridgeUi();
 
+      const initialUrlParams = new URLSearchParams(window.location.search);
+      const urlChartParam = (initialUrlParams.get("chart") || "").trim();
+      const hasCustomUrlTracks =
+        initialUrlParams.has("data") ||
+        initialUrlParams.has("tracks") ||
+        initialUrlParams.has("list") ||
+        initialUrlParams.has("ids") ||
+        initialUrlParams.has("v") ||
+        initialUrlParams.has("video_ids") ||
+        (window.location.hash && window.location.hash.length > 1);
+
       const initialTracks = parseTracksFromLocation();
       customIdsInput.value = initialTracks.map((t) => t.id).join(", ");
       applyNewTrackList(initialTracks, false);
+
+      if (isHttpOrigin) {
+        if (!hasCustomUrlTracks && urlChartParam && PRESET_CHART_KEYS.has(urlChartParam) && urlChartParam !== "default") {
+          switchPresetChart(urlChartParam, pendingAutoPlay, false);
+        } else if (!hasCustomUrlTracks && activeChartKey === "default") {
+          let savedChart = "";
+          try { savedChart = window.localStorage.getItem(CHART_STORAGE_KEY) || ""; } catch (_) {}
+          if (savedChart && PRESET_CHART_KEYS.has(savedChart) && savedChart !== "default") {
+            switchPresetChart(savedChart, false, false);
+          } else {
+            loadRemoteChartsJson();
+          }
+        } else {
+          loadRemoteChartsJson();
+        }
+      }
       window.addEventListener("hashchange", () => {
         const nextTracks = parseTracksFromLocation();
         customIdsInput.value = nextTracks.map((t) => t.id).join(", ");

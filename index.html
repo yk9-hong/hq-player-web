@@ -238,12 +238,33 @@
     }
     .player-wrap {
       position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
+      width: 220px;
+      height: 220px;
+      max-width: 100%;
+      margin: 0 auto;
       background: #090b0f;
       border-radius: 10px;
       overflow: hidden;
       border: 1px solid #202531;
+      transition: width 0.18s ease, height 0.18s ease;
+    }
+    .player-wrap.wide {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+    }
+    @media (max-width: 480px) {
+      .player-wrap:not(.wide) {
+        width: 208px;
+        height: 208px;
+      }
+    }
+    .player-wrap:not(.wide) .fallback-stage {
+      padding: 10px;
+      gap: 6px;
+    }
+    .player-wrap:not(.wide) .fallback-desc {
+      font-size: 11px;
     }
     .player-wrap iframe {
       width: 100%;
@@ -300,18 +321,35 @@
     .now-playing {
       margin-top: 12px;
       display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .now-title-row {
+      display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
     }
     .now-title {
       font-size: 15px;
       font-weight: 700;
+      min-width: 0;
+      flex: 1;
+    }
+    .size-toggle-btn {
+      flex-shrink: 0;
+      padding: 4px 9px;
+      font-size: 11px;
+      border-radius: 6px;
+    }
+    .size-toggle-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
     }
     .now-sub {
       font-size: 12.5px;
       color: var(--muted);
-      margin-top: 3px;
+      margin-top: 0;
       line-height: 1.45;
     }
     .now-codec {
@@ -517,10 +555,11 @@
         </div>
       </div>
       <div class="now-playing">
-        <div>
+        <div class="now-title-row">
           <div id="now-title" class="now-title">1위. 꿈꾸던 어른이 되었나요?</div>
-          <div id="now-sub" class="now-sub">머무르 (MEOMURU) · 3:28 · <span class="now-codec">opus 251 (48kHz · 135kbps · 3.3MB)</span></div>
+          <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 크기 전환 (기본 미니 ↔ 16:9)">16:9 화면</button>
         </div>
+        <div id="now-sub" class="now-sub">머무르 (MEOMURU) · 3:28 · <span class="now-codec">opus 251 (48kHz · 135kbps · 3.3MB)</span></div>
       </div>
       <div class="controls">
         <button id="prev-btn" type="button">이전 곡</button>
@@ -1350,6 +1389,7 @@
       const prevBtn = document.getElementById("prev-btn");
       const nextBtn = document.getElementById("next-btn");
       const toggleBtn = document.getElementById("toggle-btn");
+      const sizeToggleBtn = document.getElementById("size-toggle-btn");
 
       let tracks = [];
       let currentIndex = 0;
@@ -2259,6 +2299,15 @@
           player.playVideo();
         }
       });
+
+      if (sizeToggleBtn) {
+        sizeToggleBtn.addEventListener("click", () => {
+          const isWide = playerMountEl.classList.toggle("wide");
+          sizeToggleBtn.classList.toggle("active", isWide);
+          sizeToggleBtn.setAttribute("aria-pressed", isWide ? "true" : "false");
+          sizeToggleBtn.textContent = isWide ? "미니 화면" : "16:9 화면";
+        });
+      }
 
       applyIdsBtn.addEventListener("click", async () => {
         const ids = extractVideoIds(customIdsInput.value);

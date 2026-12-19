@@ -154,6 +154,9 @@
       .chart-select {
         width: 100%;
       }
+      html.has-top-notice .player-wrap:not(.wide) {
+        width: 220px;
+      }
     }
     /* 기본값 display: block — JS가 차단된 모바일 기본 HTML 뷰어에서도 안내 배너가 반드시 보이도록 반전 설계 */
     .notice {
@@ -320,6 +323,27 @@
       font-weight: 700;
       min-width: 0;
       flex: 1;
+    }
+    .now-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .vq-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: #141821;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .vq-badge.active {
+      background: var(--ok-bg);
+      border-color: #1f5133;
+      color: var(--ok-text);
     }
     .size-toggle-btn {
       flex-shrink: 0;
@@ -521,6 +545,14 @@
       </div>
     </div>
 
+    <!-- 최초 실행 시 1회 표시되는 유튜브 360p 화질 고정 안내 (기본 1:1 및 16:9 화면 공통 적용) -->
+    <div id="quality-guide-bar" class="notice" style="display:none;">
+      <strong>초기 화질 360p 설정 안내 (최초 1회):</strong> 첫 곡 재생 후 영상 화면의 <strong>⚙️(톱니바퀴) → 화질 → 360p</strong>를 한 번 선택해 주세요. 한 번만 선택하면 <strong>기본(1:1) 화면과 16:9 화면 모두에 360p가 공통으로 저장·유지</strong>되며 오디오는 최고 음질(<code>opus 251</code>)로 재생됩니다.
+      <div style="margin-top:8px;">
+        <button id="quality-guide-close-btn" type="button" class="btn-primary" style="width:100%;">확인 · 다시 보지 않기</button>
+      </div>
+    </div>
+
     <!-- 1차 방어선: JS가 막힌 스마트폰 기본 HTML 뷰어에서도 즉시 표시되는 안내 배너 (HTTP/HTTPS 정상 실행 시 JS가 자동 숨김) -->
     <div id="env-notice" class="notice">
       <strong>기본 HTML 뷰어(자바스크립트 제한 환경) 안내:</strong> 스마트폰 파일 앱에서 직접 열면 기본 뷰어가 스크립트와 임베드 플레이어를 차단합니다. 지금 화면에서도 상단의 <strong>유튜브에서 연속 재생 열기</strong> 버튼은 바로 작동하며, 자체 연속 재생 플레이어를 쓰려면 <strong>Chrome/브라우저에서 <code>https://yk9-hong.github.io/hq-player-web/</code> 주소(또는 <code>?ids=...</code> 공유 링크)로 접속</strong>하세요.
@@ -542,7 +574,10 @@
       <div class="now-playing">
         <div class="now-title-row">
           <div id="now-title" class="now-title">1위. 꿈꾸던 어른이 되었나요?</div>
-          <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 비율 전환 (기본 1:1 360px ↔ 16:9)">16:9 화면</button>
+          <div class="now-actions">
+            <span id="vq-badge" class="vq-badge" title="현재 유튜브 영상 재생 화질">화질 대기</span>
+            <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 비율 전환 (기본 1:1 360px ↔ 16:9)">16:9 화면</button>
+          </div>
         </div>
         <div id="now-sub" class="now-sub">머무르 (MEOMURU) · 3:28 · <span class="now-codec">opus 251 (48kHz · 135kbps · 3.3MB)</span></div>
       </div>
@@ -1328,6 +1363,18 @@
       const STORAGE_KEY = "hq_arttrack_saved_ids_v1";
       const CHART_STORAGE_KEY = "hq_selected_chart_v1";
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
+      const QUALITY_GUIDE_KEY = "hq_quality_guide_done_v1";
+      const QUALITY_LABELS = {
+        tiny: "144p",
+        small: "240p",
+        medium: "360p",
+        large: "480p",
+        hd720: "720p",
+        hd1080: "1080p",
+        hd1440: "1440p",
+        hd2160: "2160p",
+        highres: "4K+"
+      };
       const PRESET_CHART_KEYS = new Set(["default", "ytm_kr", "ytm_us", "apple_kr", "apple_us"]);
       const HOSTED_BASE_URL = "https://yk9-hong.github.io/hq-player-web/";
       const DEFAULT_TRACK_MAP = new Map(DEFAULT_TRACKS.map((t) => [t.id, t]));
@@ -1375,6 +1422,36 @@
       const nextBtn = document.getElementById("next-btn");
       const toggleBtn = document.getElementById("toggle-btn");
       const sizeToggleBtn = document.getElementById("size-toggle-btn");
+      const vqBadgeEl = document.getElementById("vq-badge");
+      const qualityGuideBarEl = document.getElementById("quality-guide-bar");
+      const qualityGuideCloseBtn = document.getElementById("quality-guide-close-btn");
+
+      function formatVideoQualityCode(code) {
+        const key = String(code || "").toLowerCase();
+        return QUALITY_LABELS[key] || "";
+      }
+
+      function updateVideoQualityBadge(code) {
+        if (!vqBadgeEl) return;
+        const label = formatVideoQualityCode(code);
+        if (label) {
+          vqBadgeEl.textContent = label;
+          vqBadgeEl.classList.add("active");
+        } else {
+          vqBadgeEl.textContent = "화질 대기";
+          vqBadgeEl.classList.remove("active");
+        }
+      }
+
+      function syncVideoQualityFromPlayer() {
+        if (!isPlayerReady || !player || typeof player.getPlaybackQuality !== "function") return;
+        try {
+          const code = player.getPlaybackQuality();
+          if (formatVideoQualityCode(code)) {
+            updateVideoQualityBadge(code);
+          }
+        } catch (_) {}
+      }
 
       let tracks = [];
       let currentIndex = 0;
@@ -2117,10 +2194,18 @@
             onReady: () => {
               isPlayerReady = true;
               syncDurationFromPlayer();
+              syncVideoQualityFromPlayer();
               appendLog("YouTube IFrame API 준비 완료 (" + window.location.origin + ")");
               if (pendingAutoPlay) {
                 pendingAutoPlay = false;
                 player.playVideo();
+              }
+            },
+            onPlaybackQualityChange: (e) => {
+              const label = formatVideoQualityCode(e && e.data);
+              if (label) {
+                updateVideoQualityBadge(e.data);
+                appendLog("영상 재생 화질: " + label);
               }
             },
             onStateChange: (e) => {
@@ -2143,10 +2228,14 @@
 
                 renderTracks();
                 syncDurationFromPlayer();
+                syncVideoQualityFromPlayer();
+                setTimeout(syncVideoQualityFromPlayer, 700);
                 appendLog(t.rank + "위 [" + t.artist + "] 임베드 재생 중");
                 if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
                   try { window.AndroidPlayerBridge.onPlaybackStateChanged(true); } catch (_) {}
                 }
+              } else if (e.data === window.YT.PlayerState.BUFFERING) {
+                syncVideoQualityFromPlayer();
               } else if (e.data === window.YT.PlayerState.PAUSED) {
                 if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
                   try { window.AndroidPlayerBridge.onPlaybackStateChanged(false); } catch (_) {}
@@ -2372,6 +2461,30 @@
       const androidBatteryBtn = document.getElementById("android-battery-btn");
       const apkDownloadRowEl = document.getElementById("apk-download-row");
 
+      function syncTopNoticeLayout() {
+        const isShown = (el) => Boolean(el && window.getComputedStyle(el).display !== "none");
+        const anyNoticeVisible =
+          isShown(androidBgBarEl) || isShown(qualityGuideBarEl) || isShown(envNoticeEl);
+        document.documentElement.classList.toggle("has-top-notice", anyNoticeVisible);
+      }
+
+      if (qualityGuideBarEl) {
+        let guideDone = false;
+        try {
+          guideDone = window.localStorage.getItem(QUALITY_GUIDE_KEY) === "1";
+        } catch (_) {}
+        qualityGuideBarEl.style.display = isHttpOrigin && !guideDone ? "block" : "none";
+      }
+      if (qualityGuideCloseBtn && qualityGuideBarEl) {
+        qualityGuideCloseBtn.addEventListener("click", () => {
+          try {
+            window.localStorage.setItem(QUALITY_GUIDE_KEY, "1");
+          } catch (_) {}
+          qualityGuideBarEl.style.display = "none";
+          syncTopNoticeLayout();
+        });
+      }
+
       function syncAndroidBridgeUi() {
         const hasBridge = Boolean(window.AndroidPlayerBridge);
         const hasNativeInsets =
@@ -2394,6 +2507,7 @@
           }
           androidBgBarEl.style.display = showNotice ? "block" : "none";
         }
+        syncTopNoticeLayout();
       }
 
       if (androidBatteryBtn) {

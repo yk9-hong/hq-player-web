@@ -36,6 +36,13 @@
       --safe-top: 44px;
       --safe-bottom: 18px;
     }
+    html.native-android-insets {
+      --safe-top: 0px;
+      --safe-bottom: 0px;
+    }
+    html.native-android-insets .top-pane {
+      padding-top: 10px;
+    }
     * { box-sizing: border-box; }
     html, body {
       height: 100%;
@@ -2253,6 +2260,7 @@
           typeof window.AndroidPlayerBridge.hasNativeSafeInsets === "function" &&
           Boolean(window.AndroidPlayerBridge.hasNativeSafeInsets());
         document.documentElement.classList.toggle("legacy-android-insets", hasBridge && !hasNativeInsets);
+        document.documentElement.classList.toggle("native-android-insets", hasNativeInsets);
         if (apkDownloadRowEl) {
           apkDownloadRowEl.style.display = hasBridge ? "none" : "block";
         }

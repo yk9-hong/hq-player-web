@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:13:47+09:00",
+  "updatedAt": "2026-12-19T21:32:08+09:00",
   "date": "2026-12-19",
   "charts": {
     "ytm_kr": {
@@ -42,16 +42,16 @@
           "rank": 5,
           "id": "12s3TIigzeI",
           "artist": "CODE KUNST",
-          "title": "Love is Blind",
+          "title": "Love is Blind (feat. Jung Kook)",
           "distributor": "Kakao Entertainment",
           "duration": "3:18"
         },
         {
           "rank": 6,
-          "id": "70F5Bq8kPLg",
+          "id": "w0t18LgzTSA",
           "artist": "aespa",
           "title": "KISS N TELL",
-          "distributor": "aespa",
+          "distributor": "WM Japan",
           "duration": "2:46"
         },
         {
@@ -80,6 +80,14 @@
         },
         {
           "rank": 10,
+          "id": "5sOgJQ3N03Q",
+          "artist": "CORTIS",
+          "title": "REDRED",
+          "distributor": "CORTIS - Topic",
+          "duration": "2:44"
+        },
+        {
+          "rank": 11,
           "id": "yQgYjGOCAxQ",
           "artist": "Hearts2Hearts",
           "title": "RUDE!",
@@ -87,7 +95,7 @@
           "duration": "3:20"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "XDzGoMtSqZA",
           "artist": "ILLIT",
           "title": "It's Me",
@@ -95,28 +103,20 @@
           "duration": "2:19"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "nrBsmCzbE0U",
           "artist": "RESCENE",
           "title": "Inside Out",
-          "distributor": "Genie Music Corporation",
+          "distributor": "RESCENE - Topic",
           "duration": "3:31"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "1uDzUPzS2w8",
           "artist": "RESCENE",
           "title": "LOVE ATTACK",
           "distributor": "Kakao Entertainment",
           "duration": "3:02"
-        },
-        {
-          "rank": 14,
-          "id": "bB8rDZPNjyI",
-          "artist": "Crush",
-          "title": "seesaw",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:01"
         },
         {
           "rank": 15,
@@ -144,22 +144,62 @@
         },
         {
           "rank": 18,
-          "id": "v8mCh6TZfEU",
-          "artist": "Jinyoung",
-          "title": "One-sided love",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:16"
+          "id": "8bdMa1xSPqo",
+          "artist": "Hatsune Miku, 重音テト, TRAP CHICK",
+          "title": "Ghost Train",
+          "distributor": "TuneCore",
+          "duration": "2:34"
         },
         {
           "rank": 19,
-          "id": "xED4wo87QFE",
-          "artist": "NMIXX",
-          "title": "Heavy Serenade",
-          "distributor": "NMIXX",
-          "duration": "3:01"
+          "id": "YVjcmz9sBIs",
+          "artist": "RESCENE",
+          "title": "Pretty Girl",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:30"
         },
         {
           "rank": 20,
+          "id": "v8mCh6TZfEU",
+          "artist": "Jinyoung",
+          "title": "One-sided love (feat. Choi Yu Ree)",
+          "distributor": "Jinyoung - Topic",
+          "duration": "3:16"
+        },
+        {
+          "rank": 21,
+          "id": "R5By6ms2a3Y",
+          "artist": "I.O.I",
+          "title": "Suddenly",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:15"
+        },
+        {
+          "rank": 22,
+          "id": "_1juftZumOQ",
+          "artist": "RESCENE",
+          "title": "Deja Vu",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:04"
+        },
+        {
+          "rank": 23,
+          "id": "-ov83ClxtSI",
+          "artist": "TAEYEON",
+          "title": "Unspecial",
+          "distributor": "TAEYEON - Topic",
+          "duration": "3:18"
+        },
+        {
+          "rank": 24,
+          "id": "hGqYdubpcCM",
+          "artist": "NMIXX",
+          "title": "Heavy Serenade",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:00"
+        },
+        {
+          "rank": 25,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
@@ -167,15 +207,15 @@
           "duration": "4:02"
         },
         {
-          "rank": 21,
+          "rank": 26,
           "id": "UOKLtaE2U90",
           "artist": "TAEYEON",
           "title": "Bansanka",
-          "distributor": "Kakao Entertainment",
+          "distributor": "TAEYEON - Topic",
           "duration": "3:39"
         },
         {
-          "rank": 22,
+          "rank": 27,
           "id": "ZSJamnmheuQ",
           "artist": "YENA",
           "title": "Catch Catch",
@@ -183,68 +223,28 @@
           "duration": "3:00"
         },
         {
-          "rank": 23,
+          "rank": 28,
           "id": "fKUKduhTP9I",
           "artist": "CODE KUNST, DPR IAN",
-          "title": "Prankstar",
-          "distributor": "Kakao Entertainment",
+          "title": "Prankstar (feat. DPR IAN)",
+          "distributor": "CODE KUNST - Topic",
           "duration": "3:58"
         },
         {
-          "rank": 24,
-          "id": "SsUU0-rysY4",
-          "artist": "ATEEZ",
-          "title": "Drip",
-          "distributor": "KQ Entertainment",
-          "duration": "3:02"
-        },
-        {
-          "rank": 25,
-          "id": "F_EGihOgXsg",
-          "artist": "EPIK HIGH, DAVICHI",
-          "title": "Mise en scène",
-          "distributor": "GENIE MUSIC",
-          "duration": "2:59"
-        },
-        {
-          "rank": 26,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas",
-          "distributor": "Epic",
-          "duration": "4:47"
-        },
-        {
-          "rank": 27,
-          "id": "1HP8V9NIiDc",
-          "artist": "Sia",
-          "title": "Snowman",
-          "distributor": "Monkey Puzzle/Atlantic",
-          "duration": "3:00"
-        },
-        {
-          "rank": 28,
-          "id": "WwYsAbf2y3s",
-          "artist": "Lee Sora",
-          "title": "You",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:35"
-        },
-        {
           "rank": 29,
-          "id": "X_XAuG8d1_c",
-          "artist": "Brown Eyed Girls, SG Wannabe",
-          "title": "Must Have Love",
-          "distributor": "Kakao Entertainment",
-          "duration": "4:20"
+          "id": "JG6YHjbj4zQ",
+          "artist": "fromis_9",
+          "title": "White Memories",
+          "distributor": "fromis_9 - Topic",
+          "duration": "3:01"
         },
         {
           "rank": 30,
-          "id": "jW2a1JbwRpo",
-          "artist": "CODE KUNST, WOODZ",
-          "title": "Sink!",
+          "id": "tE_STpBGVcE",
+          "artist": "Lim Young Woong",
+          "title": "Moise",
           "distributor": "Kakao Entertainment",
-          "duration": "3:35"
+          "duration": "3:48"
         }
       ]
     },
@@ -286,10 +286,10 @@
         },
         {
           "rank": 5,
-          "id": "Qe1Bj7qIang",
+          "id": "Z0ajuTaHBtM",
           "artist": "Bobby Helms",
           "title": "Jingle Bell Rock",
-          "distributor": "Universal Music Group",
+          "distributor": "Bobby Helms - Topic",
           "duration": "2:11"
         },
         {
@@ -302,14 +302,6 @@
         },
         {
           "rank": 7,
-          "id": "vUw0fWWWP1Y",
-          "artist": "Justice",
-          "title": "Flower In A Hurricane",
-          "distributor": "Atlantic Records",
-          "duration": "3:42"
-        },
-        {
-          "rank": 8,
           "id": "E14GhREIi18",
           "artist": "Kelly Clarkson",
           "title": "Underneath the Tree",
@@ -317,15 +309,15 @@
           "duration": "3:50"
         },
         {
-          "rank": 9,
-          "id": "fRIhCiUVaKs",
+          "rank": 8,
+          "id": "ljAH6jNaApU",
           "artist": "KAROL G, Judeline, rusowsky",
           "title": "BbY WOW",
-          "distributor": "KarolGVEVO",
+          "distributor": "Universal Music Group",
           "duration": "3:46"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "9_bTl2vvYQg",
           "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI",
           "title": "Golden",
@@ -333,7 +325,7 @@
           "duration": "3:15"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "id": "lFQdcPTTzSg",
           "artist": "Shakira, Burna Boy",
           "title": "Dai Dai",
@@ -341,15 +333,7 @@
           "duration": "3:44"
         },
         {
-          "rank": 12,
-          "id": "btxXtQPiYJk",
-          "artist": "Don Toliver",
-          "title": "VOGUE",
-          "distributor": "CactusJack/Donnway/ATL",
-          "duration": "3:08"
-        },
-        {
-          "rank": 13,
+          "rank": 11,
           "id": "2TEAh5SHZGs",
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
@@ -357,7 +341,7 @@
           "duration": "3:25"
         },
         {
-          "rank": 14,
+          "rank": 12,
           "id": "oH4WG1x_KR8",
           "artist": "The Ronettes",
           "title": "Sleigh Ride",
@@ -365,15 +349,15 @@
           "duration": "3:02"
         },
         {
-          "rank": 15,
-          "id": "QJ5DOWPGxwg",
+          "rank": 13,
+          "id": "Meh4tHXaaGM",
           "artist": "Michael Bublé",
           "title": "It's Beginning to Look a Lot like Christmas",
-          "distributor": "Michael Bublé",
-          "duration": "3:28"
+          "distributor": "143/Reprise",
+          "duration": "3:27"
         },
         {
-          "rank": 16,
+          "rank": 14,
           "id": "tKpQHKypuYQ",
           "artist": "Colors, Tems",
           "title": "What You Need",
@@ -381,7 +365,7 @@
           "duration": "3:52"
         },
         {
-          "rank": 17,
+          "rank": 15,
           "id": "c0UF1RFRqhQ",
           "artist": "Dalvin La Melodia, El Blachy",
           "title": "Alma Rota",
@@ -389,7 +373,7 @@
           "duration": "4:06"
         },
         {
-          "rank": 18,
+          "rank": 16,
           "id": "lIU0eFtGeg0",
           "artist": "Ashe",
           "title": "Stop The Wedding!",
@@ -397,7 +381,7 @@
           "duration": "3:19"
         },
         {
-          "rank": 19,
+          "rank": 17,
           "id": "RQIhtiP2iRc",
           "artist": "Justin Bieber",
           "title": "Mistletoe",
@@ -405,7 +389,7 @@
           "duration": "3:04"
         },
         {
-          "rank": 20,
+          "rank": 18,
           "id": "h5u4dKq8C2w",
           "artist": "Drake",
           "title": "Janice STFU",
@@ -413,7 +397,7 @@
           "duration": "3:58"
         },
         {
-          "rank": 21,
+          "rank": 19,
           "id": "Cb8WBeY7Rsc",
           "artist": "Dean Martin",
           "title": "Let It Snow! Let It Snow! Let It Snow!",
@@ -421,15 +405,15 @@
           "duration": "1:54"
         },
         {
-          "rank": 22,
+          "rank": 20,
           "id": "YxyHh1llzH8",
           "artist": "Belly Gang Kushington",
-          "title": "WTF GOIN",
-          "distributor": "The Orchard Enterprises",
+          "title": "WTF GOIN (feat. 21 Savage)",
+          "distributor": "Belly Gang Kushington - Topic",
           "duration": "3:05"
         },
         {
-          "rank": 23,
+          "rank": 21,
           "id": "tdS3ijuqxW4",
           "artist": "Lenin Ramirez",
           "title": "Todo Lo Fue",
@@ -437,7 +421,7 @@
           "duration": "3:13"
         },
         {
-          "rank": 24,
+          "rank": 22,
           "id": "Y81T-oGA8TE",
           "artist": "José Feliciano, Fawijo",
           "title": "Feliz Navidad",
@@ -445,7 +429,7 @@
           "duration": "3:07"
         },
         {
-          "rank": 25,
+          "rank": 23,
           "id": "H8YvZSISwtI",
           "artist": "Horror Skunx",
           "title": "Freaky Holidays (Goon God)",
@@ -453,7 +437,7 @@
           "duration": "2:28"
         },
         {
-          "rank": 26,
+          "rank": 24,
           "id": "CLSuAhT71yU",
           "artist": "Alyssa Grace",
           "title": "bloodstream",
@@ -461,23 +445,23 @@
           "duration": "2:58"
         },
         {
-          "rank": 27,
+          "rank": 25,
           "id": "a1pWN2ixeVY",
           "artist": "P!nk",
-          "title": "Just Give Me A Reason",
-          "distributor": "RCA Records Label",
+          "title": "Just Give Me A Reason (feat. Nate Ruess)",
+          "distributor": "P!nk - Topic",
           "duration": "4:03"
         },
         {
-          "rank": 28,
+          "rank": 26,
           "id": "G_FNGJeAWlk",
           "artist": "Jamie Miller",
-          "title": "Babydoll",
+          "title": "Babydoll (feat. Antonio Cipriano)",
           "distributor": "Universal Music Group",
           "duration": "2:59"
         },
         {
-          "rank": 29,
+          "rank": 27,
           "id": "9JQU_3Mx6xY",
           "artist": "Andy Williams",
           "title": "It's the Most Wonderful Time of the Year",
@@ -485,12 +469,28 @@
           "duration": "2:32"
         },
         {
-          "rank": 30,
+          "rank": 28,
           "id": "cIXnslm1D9Y",
           "artist": "Fuerza Regida",
           "title": "Suzuki",
           "distributor": "Atlantic Records",
           "duration": "1:54"
+        },
+        {
+          "rank": 29,
+          "id": "ItlRNtYGrBQ",
+          "artist": "SIENNA SPIRO",
+          "title": "The End Of The World",
+          "distributor": "Universal Music Group",
+          "duration": "2:51"
+        },
+        {
+          "rank": 30,
+          "id": "xyTlsLakoCU",
+          "artist": "Pentatonix",
+          "title": "Mary, Did You Know?",
+          "distributor": "RCA Records Label",
+          "duration": "3:24"
         }
       ]
     },
@@ -532,10 +532,10 @@
         },
         {
           "rank": 5,
-          "id": "70F5Bq8kPLg",
+          "id": "w0t18LgzTSA",
           "artist": "aespa",
           "title": "KISS N TELL",
-          "distributor": "aespa",
+          "distributor": "WM Japan",
           "duration": "2:46"
         },
         {
@@ -556,14 +556,22 @@
         },
         {
           "rank": 8,
-          "id": "xED4wo87QFE",
-          "artist": "NMIXX",
-          "title": "Heavy Serenade",
-          "distributor": "NMIXX",
-          "duration": "3:01"
+          "id": "5sOgJQ3N03Q",
+          "artist": "코르티스",
+          "title": "REDRED",
+          "distributor": "CORTIS - Topic",
+          "duration": "2:44"
         },
         {
           "rank": 9,
+          "id": "hGqYdubpcCM",
+          "artist": "NMIXX",
+          "title": "Heavy Serenade",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:00"
+        },
+        {
+          "rank": 10,
           "id": "CqQJVpO5vbQ",
           "artist": "검정치마",
           "title": "Ling Ling",
@@ -571,7 +579,7 @@
           "duration": "3:49"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "id": "yQgYjGOCAxQ",
           "artist": "Hearts2Hearts",
           "title": "RUDE!",
@@ -579,7 +587,7 @@
           "duration": "3:20"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "CgmGJZjLmes",
           "artist": "팀",
           "title": "사랑한 만큼",
@@ -587,7 +595,7 @@
           "duration": "4:42"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "nrBsmCzbE0U",
           "artist": "리센느",
           "title": "백화요란 (Inside Out)",
@@ -595,7 +603,7 @@
           "duration": "3:31"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "id": "1uDzUPzS2w8",
           "artist": "리센느",
           "title": "LOVE ATTACK",
@@ -603,7 +611,7 @@
           "duration": "3:02"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "id": "XDzGoMtSqZA",
           "artist": "아일릿",
           "title": "It's Me",
@@ -611,7 +619,7 @@
           "duration": "2:19"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "fKUKduhTP9I",
           "artist": "코드 쿤스트 & DPR IAN",
           "title": "Prankstar",
@@ -619,7 +627,7 @@
           "duration": "3:58"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
@@ -627,7 +635,15 @@
           "duration": "4:02"
         },
         {
-          "rank": 17,
+          "rank": 18,
+          "id": "wKF-mcbwHjo",
+          "artist": "GOT7",
+          "title": "하지하지마",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:17"
+        },
+        {
+          "rank": 19,
           "id": "InCd0ElKUAQ",
           "artist": "최정철",
           "title": "사랑은 왜 해",
@@ -635,7 +651,7 @@
           "duration": "3:59"
         },
         {
-          "rank": 18,
+          "rank": 20,
           "id": "5JkTq9rOYI8",
           "artist": "투모로우바이투게더",
           "title": "Angel Bite",
@@ -643,7 +659,7 @@
           "duration": "2:33"
         },
         {
-          "rank": 19,
+          "rank": 21,
           "id": "-_r_Y5nuHlo",
           "artist": "검정치마",
           "title": "한시 오분 (1:05)",
@@ -651,7 +667,7 @@
           "duration": "4:00"
         },
         {
-          "rank": 20,
+          "rank": 22,
           "id": "v8mCh6TZfEU",
           "artist": "진영",
           "title": "외사랑 (feat. 최유리)",
@@ -659,7 +675,7 @@
           "duration": "3:16"
         },
         {
-          "rank": 21,
+          "rank": 23,
           "id": "P3sRGVn974I",
           "artist": "에이티즈",
           "title": "BAD",
@@ -667,7 +683,7 @@
           "duration": "3:20"
         },
         {
-          "rank": 22,
+          "rank": 24,
           "id": "-ECJuQPvBYU",
           "artist": "Hearts2Hearts",
           "title": "Lemon Tang",
@@ -675,7 +691,7 @@
           "duration": "2:43"
         },
         {
-          "rank": 23,
+          "rank": 25,
           "id": "jWYFI10cZfw",
           "artist": "최유리",
           "title": "생각을 멈추다 보면",
@@ -683,7 +699,7 @@
           "duration": "3:17"
         },
         {
-          "rank": 24,
+          "rank": 26,
           "id": "MUKrZoeA9Rc",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
@@ -691,7 +707,7 @@
           "duration": "4:26"
         },
         {
-          "rank": 25,
+          "rank": 27,
           "id": "DWGROwMNFek",
           "artist": "튜이드",
           "title": "SUN KISS",
@@ -699,7 +715,7 @@
           "duration": "3:01"
         },
         {
-          "rank": 26,
+          "rank": 28,
           "id": "LBhcqYqeu0U",
           "artist": "aespa",
           "title": "LEMONADE",
@@ -707,7 +723,7 @@
           "duration": "3:07"
         },
         {
-          "rank": 27,
+          "rank": 29,
           "id": "HBqH4uJS0PU",
           "artist": "아일릿",
           "title": "Magnetic",
@@ -715,28 +731,12 @@
           "duration": "2:41"
         },
         {
-          "rank": 28,
+          "rank": 30,
           "id": "TQLVa3iVtTw",
           "artist": "식케이 & 릴 모쉬핏",
           "title": "OK OK OK (feat. ZICO)",
           "distributor": "Kakao Entertainment",
           "duration": "2:58"
-        },
-        {
-          "rank": 29,
-          "id": "E5BLkMGxDgQ",
-          "artist": "리도어",
-          "title": "영원은 그렇듯",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:58"
-        },
-        {
-          "rank": 30,
-          "id": "PGADim6UzHE",
-          "artist": "검정치마",
-          "title": "Antifreeze",
-          "distributor": "YG PLUS",
-          "duration": "4:04"
         }
       ]
     },
@@ -754,10 +754,10 @@
         },
         {
           "rank": 2,
-          "id": "Qe1Bj7qIang",
+          "id": "Z0ajuTaHBtM",
           "artist": "Bobby Helms",
           "title": "Jingle Bell Rock",
-          "distributor": "Universal Music Group",
+          "distributor": "Bobby Helms - Topic",
           "duration": "2:11"
         },
         {
@@ -850,11 +850,11 @@
         },
         {
           "rank": 14,
-          "id": "QJ5DOWPGxwg",
+          "id": "Meh4tHXaaGM",
           "artist": "Michael Bublé",
           "title": "It's Beginning to Look a Lot like Christmas",
-          "distributor": "Michael Bublé",
-          "duration": "3:28"
+          "distributor": "143/Reprise",
+          "duration": "3:27"
         },
         {
           "rank": 15,
@@ -946,6 +946,14 @@
         },
         {
           "rank": 26,
+          "id": "mcB_TNU_apI",
+          "artist": "Lil Baby",
+          "title": "Freestyle",
+          "distributor": "Universal Music Group",
+          "duration": "2:43"
+        },
+        {
+          "rank": 27,
           "id": "8RMXigC_SNU",
           "artist": "Lil Baby",
           "title": "In A Minute",
@@ -953,36 +961,28 @@
           "duration": "3:21"
         },
         {
-          "rank": 27,
-          "id": "iwf6NtWnQj0",
+          "rank": 28,
+          "id": "5iASnv_6qDg",
           "artist": "Dan + Shay",
           "title": "Officially Christmas",
-          "distributor": "Dan + Shay",
+          "distributor": "Dan + Shay - Topic",
           "duration": "2:59"
         },
         {
-          "rank": 28,
-          "id": "fRIhCiUVaKs",
+          "rank": 29,
+          "id": "ljAH6jNaApU",
           "artist": "KAROL G, Judeline & rusowsky",
           "title": "BbY WOW",
-          "distributor": "KarolGVEVO",
+          "distributor": "Universal Music Group",
           "duration": "3:46"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "id": "Wi4sYuhpeEw",
           "artist": "Stevie Wonder",
           "title": "What Christmas Means To Me",
           "distributor": "Universal Music Group",
           "duration": "2:28"
-        },
-        {
-          "rank": 30,
-          "id": "as5K53VFLzc",
-          "artist": "Eartha Kitt",
-          "title": "Santa Baby",
-          "distributor": "RCA Records Label",
-          "duration": "3:26"
         }
       ]
     }

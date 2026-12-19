@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:24:26+09:00",
+  "updatedAt": "2026-12-19T19:02:15+09:00",
   "date": "2026-12-19",
   "charts": {
     "ytm_kr": {
@@ -8,22 +8,54 @@
       "tracks": [
         {
           "rank": 1,
-          "id": "fLVljxUkolM",
-          "artist": "MEOMURU",
-          "title": "꿈꾸던 어른이 되었나요?",
+          "id": "qsqvJpOgrWw",
+          "artist": "ILLIT",
+          "title": "You’re Under Arrest",
           "distributor": "Topic 공식 음원",
-          "duration": "3:31"
+          "duration": "3:02"
         },
         {
           "rank": 2,
-          "id": "0hzYOtdtBsc",
-          "artist": "베스티",
-          "title": "연애의 조건 (Love Options)",
+          "id": "7sfOXbNVqv4",
+          "artist": "Kim Gun Mo",
+          "title": "Sol Fa Mi Re Do Si La Sol",
           "distributor": "Topic 공식 음원",
-          "duration": "3:06"
+          "duration": "3:17"
         },
         {
           "rank": 3,
+          "id": "JJx_WQXOeK0",
+          "artist": "MEOMURU",
+          "title": "꿈꾸던 어른이 되었나요?",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:28"
+        },
+        {
+          "rank": 4,
+          "id": "3m6WCQQWG0I",
+          "artist": "BLOO",
+          "title": "Downtown Baby",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:17"
+        },
+        {
+          "rank": 5,
+          "id": "rhpcH2IwNYg",
+          "artist": "AKMU",
+          "title": "The Guest",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:36"
+        },
+        {
+          "rank": 6,
+          "id": "rA3--S70iXg",
+          "artist": "TRAP CHICK",
+          "title": "Execution Clap (feat. 重音テト)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:12"
+        },
+        {
+          "rank": 7,
           "id": "UVHz23YE1nY",
           "artist": "ILLIT",
           "title": "You’re Under Arrest",
@@ -31,7 +63,47 @@
           "duration": "3:02"
         },
         {
-          "rank": 4,
+          "rank": 8,
+          "id": "hmzlgMhbefo",
+          "artist": "Aiobahn +81, DEMONDICE",
+          "title": "DEMON'S SHOT",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:16"
+        },
+        {
+          "rank": 9,
+          "id": "x1UOAhv4VYA",
+          "artist": "BOL4",
+          "title": "Dancing Cartoon",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:16"
+        },
+        {
+          "rank": 10,
+          "id": "jWwdHeJ8XeU",
+          "artist": "BESTie",
+          "title": "Love Options",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:15"
+        },
+        {
+          "rank": 11,
+          "id": "12s3TIigzeI",
+          "artist": "CODE KUNST, Jung Kook",
+          "title": "Love is Blind (feat. Jung Kook of BTS)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:18"
+        },
+        {
+          "rank": 12,
+          "id": "LEx_rapfBks",
+          "artist": "Lim Young Woong",
+          "title": "Warmth (온기)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:56"
+        },
+        {
+          "rank": 13,
           "id": "rlYOsUfpi3M",
           "artist": "A2O, A2O LITE",
           "title": "NEON",
@@ -39,7 +111,31 @@
           "duration": "3:28"
         },
         {
-          "rank": 5,
+          "rank": 14,
+          "id": "nNgPxwyPDe0",
+          "artist": "조선힙합",
+          "title": "마음의 숲",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:09"
+        },
+        {
+          "rank": 15,
+          "id": "bsgBUM2Mnsw",
+          "artist": "창모 CHANGMO, Hash Swan, ASH ISLAND, 김효은 Keem Hyo-Eun",
+          "title": "BAND",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:06"
+        },
+        {
+          "rank": 16,
+          "id": "nxdxwZztGj0",
+          "artist": "SOYEON",
+          "title": "I’m gonna TOESA (Narr. KIAN84)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:32"
+        },
+        {
+          "rank": 17,
           "id": "rodFpxo7wkE",
           "artist": "RESCENE",
           "title": "With",
@@ -47,39 +143,71 @@
           "duration": "3:11"
         },
         {
-          "rank": 6,
-          "id": "i0zqeEAJEx8",
-          "artist": "최유리",
-          "title": "When I stop thinking",
+          "rank": 18,
+          "id": "9WXjhJOtdLU",
+          "artist": "Loco",
+          "title": "Jebal Gaja",
           "distributor": "Topic 공식 음원",
-          "duration": "3:21"
+          "duration": "3:25"
         },
         {
-          "rank": 7,
-          "id": "SEU4gUmXxrk",
-          "artist": "소연 (SOYEON)",
-          "title": "퇴사할게여 (Narr. 기안84)",
-          "distributor": "Official Audio",
-          "duration": "3:32"
+          "rank": 19,
+          "id": "JoS44cs6Buk",
+          "artist": "Forestella",
+          "title": "This is our Christmas",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:44"
         },
         {
-          "rank": 8,
-          "id": "_IZiw5uqFz8",
-          "artist": "RESCENE",
-          "title": "RESCENE(리센느) _ LOVE ATTACK",
-          "distributor": "Official Audio",
-          "duration": "3:02"
+          "rank": 20,
+          "id": "S4HuuE6j_NU",
+          "artist": "선우정아 sunwoojunga",
+          "title": "Multi Player",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:11"
         },
         {
-          "rank": 9,
-          "id": "re8HXvsK3xM",
-          "artist": "RESCENE",
-          "title": "Inside Out",
-          "distributor": "Official Audio",
+          "rank": 21,
+          "id": "tE_STpBGVcE",
+          "artist": "Lim Young Woong",
+          "title": "Moise",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:48"
+        },
+        {
+          "rank": 22,
+          "id": "PEpWLTge234",
+          "artist": "Lim Young Woong",
+          "title": "Please Be Happy",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:30"
+        },
+        {
+          "rank": 23,
+          "id": "bB8rDZPNjyI",
+          "artist": "Crush",
+          "title": "삐그덕 (seesaw) (feat. 아이유(IU))",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:01"
+        },
+        {
+          "rank": 24,
+          "id": "fLVljxUkolM",
+          "artist": "Iven",
+          "title": "꿈꾸던 어른이 되었나요? 제이팝",
+          "distributor": "Topic 공식 음원",
           "duration": "3:31"
         },
         {
-          "rank": 10,
+          "rank": 25,
+          "id": "o9mHZXcwd7k",
+          "artist": "DEAN",
+          "title": "XOXO (feat. Tabber & Rad Museum)",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:05"
+        },
+        {
+          "rank": 26,
           "id": "R5By6ms2a3Y",
           "artist": "I.O.I",
           "title": "Suddenly",
@@ -87,111 +215,23 @@
           "duration": "3:15"
         },
         {
-          "rank": 11,
-          "id": "6gkpqbiGfYk",
-          "artist": "RESCENE(리센느)",
-          "title": "Deja Vu",
-          "distributor": "Official Audio",
-          "duration": "3:05"
-        },
-        {
-          "rank": 12,
-          "id": "v39uoOIoOhI",
-          "artist": "WOODZ",
-          "title": "Drowning",
-          "distributor": "Official Audio",
-          "duration": "4:05"
-        },
-        {
-          "rank": 13,
-          "id": "tSSI7ntBKIs",
-          "artist": "CORTIS",
-          "title": "REDRED",
-          "distributor": "Official Audio",
-          "duration": "2:44"
-        },
-        {
-          "rank": 14,
-          "id": "eWEDcMHDdJY",
-          "artist": "IVE",
-          "title": "Looks Can Kill",
-          "distributor": "Official Audio",
-          "duration": "3:16"
-        },
-        {
-          "rank": 15,
-          "id": "M0krEnQSBw0",
-          "artist": "ShadowByYoongi",
-          "title": "BIGBANG 'GiiiRIP' Lyrics (빅뱅 기립 가사) [Color Coded Han_Rom_Eng] | ShadowByYoongi",
+          "rank": 27,
+          "id": "nVf33gA_rMk",
+          "artist": "Ashatree, YEOJEONHI",
+          "title": "White Winter(2027)",
           "distributor": "Topic 공식 음원",
-          "duration": "5:06"
+          "duration": "3:14"
         },
         {
-          "rank": 16,
-          "id": "dFCjLmloWHs",
-          "artist": "ATEEZ",
-          "title": "BAD (Japanese Ver.)",
-          "distributor": "Official Audio",
-          "duration": "2:36"
-        },
-        {
-          "rank": 17,
-          "id": "9FisSGtzlTE",
-          "artist": "Rescene 리센느 Pretty Girl",
-          "title": "Lyrics [Color Coded/ENG/HAN/ROM/가사]",
+          "rank": 28,
+          "id": "o_iqqiJFSyY",
+          "artist": "LEE MU JIN",
+          "title": "Pastel",
           "distributor": "Topic 공식 음원",
-          "duration": "3:33"
+          "duration": "3:19"
         },
         {
-          "rank": 18,
-          "id": "LKQbJiaYjtw",
-          "artist": "TAEYEON",
-          "title": "BANSANKA",
-          "distributor": "Topic 공식 음원",
-          "duration": "4:21"
-        },
-        {
-          "rank": 19,
-          "id": "h2tGeLiN-LM",
-          "artist": "Crush",
-          "title": "seesaw",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:24"
-        },
-        {
-          "rank": 20,
-          "id": "mLa4bzMxUg8",
-          "artist": "AKMU",
-          "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지(How can I love the heartbreak, you're the one I love)",
-          "distributor": "Topic 공식 음원",
-          "duration": "4:47"
-        },
-        {
-          "rank": 21,
-          "id": "BWzm2DwGPg0",
-          "artist": "Jinyoung",
-          "title": "One-sided love",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:25"
-        },
-        {
-          "rank": 22,
-          "id": "jqbtZ25qJX0",
-          "artist": "Sung Si Kyung",
-          "title": "Every Moment Of You",
-          "distributor": "Topic 공식 음원",
-          "duration": "4:13"
-        },
-        {
-          "rank": 23,
-          "id": "TZ1RBJBe2q0",
-          "artist": "HWASA",
-          "title": "Good Goodbye",
-          "distributor": "Official Audio",
-          "duration": "3:43"
-        },
-        {
-          "rank": 24,
+          "rank": 29,
           "id": "yrG9LlpXuCY",
           "artist": "ILLIT",
           "title": "It's Me",
@@ -199,52 +239,12 @@
           "duration": "3:43"
         },
         {
-          "rank": 25,
-          "id": "kKf4_VMlKec",
-          "artist": "HANRORO",
-          "title": "사랑하게 될 거야",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:13"
-        },
-        {
-          "rank": 26,
-          "id": "YvHJWZBfUJs",
-          "artist": "Roy Kim",
-          "title": "If You Ask Me What Love Is",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:30"
-        },
-        {
-          "rank": 27,
-          "id": "IHtHIipVldQ",
-          "artist": "AKMU",
-          "title": "Joy, Sorrow, A Beautiful Heart",
-          "distributor": "Official Audio",
-          "duration": "4:38"
-        },
-        {
-          "rank": 28,
-          "id": "gUUt5uTmXhQ",
-          "artist": "CODE KUNST, Jung Kook",
-          "title": "Love is Blind",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:14"
-        },
-        {
-          "rank": 29,
-          "id": "QD1fDRVEGUs",
-          "artist": "EXO",
-          "title": "初雪 The First Snow",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:08"
-        },
-        {
           "rank": 30,
-          "id": "AXx3pu6YQmQ",
-          "artist": "HANRORO",
-          "title": "0+0",
-          "distributor": "Official Audio",
-          "duration": "3:13"
+          "id": "IQI2qaqHFlg",
+          "artist": "BIGBANG",
+          "title": "GiiiRIP",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:45"
         }
       ]
     },
@@ -254,198 +254,70 @@
       "tracks": [
         {
           "rank": 1,
-          "id": "1PJ7lbi11FA",
-          "artist": "Lady Gaga, Bruno Mars",
-          "title": "Die With A Smile",
+          "id": "9p91JY-rPfM",
+          "artist": "YoungBoy Never Broke Again",
+          "title": "Exit",
           "distributor": "Topic 공식 음원",
-          "duration": "4:10"
+          "duration": "2:54"
         },
         {
           "rank": 2,
-          "id": "byxFUKxhT3s",
-          "artist": "Alex Warren",
-          "title": "Ordinary",
-          "distributor": "Official Audio",
-          "duration": "3:06"
+          "id": "fRyhqobl0sk",
+          "artist": "Mariah Carey",
+          "title": "All I Want for Christmas Is You",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:02"
         },
         {
           "rank": 3,
-          "id": "4ihp0n_JcDE",
-          "artist": "Taylor Swift",
-          "title": "The Fate of Ophelia",
+          "id": "bsYzrbOzq6M",
+          "artist": "Lil Kitty",
+          "title": "20 BANDZ",
           "distributor": "Topic 공식 음원",
-          "duration": "3:43"
+          "duration": "2:18"
         },
         {
           "rank": 4,
-          "id": "TuzfXgUpboA",
-          "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI",
-          "title": "Golden",
+          "id": "GJvGf_ifiKw",
+          "artist": "Wham!",
+          "title": "Last Christmas",
           "distributor": "Topic 공식 음원",
-          "duration": "3:15"
+          "duration": "4:23"
         },
         {
           "rank": 5,
-          "id": "XGNmfEoThx8",
-          "artist": "Morgan Wallen, Tate McRae",
-          "title": "What I Want",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:07"
-        },
-        {
-          "rank": 6,
-          "id": "7sxVHYZ_PnA",
-          "artist": "Harry Styles",
-          "title": "Aperture",
-          "distributor": "",
-          "duration": "5:52"
-        },
-        {
-          "rank": 7,
-          "id": "msGuqelopMA",
-          "artist": "Justin Bieber",
-          "title": "DAISIES (Audio)",
-          "distributor": "Official Audio",
-          "duration": "2:57"
-        },
-        {
-          "rank": 8,
-          "id": "PpBzlRZ6VAE",
-          "artist": "Bruno Mars",
-          "title": "Risk It All",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:13"
-        },
-        {
-          "rank": 9,
-          "id": "yzuhqY-RoIM",
-          "artist": "SIENNA SPIRO",
-          "title": "Die On This Hill",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:34"
-        },
-        {
-          "rank": 10,
-          "id": "h_3poofTbKc",
-          "artist": "Teddy Swims",
-          "title": "Lose Control",
-          "distributor": "Topic 공식 음원",
-          "duration": "4:27"
-        },
-        {
-          "rank": 11,
-          "id": "NeUdqW2X9c0",
-          "artist": "Sabrina Carpenter",
-          "title": "Tears",
-          "distributor": "Topic 공식 음원",
-          "duration": "2:40"
-        },
-        {
-          "rank": 12,
-          "id": "10XoeA5vQXQ",
-          "artist": "Olivia Rodrigo",
-          "title": "drop dead",
-          "distributor": "Official Audio",
-          "duration": "3:46"
-        },
-        {
-          "rank": 13,
-          "id": "zLhDdFGkvzI",
-          "artist": "Morgan Wallen",
-          "title": "I Got Better (Audio)",
-          "distributor": "Official Audio",
-          "duration": "3:26"
-        },
-        {
-          "rank": 14,
-          "id": "qKOMEWKrvb4",
-          "artist": "Benson Boone",
-          "title": "Beautiful Things",
-          "distributor": "Official Audio",
-          "duration": "2:57"
-        },
-        {
-          "rank": 15,
-          "id": "R_J3pz33Qwc",
-          "artist": "Laufey",
-          "title": "Madwoman",
-          "distributor": "Official Audio",
-          "duration": "4:00"
-        },
-        {
-          "rank": 16,
-          "id": "WB8_iCbRWVI",
-          "artist": "Dave, Tems",
-          "title": "Raindance",
-          "distributor": "Topic 공식 음원",
-          "duration": "4:15"
-        },
-        {
-          "rank": 17,
-          "id": "ejEzHE5ZMT8",
-          "artist": "Leon Thomas",
-          "title": "MUTT (Audio)",
-          "distributor": "Official Audio",
-          "duration": "3:14"
-        },
-        {
-          "rank": 18,
-          "id": "hnOcJIa85sw",
-          "artist": "Tyla",
-          "title": "CHANEL",
+          "id": "4H2_-DEICfU",
+          "artist": "Icewear Vezzo",
+          "title": "It's All on U (feat. Kodak Black)",
           "distributor": "Topic 공식 음원",
           "duration": "2:47"
         },
         {
-          "rank": 19,
-          "id": "VMZstrEx71E",
-          "artist": "Doechii, SZA",
-          "title": "girl, get up.",
+          "rank": 6,
+          "id": "O1x-hOOrl5E",
+          "artist": "Brenda Lee",
+          "title": "Rockin' Around The Christmas Tree",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:07"
+        },
+        {
+          "rank": 7,
+          "id": "6qz_nkDlcQo",
+          "artist": "Stray Kids",
+          "title": "Irreplaceable",
           "distributor": "Topic 공식 음원",
           "duration": "3:07"
         },
         {
-          "rank": 20,
-          "id": "lh_BpPNIlek",
-          "artist": "Shaboozey",
-          "title": "A Bar Song (Tipsy)",
+          "rank": 8,
+          "id": "lFQdcPTTzSg",
+          "artist": "Shakira, Burna Boy",
+          "title": "Dai Dai",
           "distributor": "Topic 공식 음원",
-          "duration": "2:53"
+          "duration": "3:44"
         },
         {
-          "rank": 21,
-          "id": "Wj6cJhJxyVc",
-          "artist": "Cameron Whitcomb",
-          "title": "Kingdom of Fear",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:04"
-        },
-        {
-          "rank": 22,
-          "id": "iREsvkj12Hw",
-          "artist": "Kanye West, Ye",
-          "title": "FATHER",
-          "distributor": "Topic 공식 음원",
-          "duration": "2:16"
-        },
-        {
-          "rank": 23,
-          "id": "oyK-5gF91Ss",
-          "artist": "Heaven Marina, HoodTrophy Bino",
-          "title": "Drip Drop",
-          "distributor": "Topic 공식 음원",
-          "duration": "2:23"
-        },
-        {
-          "rank": 24,
-          "id": "8kXEvjYpSnA",
-          "artist": "Dua Lipa",
-          "title": "Training Season",
-          "distributor": "Topic 공식 음원",
-          "duration": "3:33"
-        },
-        {
-          "rank": 25,
+          "rank": 9,
           "id": "4coEImJ9JIs",
           "artist": "Ella Langley",
           "title": "Choosin' Texas",
@@ -453,44 +325,172 @@
           "duration": "3:54"
         },
         {
-          "rank": 26,
-          "id": "LccxmyX9kdo",
-          "artist": "The 046",
-          "title": "I.S.P.",
+          "rank": 10,
+          "id": "bbkXf7gh2iE",
+          "artist": "Paul Fey",
+          "title": "“Carol of the Bells” Starts Quietly… Then the Organ EXPLODES! 😳",
+          "distributor": "",
+          "duration": "4:02"
+        },
+        {
+          "rank": 11,
+          "id": "oH4WG1x_KR8",
+          "artist": "The Ronettes",
+          "title": "Sleigh Ride",
           "distributor": "Topic 공식 음원",
-          "duration": "2:44"
+          "duration": "3:02"
+        },
+        {
+          "rank": 12,
+          "id": "tdS3ijuqxW4",
+          "artist": "Lenin Ramirez",
+          "title": "Todo Lo Fue",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:13"
+        },
+        {
+          "rank": 13,
+          "id": "g-HR0e4gLzQ",
+          "artist": "Justin Bieber",
+          "title": "Mistletoe",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:03"
+        },
+        {
+          "rank": 14,
+          "id": "c0UF1RFRqhQ",
+          "artist": "Dalvin La Melodia, El Blachy",
+          "title": "Alma Rota",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:06"
+        },
+        {
+          "rank": 15,
+          "id": "ZSRzCbpIxZo",
+          "artist": "Sia",
+          "title": "Snowman",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:46"
+        },
+        {
+          "rank": 16,
+          "id": "DShU-ly9BdM",
+          "artist": "Rauw Alejandro, Grand Theft Auto VI",
+          "title": "Macacoa 2000 (from GTAVI: The Album)",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:54"
+        },
+        {
+          "rank": 17,
+          "id": "av7GQ1oizN0",
+          "artist": "Anuel AA",
+          "title": "Vuelve",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:51"
+        },
+        {
+          "rank": 18,
+          "id": "x30_IHP1x3s",
+          "artist": "Drake",
+          "title": "Janice STFU",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:58"
+        },
+        {
+          "rank": 19,
+          "id": "YxyHh1llzH8",
+          "artist": "Belly Gang Kushington, 21 Savage",
+          "title": "WTF GOIN (feat. 21 Savage)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:05"
+        },
+        {
+          "rank": 20,
+          "id": "xyTlsLakoCU",
+          "artist": "Pentatonix",
+          "title": "Mary, Did You Know?",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:24"
+        },
+        {
+          "rank": 21,
+          "id": "H8YvZSISwtI",
+          "artist": "Horror Skunx",
+          "title": "Freaky Holidays (Goon God)",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:28"
+        },
+        {
+          "rank": 22,
+          "id": "mo-dn4FsXrY",
+          "artist": "Chris Brown",
+          "title": "This Christmas",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:18"
+        },
+        {
+          "rank": 23,
+          "id": "tZmY4L4cfus",
+          "artist": "Dean Martin",
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "distributor": "Topic 공식 음원",
+          "duration": "1:58"
+        },
+        {
+          "rank": 24,
+          "id": "lNwY0cZLNes",
+          "artist": "Fatt Smaxk",
+          "title": "BANKS HOUSE",
+          "distributor": "Topic 공식 음원",
+          "duration": "2:06"
+        },
+        {
+          "rank": 25,
+          "id": "vFTDG5Kt3_U",
+          "artist": "Boyz II Men",
+          "title": "Let It Snow (2020 Holiday Edition) (feat. Brian McKnight)",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:04"
+        },
+        {
+          "rank": 26,
+          "id": "hmzlgMhbefo",
+          "artist": "Aiobahn +81, DEMONDICE",
+          "title": "DEMON'S SHOT",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:16"
         },
         {
           "rank": 27,
-          "id": "RFYdNGHhkzc",
-          "artist": "Bebe Rexha, Faithless",
-          "title": "New Religion",
+          "id": "ljAH6jNaApU",
+          "artist": "KAROL G, Judeline, rusowsky",
+          "title": "BbY WOW",
           "distributor": "Topic 공식 음원",
-          "duration": "2:57"
+          "duration": "3:46"
         },
         {
           "rank": 28,
-          "id": "akiAh12Vt-U",
-          "artist": "Jamie Miller",
-          "title": "Babydoll",
-          "distributor": "Official Audio",
-          "duration": "2:59"
+          "id": "m75VnZc4yvk",
+          "artist": "Squash",
+          "title": "Shame On You (FDO)",
+          "distributor": "Topic 공식 음원",
+          "duration": "3:39"
         },
         {
           "rank": 29,
-          "id": "3PJC6uPIekc",
-          "artist": "Taylor Swift",
-          "title": "Opalite",
-          "distributor": "Official Audio",
-          "duration": "3:59"
+          "id": "KAADfSp4n-U",
+          "artist": "Natanael Cano, Tito Double P, Victor Mendivil, Ovi",
+          "title": "DMX (Olivia La Flaka 2)",
+          "distributor": "Topic 공식 음원",
+          "duration": "4:46"
         },
         {
           "rank": 30,
-          "id": "PsNckSIjamU",
-          "artist": "BigXthaPlug, Post Malone",
-          "title": "Cold",
-          "distributor": "Official Audio",
-          "duration": "3:09"
+          "id": "cIXnslm1D9Y",
+          "artist": "Fuerza Regida",
+          "title": "Suzuki",
+          "distributor": "Topic 공식 음원",
+          "duration": "1:54"
         }
       ]
     },

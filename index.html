@@ -1,0 +1,2173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#0f1115" />
+  <title>고음질 아트트랙 플레이어</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="아트트랙" />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181c24;
+      --card-inner: #12161e;
+      --border: #2a303d;
+      --text: #f3f5f9;
+      --muted: #98a2b3;
+      --accent: #00d344;
+      --accent-hover: #00b83b;
+      --warn-bg: #2d2312;
+      --warn-border: #59441d;
+      --warn-text: #f7c948;
+      --err-bg: #32181c;
+      --err-text: #ff7b89;
+      --ok-bg: #132c1d;
+      --ok-text: #4ade80;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    html.legacy-android-insets {
+      --safe-top: 44px;
+      --safe-bottom: 18px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      overflow: hidden;
+    }
+    body {
+      padding: 0 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+    .app {
+      width: 100%;
+      max-width: 560px;
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .top-pane {
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: calc(var(--safe-top, 0px) + 16px);
+      padding-bottom: 12px;
+      background: var(--bg);
+      z-index: 2;
+    }
+    .scroll-pane {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-y: contain;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-bottom: calc(var(--safe-bottom, 0px) + 28px);
+      scrollbar-width: thin;
+      scrollbar-color: #2e3647 transparent;
+    }
+    .scroll-pane::-webkit-scrollbar {
+      width: 6px;
+    }
+    .scroll-pane::-webkit-scrollbar-thumb {
+      background: #2e3647;
+      border-radius: 999px;
+    }
+    @media (max-height: 540px) {
+      html, body {
+        height: auto;
+        overflow-y: auto;
+      }
+      .app {
+        height: auto;
+        overflow: visible;
+      }
+      .scroll-pane {
+        overflow-y: visible;
+      }
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .badge-date {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    /* 기본값 display: block — JS가 차단된 모바일 기본 HTML 뷰어에서도 안내 배너가 반드시 보이도록 반전 설계 */
+    .notice {
+      display: block;
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border: 1px solid var(--warn-border);
+      border-radius: 12px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+      line-height: 1.55;
+    }
+    .notice strong { color: #ffe082; }
+    .notice code {
+      background: rgba(0, 0, 0, 0.35);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 11.5px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .quick-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    button, a.btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: #232936;
+      color: var(--text);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    button:hover, a.btn:hover { background: #2e3647; }
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #07150b;
+      border-color: transparent;
+      font-weight: 700;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .url-box {
+      margin-top: 9px;
+      background: #10131a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      color: var(--muted);
+      word-break: break-all;
+      user-select: all;
+    }
+    .player-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #090b0f;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #202531;
+    }
+    .player-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .fallback-stage {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      gap: 10px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .fallback-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(9, 11, 15, 0.78);
+      backdrop-filter: blur(3px);
+    }
+    .fallback-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 9px;
+      max-width: 90%;
+    }
+    .fallback-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .fallback-desc {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .fallback-btns {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 2px;
+    }
+    .now-playing {
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .now-title {
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .now-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .controls {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .option-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+    .option-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .track-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .track {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-inner);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .track:hover { border-color: #3b4457; }
+    .track.active {
+      border-color: var(--accent);
+      background: #14221a;
+    }
+    .track-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .rank {
+      font-size: 14.5px;
+      font-weight: 800;
+      width: 22px;
+      text-align: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      object-fit: cover;
+      background: #0b0d12;
+      flex-shrink: 0;
+      border: 1px solid #252b37;
+    }
+    .meta { min-width: 0; }
+    .meta-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .meta-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .track-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .status {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #232936;
+      color: var(--muted);
+    }
+    .status.ok { background: var(--ok-bg); color: var(--ok-text); }
+    .status.err { background: var(--err-bg); color: var(--err-text); }
+    .mini-link {
+      font-size: 11px;
+      padding: 5px 8px;
+      border-radius: 6px;
+    }
+    details.builder {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    details.builder summary {
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      user-select: none;
+    }
+    .builder-body {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .builder-hint {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    textarea.id-input {
+      width: 100%;
+      min-height: 68px;
+      background: #10131a;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      resize: vertical;
+    }
+    .log {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+      white-space: pre-line;
+      max-height: 150px;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="top-pane">
+      <div class="header">
+      <h1 id="page-heading">고음질 아트트랙 플레이어</h1>
+      <span id="badge-date" class="badge-date">기본 TOP 30</span>
+    </div>
+
+    <!-- Android 앱 내부에서만 표시되는 배터리 최적화 해제 안내 (일반 브라우저 및 권한 허용 후 자동 숨김) -->
+    <div id="android-bg-bar" class="notice" style="display:none;">
+      <strong>백그라운드 재생 안정화 안내:</strong> 화면을 끈 채 끊김 없이 들으려면 배터리 사용량을 <strong>제한 없음</strong>으로 허용해 주세요.
+      <div style="margin-top:8px;">
+        <button id="android-battery-btn" type="button" class="btn-primary" style="width:100%;">배터리 백그라운드 제한 해제 (권장)</button>
+      </div>
+    </div>
+
+    <!-- 1차 방어선: JS가 막힌 스마트폰 기본 HTML 뷰어에서도 즉시 표시되는 안내 배너 (HTTP/HTTPS 정상 실행 시 JS가 자동 숨김) -->
+    <div id="env-notice" class="notice">
+      <strong>기본 HTML 뷰어(자바스크립트 제한 환경) 안내:</strong> 스마트폰 파일 앱에서 직접 열면 기본 뷰어가 스크립트와 임베드 플레이어를 차단합니다. 지금 화면에서도 아래 수록곡의 <strong>YT</strong> 링크는 바로 작동하며, 자체 연속 재생 플레이어를 쓰려면 <strong>Chrome/브라우저에서 <code>https://yk9-hong.github.io/hq-player-web/</code> 주소(또는 <code>?ids=...</code> 공유 링크)로 접속</strong>하세요.
+    </div>
+
+    <!-- 임베드 플레이어 영역 (정적 폴백 내장 -> JS 실행 시 환경에 맞게 마운트) -->
+    <div class="card">
+      <div id="player-mount" class="player-wrap">
+        <div class="fallback-stage">
+          <div class="fallback-content">
+            <div class="fallback-title">유튜브 연속 재생 바로가기</div>
+            <div class="fallback-desc">현재 뷰어에서는 임베드 스크립트가 비활성화되어 있습니다. 아래 버튼을 누르면 유튜브에서 연속 재생됩니다.</div>
+            <div class="fallback-btns">
+              <a class="btn btn-primary" href="https://www.youtube.com/watch_videos?video_ids=JJx_WQXOeK0,jWwdHeJ8XeU,qsqvJpOgrWw,Wu5FY8J6P8Q,I0_ZXHzKysc,ZThVobEtp_o,ZDoH5dQ58ps,AlNEtjBX1wU,Y29ju9t1zS0,_bWN1LYQHvI,q2qpjQ_FucI,hCRPgfP3V2Q,Hu8MeS5q6JU,8TrAOJPG2-Y,bB8rDZPNjyI,DMcRIihAq9Q,ZcHRydIz0eM,sgxwL8V39Lc,jWYFI10cZfw,Na_sJ7XtDl0,BD3MbtUBuTM,iT267zwmFBw,Xrm3boJDpXQ,aXV0lWLBCu0,LXIh4lp6t9o,R7cHKQ2rw7w,FzPuvQ4NJI0,IQI2qaqHFlg,ueoW3TiBuoc,tVMc1KoI31k" target="_blank" rel="noopener noreferrer">▶ 유튜브에서 연속 재생 열기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="now-playing">
+        <div>
+          <div id="now-title" class="now-title">1위. 꿈꾸던 어른이 되었나요?</div>
+          <div id="now-sub" class="now-sub">머무르 (MEOMURU) · 3:28</div>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="prev-btn" type="button">이전 곡</button>
+        <button id="toggle-btn" type="button" class="btn-primary">재생 / 일시정지</button>
+        <button id="next-btn" type="button">다음 곡</button>
+      </div>
+    </div>
+    </div>
+
+    <div id="scroll-pane" class="scroll-pane">
+    <!-- 트랙 리스트 (정적 HTML 사전 렌더링 포함 -> JS 실행 시 URL 파라미터 반영 재렌더링) -->
+    <div class="card">
+      <div class="option-row">
+        <span id="track-count-label">수록곡 목록 (30곡)</span>
+        <label>
+          <input type="checkbox" id="auto-skip" checked /> 자동 스킵 (오류 곡)
+        </label>
+      </div>
+      <div id="track-list" class="track-list">
+        <div class="track active">
+          <div class="track-left">
+            <div class="rank">1</div>
+            <div class="meta">
+              <div class="meta-title">꿈꾸던 어른이 되었나요?</div>
+              <div class="meta-sub">머무르 (MEOMURU) · Sound Republica · 3:28</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=JJx_WQXOeK0" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">2</div>
+            <div class="meta">
+              <div class="meta-title">연애의 조건 (Love Options)</div>
+              <div class="meta-sub">베스티 (BESTie) · Kakao Entertainment · 3:15</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=jWwdHeJ8XeU" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">3</div>
+            <div class="meta">
+              <div class="meta-title">체포하겠어 (You’re Under Arrest)</div>
+              <div class="meta-sub">아일릿 (ILLIT) · HYBE · 3:02</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=qsqvJpOgrWw" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">4</div>
+            <div class="meta">
+              <div class="meta-title">Love wins all</div>
+              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 4:32</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Wu5FY8J6P8Q" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">5</div>
+            <div class="meta">
+              <div class="meta-title">Blueming</div>
+              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:38</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=I0_ZXHzKysc" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">6</div>
+            <div class="meta">
+              <div class="meta-title">Celebrity</div>
+              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:16</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ZThVobEtp_o" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">7</div>
+            <div class="meta">
+              <div class="meta-title">가을 아침 (Autumn morning)</div>
+              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:39</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ZDoH5dQ58ps" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">8</div>
+            <div class="meta">
+              <div class="meta-title">바이, 썸머 (Bye, Summer)</div>
+              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:39</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=AlNEtjBX1wU" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">9</div>
+            <div class="meta">
+              <div class="meta-title">Happening</div>
+              <div class="meta-sub">AKMU (악뮤) · Topic 공식 음원 · 3:45</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Y29ju9t1zS0" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">10</div>
+            <div class="meta">
+              <div class="meta-title">Give Love</div>
+              <div class="meta-sub">AKMU (악뮤) · Topic 공식 음원 · 2:57</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=_bWN1LYQHvI" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">11</div>
+            <div class="meta">
+              <div class="meta-title">괴물 (Monster)</div>
+              <div class="meta-sub">DAY6 (데이식스) · Topic 공식 음원 · 3:37</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=q2qpjQ_FucI" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">12</div>
+            <div class="meta">
+              <div class="meta-title">Gravity</div>
+              <div class="meta-sub">태연 (TAEYEON) · Topic 공식 음원 · 4:00</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=hCRPgfP3V2Q" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">13</div>
+            <div class="meta">
+              <div class="meta-title">11:11</div>
+              <div class="meta-sub">태연 (TAEYEON) · Topic 공식 음원 · 3:44</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Hu8MeS5q6JU" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">14</div>
+            <div class="meta">
+              <div class="meta-title">그대네요 (Duet With 아이유)</div>
+              <div class="meta-sub">성시경 (Sung Si Kyung) · Topic 공식 음원 · 4:35</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=8TrAOJPG2-Y" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">15</div>
+            <div class="meta">
+              <div class="meta-title">삐그덕 (seesaw)</div>
+              <div class="meta-sub">크러쉬 (Crush) · Topic 공식 음원 · 3:01</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=bB8rDZPNjyI" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">16</div>
+            <div class="meta">
+              <div class="meta-title">여행</div>
+              <div class="meta-sub">볼빨간사춘기 (BOL4) · Topic 공식 음원 · 3:41</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=DMcRIihAq9Q" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">17</div>
+            <div class="meta">
+              <div class="meta-title">If You Ask Me What Love Is</div>
+              <div class="meta-sub">로이킴 (Roy Kim) · Topic 공식 음원 · 3:44</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ZcHRydIz0eM" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">18</div>
+            <div class="meta">
+              <div class="meta-title">0+0</div>
+              <div class="meta-sub">한로로 (HANRORO) · Topic 공식 음원 · 3:12</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=sgxwL8V39Lc" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">19</div>
+            <div class="meta">
+              <div class="meta-title">생각을 멈추다 보면</div>
+              <div class="meta-sub">최유리 (Choi Yu Ree) · Topic 공식 음원 · 3:17</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=jWYFI10cZfw" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">20</div>
+            <div class="meta">
+              <div class="meta-title">건물 사이에 피어난 장미 (Rose Blossom)</div>
+              <div class="meta-sub">하이키 (H1-KEY) · Topic 공식 음원 · 3:16</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Na_sJ7XtDl0" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">21</div>
+            <div class="meta">
+              <div class="meta-title">뜨거운 안녕 (ft. 성시경)</div>
+              <div class="meta-sub">싸이 (Psy) · Topic 공식 음원 · 3:30</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=BD3MbtUBuTM" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">22</div>
+            <div class="meta">
+              <div class="meta-title">어땠을까 (ft. 박정현)</div>
+              <div class="meta-sub">싸이 (Psy) · Topic 공식 음원 · 4:05</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=iT267zwmFBw" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">23</div>
+            <div class="meta">
+              <div class="meta-title">신청곡 (Your Untold Story)</div>
+              <div class="meta-sub">이소라 (Lee Sora) · Topic 공식 음원 · 4:28</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Xrm3boJDpXQ" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">24</div>
+            <div class="meta">
+              <div class="meta-title">Even If I Wake Up Alone</div>
+              <div class="meta-sub">이창섭 (LEECHANGSUB) · Topic 공식 음원 · 4:20</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=aXV0lWLBCu0" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">25</div>
+            <div class="meta">
+              <div class="meta-title">Break The Silence</div>
+              <div class="meta-sub">김성규 (Kim Sung Kyu) · Topic 공식 음원 · 3:15</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=LXIh4lp6t9o" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">26</div>
+            <div class="meta">
+              <div class="meta-title">Good night (Feat. ASH ISLAND)</div>
+              <div class="meta-sub">비오 (BE&#x27;O) · Topic 공식 음원 · 2:40</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=R7cHKQ2rw7w" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">27</div>
+            <div class="meta">
+              <div class="meta-title">Hugs &amp; Kisses</div>
+              <div class="meta-sub">지수 (JISOO) · Topic 공식 음원 · 3:10</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=FzPuvQ4NJI0" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">28</div>
+            <div class="meta">
+              <div class="meta-title">GiiiRIP</div>
+              <div class="meta-sub">BIGBANG · Topic 공식 음원 · 2:45</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=IQI2qaqHFlg" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">29</div>
+            <div class="meta">
+              <div class="meta-title">Insomnia</div>
+              <div class="meta-sub">유키카 (YUKIKA) · Topic 공식 음원 · 3:28</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ueoW3TiBuoc" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+        <div class="track">
+          <div class="track-left">
+            <div class="rank">30</div>
+            <div class="meta">
+              <div class="meta-title">Snowball</div>
+              <div class="meta-sub">엔플라잉 (N.Flying) · Topic 공식 음원 · 3:19</div>
+            </div>
+          </div>
+          <div class="track-right">
+            <span class="status">대기</span>
+            <a class="btn mini-link" href="https://www.youtube.com/watch?v=tVMc1KoI31k" target="_blank" rel="noopener noreferrer">YT</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- URL 파라미터(?ids=...) 플레이리스트 생성기 -->
+    <details class="builder">
+      <summary>목록 직접 입력 / 전용 플레이어 링크(?ids=...) 생성</summary>
+      <div class="builder-body">
+        <div class="builder-hint">
+          Gemini가 추출한 유튜브 Video ID 목록, 개별 유튜브 링크, 또는 <code>watch_videos?video_ids=...</code> 주소를 붙여넣으면 즉시 플레이리스트가 교체되고 공유용 <code>?ids=...</code> 링크가 복사됩니다.
+        </div>
+        <textarea id="custom-ids-input" class="id-input" placeholder="예: JJx_WQXOeK0, jWwdHeJ8XeU, qsqvJpOgrWw 또는 유튜브 링크 여러 줄"></textarea>
+        <div class="quick-actions">
+          <button id="apply-ids-btn" type="button" class="btn-primary">목록 적용 & 전용 링크 복사</button>
+          <button id="reset-ids-btn" type="button">기본 TOP 30으로 초기화</button>
+        </div>
+        <div class="section-label" style="margin-top:4px;margin-bottom:0;">
+          <span>현재 목록 공유 링크 (?ids=...)</span>
+          <button id="copy-share-btn" type="button" class="mini-link">링크 복사</button>
+        </div>
+        <div id="share-url-box" class="url-box"></div>
+        <div id="apk-download-row" style="margin-top:6px;">
+          <a class="btn" href="./hq-player.apk" download="hq-player.apk" style="width:100%;">Android 백그라운드 앱 (APK) 다운로드</a>
+        </div>
+      </div>
+    </details>
+
+    <!-- 진단 로그 -->
+    <div class="card">
+      <div id="diag-log" class="log">초기화 대기 중...</div>
+    </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const DEFAULT_TRACKS = [
+        {
+          rank: 1,
+          artist: "머무르 (MEOMURU)",
+          title: "꿈꾸던 어른이 되었나요?",
+          distributor: "Sound Republica",
+          duration: "3:28",
+          id: "JJx_WQXOeK0",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 2,
+          artist: "베스티 (BESTie)",
+          title: "연애의 조건 (Love Options)",
+          distributor: "Kakao Entertainment",
+          duration: "3:15",
+          id: "jWwdHeJ8XeU",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 3,
+          artist: "아일릿 (ILLIT)",
+          title: "체포하겠어 (You’re Under Arrest)",
+          distributor: "HYBE",
+          duration: "3:02",
+          id: "qsqvJpOgrWw",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 4,
+          artist: "아이유 (IU)",
+          title: "Love wins all",
+          distributor: "Topic 공식 음원",
+          duration: "4:32",
+          id: "Wu5FY8J6P8Q",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 5,
+          artist: "아이유 (IU)",
+          title: "Blueming",
+          distributor: "Topic 공식 음원",
+          duration: "3:38",
+          id: "I0_ZXHzKysc",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 6,
+          artist: "아이유 (IU)",
+          title: "Celebrity",
+          distributor: "Topic 공식 음원",
+          duration: "3:16",
+          id: "ZThVobEtp_o",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 7,
+          artist: "아이유 (IU)",
+          title: "가을 아침 (Autumn morning)",
+          distributor: "Topic 공식 음원",
+          duration: "3:39",
+          id: "ZDoH5dQ58ps",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 8,
+          artist: "아이유 (IU)",
+          title: "바이, 썸머 (Bye, Summer)",
+          distributor: "Topic 공식 음원",
+          duration: "3:39",
+          id: "AlNEtjBX1wU",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 9,
+          artist: "AKMU (악뮤)",
+          title: "Happening",
+          distributor: "Topic 공식 음원",
+          duration: "3:45",
+          id: "Y29ju9t1zS0",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 10,
+          artist: "AKMU (악뮤)",
+          title: "Give Love",
+          distributor: "Topic 공식 음원",
+          duration: "2:57",
+          id: "_bWN1LYQHvI",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 11,
+          artist: "DAY6 (데이식스)",
+          title: "괴물 (Monster)",
+          distributor: "Topic 공식 음원",
+          duration: "3:37",
+          id: "q2qpjQ_FucI",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 12,
+          artist: "태연 (TAEYEON)",
+          title: "Gravity",
+          distributor: "Topic 공식 음원",
+          duration: "4:00",
+          id: "hCRPgfP3V2Q",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 13,
+          artist: "태연 (TAEYEON)",
+          title: "11:11",
+          distributor: "Topic 공식 음원",
+          duration: "3:44",
+          id: "Hu8MeS5q6JU",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 14,
+          artist: "성시경 (Sung Si Kyung)",
+          title: "그대네요 (Duet With 아이유)",
+          distributor: "Topic 공식 음원",
+          duration: "4:35",
+          id: "8TrAOJPG2-Y",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 15,
+          artist: "크러쉬 (Crush)",
+          title: "삐그덕 (seesaw)",
+          distributor: "Topic 공식 음원",
+          duration: "3:01",
+          id: "bB8rDZPNjyI",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 16,
+          artist: "볼빨간사춘기 (BOL4)",
+          title: "여행",
+          distributor: "Topic 공식 음원",
+          duration: "3:41",
+          id: "DMcRIihAq9Q",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 17,
+          artist: "로이킴 (Roy Kim)",
+          title: "If You Ask Me What Love Is",
+          distributor: "Topic 공식 음원",
+          duration: "3:44",
+          id: "ZcHRydIz0eM",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 18,
+          artist: "한로로 (HANRORO)",
+          title: "0+0",
+          distributor: "Topic 공식 음원",
+          duration: "3:12",
+          id: "sgxwL8V39Lc",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 19,
+          artist: "최유리 (Choi Yu Ree)",
+          title: "생각을 멈추다 보면",
+          distributor: "Topic 공식 음원",
+          duration: "3:17",
+          id: "jWYFI10cZfw",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 20,
+          artist: "하이키 (H1-KEY)",
+          title: "건물 사이에 피어난 장미 (Rose Blossom)",
+          distributor: "Topic 공식 음원",
+          duration: "3:16",
+          id: "Na_sJ7XtDl0",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 21,
+          artist: "싸이 (Psy)",
+          title: "뜨거운 안녕 (ft. 성시경)",
+          distributor: "Topic 공식 음원",
+          duration: "3:30",
+          id: "BD3MbtUBuTM",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 22,
+          artist: "싸이 (Psy)",
+          title: "어땠을까 (ft. 박정현)",
+          distributor: "Topic 공식 음원",
+          duration: "4:05",
+          id: "iT267zwmFBw",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 23,
+          artist: "이소라 (Lee Sora)",
+          title: "신청곡 (Your Untold Story)",
+          distributor: "Topic 공식 음원",
+          duration: "4:28",
+          id: "Xrm3boJDpXQ",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 24,
+          artist: "이창섭 (LEECHANGSUB)",
+          title: "Even If I Wake Up Alone",
+          distributor: "Topic 공식 음원",
+          duration: "4:20",
+          id: "aXV0lWLBCu0",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 25,
+          artist: "김성규 (Kim Sung Kyu)",
+          title: "Break The Silence",
+          distributor: "Topic 공식 음원",
+          duration: "3:15",
+          id: "LXIh4lp6t9o",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 26,
+          artist: "비오 (BE'O)",
+          title: "Good night (Feat. ASH ISLAND)",
+          distributor: "Topic 공식 음원",
+          duration: "2:40",
+          id: "R7cHKQ2rw7w",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 27,
+          artist: "지수 (JISOO)",
+          title: "Hugs & Kisses",
+          distributor: "Topic 공식 음원",
+          duration: "3:10",
+          id: "FzPuvQ4NJI0",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 28,
+          artist: "BIGBANG",
+          title: "GiiiRIP",
+          distributor: "Topic 공식 음원",
+          duration: "2:45",
+          id: "IQI2qaqHFlg",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 29,
+          artist: "유키카 (YUKIKA)",
+          title: "Insomnia",
+          distributor: "Topic 공식 음원",
+          duration: "3:28",
+          id: "ueoW3TiBuoc",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        },
+        {
+          rank: 30,
+          artist: "엔플라잉 (N.Flying)",
+          title: "Snowball",
+          distributor: "Topic 공식 음원",
+          duration: "3:19",
+          id: "tVMc1KoI31k",
+          status: "대기",
+          statusType: "",
+          needsMeta: false
+        }
+      ];
+
+      const YT_ID_RE = /^[A-Za-z0-9_-]{11}$/;
+      const STORAGE_KEY = "hq_arttrack_saved_ids_v1";
+      const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
+      const HOSTED_BASE_URL = "https://yk9-hong.github.io/hq-player-web/";
+      const DEFAULT_TRACK_MAP = new Map(DEFAULT_TRACKS.map((t) => [t.id, t]));
+      const isHttpOrigin = window.location.protocol === "http:" || window.location.protocol === "https:";
+
+      const envNoticeEl = document.getElementById("env-notice");
+      const badgeDateEl = document.getElementById("badge-date");
+      const pageHeadingEl = document.getElementById("page-heading");
+      const playerMountEl = document.getElementById("player-mount");
+      const nowTitleEl = document.getElementById("now-title");
+      const nowSubEl = document.getElementById("now-sub");
+      const trackCountLabelEl = document.getElementById("track-count-label");
+      const trackListEl = document.getElementById("track-list");
+      const autoSkipEl = document.getElementById("auto-skip");
+      const diagLogEl = document.getElementById("diag-log");
+      const customIdsInput = document.getElementById("custom-ids-input");
+      const applyIdsBtn = document.getElementById("apply-ids-btn");
+      const resetIdsBtn = document.getElementById("reset-ids-btn");
+      const shareUrlBoxEl = document.getElementById("share-url-box");
+      const copyShareBtn = document.getElementById("copy-share-btn");
+      const prevBtn = document.getElementById("prev-btn");
+      const nextBtn = document.getElementById("next-btn");
+      const toggleBtn = document.getElementById("toggle-btn");
+
+      let tracks = [];
+      let currentIndex = 0;
+      let player = null;
+      let isPlayerReady = false;
+      let ytApiRequested = false;
+      let forceEmbedInLocal = false;
+      let consecutiveErrors = 0;
+      let pendingAutoPlay = false;
+
+      function appendLog(msg) {
+        const time = new Date().toLocaleTimeString("ko-KR", { hour12: false });
+        const prev = diagLogEl.textContent === "초기화 대기 중..." ? "" : "\n" + diagLogEl.textContent;
+        diagLogEl.textContent = "[" + time + "] " + msg + prev;
+      }
+
+      // 자유 텍스트 또는 URL 문자열에서 11자리 YouTube Video ID 목록 추출 (중복 제거)
+      function extractVideoIds(raw) {
+        if (!raw) return [];
+        const found = [];
+        const seen = new Set();
+
+        function pushId(candidate) {
+          if (candidate && YT_ID_RE.test(candidate) && !seen.has(candidate)) {
+            seen.add(candidate);
+            found.push(candidate);
+          }
+        }
+
+        // watch_videos?video_ids=... 패턴 우선 추출
+        const watchVideosMatches = raw.matchAll(/video_ids=([A-Za-z0-9_,-]+)/g);
+        for (const m of watchVideosMatches) {
+          m[1].split(",").forEach(pushId);
+        }
+
+        // 일반 YouTube URL 패턴 (watch?v=, youtu.be/, embed/, shorts/)
+        const urlMatches = raw.matchAll(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])/g);
+        for (const m of urlMatches) {
+          pushId(m[1]);
+        }
+
+        // 쉼표, 공백, 줄바꿈, 파이프 구분 단독 ID 토큰
+        raw.split(/[\s,|;]+/).forEach((token) => {
+          const clean = token.trim();
+          if (YT_ID_RE.test(clean)) pushId(clean);
+        });
+
+        return found.slice(0, 100);
+      }
+
+      function decodeBase64UrlJson(b64) {
+        try {
+          const norm = b64.replace(/-/g, "+").replace(/_/g, "/");
+          const pad = norm + "===".slice((norm.length + 3) % 4);
+          const binary = atob(pad);
+          const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+          const jsonStr = new TextDecoder("utf-8").decode(bytes);
+          return JSON.parse(jsonStr);
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function loadMetaCache() {
+        try {
+          const raw = window.localStorage.getItem(META_CACHE_KEY);
+          if (!raw) return {};
+          const parsed = JSON.parse(raw);
+          return parsed && typeof parsed === "object" ? parsed : {};
+        } catch (_) {
+          return {};
+        }
+      }
+
+      function saveMetaCache(cache) {
+        try {
+          const keys = Object.keys(cache);
+          if (keys.length > 300) {
+            keys.slice(0, keys.length - 300).forEach((k) => {
+              delete cache[k];
+            });
+          }
+          window.localStorage.setItem(META_CACHE_KEY, JSON.stringify(cache));
+        } catch (_) {}
+      }
+
+      function hydrateCachedMetadata(trackObj) {
+        if (!trackObj) return trackObj;
+        const preset = DEFAULT_TRACK_MAP.get(trackObj.id);
+        const cache = loadMetaCache();
+        const hit = cache[trackObj.id];
+        if (!trackObj.duration) {
+          if (preset && preset.duration) {
+            trackObj.duration = preset.duration;
+          } else if (hit && hit.duration) {
+            trackObj.duration = String(hit.duration);
+          }
+        }
+        if (!trackObj.needsMeta) return trackObj;
+        if (preset) {
+          trackObj.title = preset.title;
+          trackObj.artist = preset.artist;
+          if (!trackObj.distributor && preset.distributor) trackObj.distributor = preset.distributor;
+          if (!trackObj.duration && preset.duration) trackObj.duration = preset.duration;
+          trackObj.needsMeta = false;
+          return trackObj;
+        }
+        if (hit && hit.title && hit.artist) {
+          trackObj.title = String(hit.title);
+          trackObj.artist = String(hit.artist);
+          if (!trackObj.distributor && hit.distributor) trackObj.distributor = String(hit.distributor);
+          if (!trackObj.duration && hit.duration) trackObj.duration = String(hit.duration);
+          trackObj.needsMeta = false;
+        }
+        return trackObj;
+      }
+
+      function buildCanonicalShareUrl(idsArray) {
+        const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
+        const query = idsArray.length > 0 ? "?ids=" + idsArray.join(",") : "";
+        if (isHttpOrigin) {
+          return window.location.origin + cleanPath + query;
+        }
+        return HOSTED_BASE_URL + query;
+      }
+
+      function updateShareUrlPreview() {
+        if (!shareUrlBoxEl) return;
+        shareUrlBoxEl.textContent = buildCanonicalShareUrl(tracks.map((t) => t.id));
+      }
+
+      // 쿼리(?ids=...) 및 해시(#ids=...) 파라미터 파싱
+      function parseTracksFromLocation() {
+        const merged = new URLSearchParams(window.location.search);
+        if (window.location.hash && window.location.hash.length > 1) {
+          const hashParams = new URLSearchParams(window.location.hash.slice(1));
+          hashParams.forEach((val, key) => {
+            if (!merged.has(key)) merged.set(key, val);
+          });
+        }
+
+        const dateParam = merged.get("date");
+        const headingParam = merged.get("label") || merged.get("heading");
+        if (headingParam) pageHeadingEl.textContent = headingParam.slice(0, 40);
+        if (merged.get("autoplay") === "1") pendingAutoPlay = true;
+
+        // 1) ?data=<base64url JSON>
+        const dataParam = merged.get("data");
+        if (dataParam) {
+          const parsed = decodeBase64UrlJson(dataParam);
+          const list = Array.isArray(parsed) ? parsed : (parsed && Array.isArray(parsed.tracks) ? parsed.tracks : null);
+          if (list && list.length > 0) {
+            if (parsed.date) badgeDateEl.textContent = String(parsed.date).slice(0, 24);
+            const built = [];
+            list.forEach((item) => {
+              if (item && YT_ID_RE.test(item.id)) {
+                built.push({
+                  rank: built.length + 1,
+                  id: item.id,
+                  title: item.title ? String(item.title) : "곡 정보 확인 중...",
+                  artist: item.artist ? String(item.artist) : "YouTube Art Track",
+                  distributor: item.distributor ? String(item.distributor) : "",
+                  duration: item.duration ? String(item.duration) : "",
+                  status: "대기",
+                  statusType: "",
+                  needsMeta: !item.title
+                });
+              }
+            });
+            if (built.length > 0) return built.map(hydrateCachedMetadata);
+          }
+        }
+
+        // 2) ?tracks=ID:아티스트:곡명|ID2:아티스트2:곡명2
+        const tracksParam = merged.get("tracks") || merged.get("list");
+        if (tracksParam) {
+          const built = [];
+          tracksParam.split("|").forEach((entry) => {
+            const parts = entry.split(":");
+            const id = (parts[0] || "").trim();
+            if (YT_ID_RE.test(id)) {
+              const artist = (parts[1] || "").trim();
+              const title = parts.slice(2).join(":").trim();
+              built.push({
+                rank: built.length + 1,
+                id,
+                artist: artist || "아티스트 확인 중...",
+                title: title || "곡명 확인 중...",
+                distributor: "",
+                duration: "",
+                status: "대기",
+                statusType: "",
+                needsMeta: !title || !artist
+              });
+            }
+          });
+          if (built.length > 0) {
+            badgeDateEl.textContent = dateParam ? dateParam.slice(0, 24) : "TOP " + built.length + " (URL)";
+            return built.map(hydrateCachedMetadata);
+          }
+        }
+
+        // 3) ?ids=ID1,ID2,... (권장 표준 포맷) + 선택적 &titles=...|... &artists=...|...
+        const rawIds = merged.get("ids") || merged.get("v") || merged.get("video_ids");
+        if (rawIds) {
+          const ids = extractVideoIds(rawIds);
+          if (ids.length > 0) {
+            const titles = (merged.get("titles") || "").split("|");
+            const artists = (merged.get("artists") || "").split("|");
+            const dists = (merged.get("dist") || "").split("|");
+            badgeDateEl.textContent = dateParam ? dateParam.slice(0, 24) : "TOP " + ids.length + " (URL)";
+            return ids.map((id, i) => {
+              const tTitle = (titles[i] || "").trim();
+              const tArtist = (artists[i] || "").trim();
+              const tDist = (dists[i] || "").trim();
+              return hydrateCachedMetadata({
+                rank: i + 1,
+                id,
+                title: tTitle || "곡 정보 불러오는 중...",
+                artist: tArtist || "Topic 채널 확인 중",
+                distributor: tDist,
+                duration: "",
+                status: "대기",
+                statusType: "",
+                needsMeta: !tTitle || !tArtist
+              });
+            });
+          }
+        }
+
+        // 4) URL 파라미터가 없을 때 이전 저장 목록(localStorage) 복원
+        try {
+          const savedRaw = window.localStorage.getItem(STORAGE_KEY);
+          if (savedRaw) {
+            const savedIds = extractVideoIds(savedRaw);
+            if (savedIds.length > 0) {
+              badgeDateEl.textContent = "TOP " + savedIds.length + " (저장된 목록)";
+              return savedIds.map((id, i) => hydrateCachedMetadata({
+                rank: i + 1,
+                id,
+                title: "곡 정보 불러오는 중...",
+                artist: "Topic 채널 확인 중",
+                distributor: "",
+                duration: "",
+                status: "대기",
+                statusType: "",
+                needsMeta: true
+              }));
+            }
+          }
+        } catch (_) {}
+
+        badgeDateEl.textContent = dateParam ? dateParam.slice(0, 24) : "기본 TOP 30";
+        return DEFAULT_TRACKS.map((t) => Object.assign({}, t));
+      }
+
+      // API 키 없이 YouTube 공식 oEmbed(CORS 허용)로 곡명·Topic 아티스트명 자동 보강
+      async function enrichMetadataViaOEmbed() {
+        const targets = tracks.filter((t) => t.needsMeta);
+        if (targets.length === 0) return;
+
+        const cache = loadMetaCache();
+        let cacheDirty = false;
+
+        await Promise.allSettled(
+          targets.map(async (t) => {
+            const endpoint =
+              "https://www.youtube.com/oembed?url=" +
+              encodeURIComponent("https://www.youtube.com/watch?v=" + t.id) +
+              "&format=json";
+            const res = await fetch(endpoint);
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            const data = await res.json();
+            if (data && data.title) {
+              t.title = data.title;
+            }
+            if (data && data.author_name) {
+              const rawAuthor = String(data.author_name);
+              if (/\s*-\s*Topic$/i.test(rawAuthor)) {
+                t.artist = rawAuthor.replace(/\s*-\s*Topic$/i, "").trim();
+                if (!t.distributor) t.distributor = "Topic 공식 음원";
+              } else {
+                t.artist = rawAuthor;
+              }
+            }
+            t.needsMeta = false;
+            if (t.title && t.artist) {
+              const prev = cache[t.id] || {};
+              cache[t.id] = {
+                title: t.title,
+                artist: t.artist,
+                distributor: t.distributor || prev.distributor || "",
+                duration: t.duration || prev.duration || ""
+              };
+              cacheDirty = true;
+            }
+          })
+        );
+
+        if (cacheDirty) saveMetaCache(cache);
+        renderTracks();
+        updateNowPlaying();
+      }
+
+      function updateTrackCount() {
+        trackCountLabelEl.textContent = "수록곡 목록 (" + tracks.length + "곡)";
+      }
+
+      function updateMediaSession() {
+        if (!("mediaSession" in navigator) || !tracks[currentIndex]) return;
+        const t = tracks[currentIndex];
+        try {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title: t.title,
+            artist: t.artist,
+            album: t.distributor || "고음질 아트트랙 플레이어",
+            artwork: [
+              { src: "https://i.ytimg.com/vi/" + t.id + "/hqdefault.jpg", sizes: "480x360", type: "image/jpeg" }
+            ]
+          });
+          navigator.mediaSession.setActionHandler("previoustrack", () => selectTrack(currentIndex - 1, true));
+          navigator.mediaSession.setActionHandler("nexttrack", () => selectTrack(currentIndex + 1, true));
+          navigator.mediaSession.setActionHandler("play", () => {
+            if (isPlayerReady && player) player.playVideo();
+          });
+          navigator.mediaSession.setActionHandler("pause", () => {
+            if (isPlayerReady && player) player.pauseVideo();
+          });
+        } catch (_) {}
+      }
+
+      function formatDurationSeconds(sec) {
+        const total = Math.round(Number(sec) || 0);
+        if (total <= 0 || !Number.isFinite(total)) return "";
+        const hrs = Math.floor(total / 3600);
+        const mins = Math.floor((total % 3600) / 60);
+        const secs = total % 60;
+        const mm = hrs > 0 ? String(mins).padStart(2, "0") : String(mins);
+        const ss = String(secs).padStart(2, "0");
+        return hrs > 0 ? hrs + ":" + mm + ":" + ss : mm + ":" + ss;
+      }
+
+      function updateNowPlaying() {
+        const t = tracks[currentIndex];
+        if (!t) return;
+        nowTitleEl.textContent = t.rank + "위. " + t.title;
+        const parts = [t.artist];
+        if (t.duration) parts.push(t.duration);
+        nowSubEl.textContent = parts.join(" · ");
+        updateMediaSession();
+        if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onTrackChanged === "function") {
+          try {
+            window.AndroidPlayerBridge.onTrackChanged(
+              t.title || "",
+              t.artist || "",
+              Number(t.rank) || 1,
+              tracks.length
+            );
+          } catch (_) {}
+        }
+      }
+
+      // XSS 방지를 위해 innerHTML 문자열 조합 대신 안전한 DOM API로 트랙 렌더링
+      function renderTracks() {
+        trackListEl.textContent = "";
+        tracks.forEach((t, idx) => {
+          const row = document.createElement("div");
+          row.className = "track" + (idx === currentIndex ? " active" : "");
+          row.addEventListener("click", () => selectTrack(idx, true));
+
+          const left = document.createElement("div");
+          left.className = "track-left";
+
+          const rankEl = document.createElement("div");
+          rankEl.className = "rank";
+          rankEl.textContent = String(t.rank);
+
+          const thumbEl = document.createElement("img");
+          thumbEl.className = "thumb";
+          thumbEl.loading = "lazy";
+          thumbEl.alt = "";
+          thumbEl.src = "https://i.ytimg.com/vi/" + t.id + "/mqdefault.jpg";
+
+          const metaEl = document.createElement("div");
+          metaEl.className = "meta";
+
+          const titleEl = document.createElement("div");
+          titleEl.className = "meta-title";
+          titleEl.textContent = t.title;
+
+          const subEl = document.createElement("div");
+          subEl.className = "meta-sub";
+          const subParts = [t.artist];
+          if (t.distributor) subParts.push(t.distributor);
+          if (t.duration) subParts.push(t.duration);
+          subEl.textContent = subParts.join(" · ");
+
+          metaEl.appendChild(titleEl);
+          metaEl.appendChild(subEl);
+
+          left.appendChild(rankEl);
+          left.appendChild(thumbEl);
+          left.appendChild(metaEl);
+
+          const right = document.createElement("div");
+          right.className = "track-right";
+
+          const badge = document.createElement("span");
+          badge.className = "status" + (t.statusType ? " " + t.statusType : "");
+          badge.textContent = t.status;
+
+          const ytLink = document.createElement("a");
+          ytLink.className = "btn mini-link";
+          ytLink.href = "https://www.youtube.com/watch?v=" + t.id;
+          ytLink.target = "_blank";
+          ytLink.rel = "noopener noreferrer";
+          ytLink.textContent = "YT";
+          ytLink.addEventListener("click", (e) => e.stopPropagation());
+
+          right.appendChild(badge);
+          right.appendChild(ytLink);
+          row.appendChild(left);
+          row.appendChild(right);
+          trackListEl.appendChild(row);
+        });
+      }
+
+      // 로컬(file:// 또는 content://) 환경일 때 오류 153 대신 앨범 썸네일 카드 + 새 탭 재생/강제 테스트 제공
+      function renderLocalStage() {
+        const t = tracks[currentIndex];
+        if (!t) return;
+        playerMountEl.textContent = "";
+
+        const stage = document.createElement("div");
+        stage.className = "fallback-stage";
+        stage.style.backgroundImage = "url('https://i.ytimg.com/vi/" + t.id + "/hqdefault.jpg')";
+
+        const overlay = document.createElement("div");
+        overlay.className = "fallback-overlay";
+
+        const content = document.createElement("div");
+        content.className = "fallback-content";
+
+        const title = document.createElement("div");
+        title.className = "fallback-title";
+        title.textContent = t.rank + "위. " + t.title;
+
+        const desc = document.createElement("div");
+        desc.className = "fallback-desc";
+        desc.textContent =
+          "로컬 파일(" +
+          window.location.protocol +
+          ")에서는 브라우저가 HTTP Referer를 보내지 않아 유튜브 임베드가 오류 153으로 제한됩니다.";
+
+        const btns = document.createElement("div");
+        btns.className = "fallback-btns";
+
+        const openSingle = document.createElement("a");
+        openSingle.className = "btn btn-primary";
+        openSingle.href = "https://www.youtube.com/watch?v=" + t.id;
+        openSingle.target = "_blank";
+        openSingle.rel = "noopener noreferrer";
+        openSingle.textContent = "▶ 이 곡 유튜브 열기";
+
+        const forceBtn = document.createElement("button");
+        forceBtn.type = "button";
+        forceBtn.textContent = "임베드 강제 시도";
+        forceBtn.addEventListener("click", () => {
+          forceEmbedInLocal = true;
+          pendingAutoPlay = true;
+          requestYouTubeApi();
+        });
+
+        btns.appendChild(openSingle);
+        btns.appendChild(forceBtn);
+        content.appendChild(title);
+        content.appendChild(desc);
+        content.appendChild(btns);
+        stage.appendChild(overlay);
+        stage.appendChild(content);
+        playerMountEl.appendChild(stage);
+      }
+
+      function explainError(code) {
+        if (code === 101 || code === 150) return "N/A (" + code + ")";
+        if (code === 153) return "Referer/로컬 차단 (153)";
+        if (code === 100) return "영상 없음/비공개 (100)";
+        if (code === 2) return "잘못된 Video ID (2)";
+        return "오류 (" + code + ")";
+      }
+
+      function selectTrack(idx, autoPlay) {
+        if (tracks.length === 0) return;
+        currentIndex = ((idx % tracks.length) + tracks.length) % tracks.length;
+        updateNowPlaying();
+        renderTracks();
+
+        const activeRow = trackListEl.querySelector(".track.active");
+        if (activeRow && typeof activeRow.scrollIntoView === "function") {
+          activeRow.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        }
+
+        if (!isHttpOrigin && !forceEmbedInLocal) {
+          renderLocalStage();
+          return;
+        }
+
+        if (!isPlayerReady || !player) {
+          pendingAutoPlay = Boolean(autoPlay);
+          return;
+        }
+
+        const id = tracks[currentIndex].id;
+        if (autoPlay) {
+          player.loadVideoById(id);
+        } else {
+          player.cueVideoById(id);
+        }
+      }
+
+      function syncDurationFromPlayer() {
+        if (!isPlayerReady || !player || typeof player.getDuration !== "function") return;
+        const t = tracks[currentIndex];
+        if (!t || t.duration) return;
+        if (typeof player.getVideoData === "function") {
+          const vd = player.getVideoData();
+          if (vd && vd.video_id && vd.video_id !== t.id) return;
+        }
+        const durStr = formatDurationSeconds(player.getDuration());
+        if (durStr) {
+          t.duration = durStr;
+          const cache = loadMetaCache();
+          const prev = cache[t.id] || {};
+          cache[t.id] = {
+            title: t.title || prev.title || "",
+            artist: t.artist || prev.artist || "",
+            distributor: t.distributor || prev.distributor || "",
+            duration: durStr
+          };
+          saveMetaCache(cache);
+          updateNowPlaying();
+          renderTracks();
+        }
+      }
+
+      function mountYouTubeIframePlayer() {
+        if (!window.YT || !window.YT.Player || tracks.length === 0) return;
+
+        playerMountEl.textContent = "";
+        const firstId = tracks[currentIndex].id;
+        const params = new URLSearchParams({
+          enablejsapi: "1",
+          playsinline: "1",
+          rel: "0",
+          modestbranding: "1"
+        });
+        if (isHttpOrigin) {
+          params.set("origin", window.location.origin);
+        }
+
+        // iframe 요소에 직접 referrerpolicy="strict-origin-when-cross-origin"을 명시해 오류 153 방지
+        const iframe = document.createElement("iframe");
+        iframe.id = "yt-player";
+        iframe.title = "YouTube Art Track Player";
+        iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        iframe.setAttribute(
+          "allow",
+          "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        );
+        iframe.allowFullscreen = true;
+        iframe.src = "https://www.youtube.com/embed/" + firstId + "?" + params.toString();
+        playerMountEl.appendChild(iframe);
+
+        player = new window.YT.Player(iframe, {
+          events: {
+            onReady: () => {
+              isPlayerReady = true;
+              syncDurationFromPlayer();
+              appendLog("YouTube IFrame API 준비 완료 (" + window.location.origin + ")");
+              if (pendingAutoPlay) {
+                pendingAutoPlay = false;
+                player.playVideo();
+              }
+            },
+            onStateChange: (e) => {
+              const t = tracks[currentIndex];
+              if (!t) return;
+
+              if (e.data === window.YT.PlayerState.PLAYING) {
+                consecutiveErrors = 0;
+                t.status = "재생 OK";
+                t.statusType = "ok";
+
+                // oEmbed 미응답 시 IFrame API getVideoData() 폴백으로 곡명 보강
+                if (t.needsMeta && typeof player.getVideoData === "function") {
+                  const vd = player.getVideoData();
+                  if (vd && vd.title) t.title = vd.title;
+                  if (vd && vd.author) t.artist = vd.author.replace(/\s*-\s*Topic$/i, "").trim();
+                  t.needsMeta = false;
+                  updateNowPlaying();
+                }
+
+                renderTracks();
+                syncDurationFromPlayer();
+                appendLog(t.rank + "위 [" + t.artist + "] 임베드 재생 중");
+                if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
+                  try { window.AndroidPlayerBridge.onPlaybackStateChanged(true); } catch (_) {}
+                }
+              } else if (e.data === window.YT.PlayerState.PAUSED) {
+                if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
+                  try { window.AndroidPlayerBridge.onPlaybackStateChanged(false); } catch (_) {}
+                }
+              } else if (e.data === window.YT.PlayerState.CUED) {
+                syncDurationFromPlayer();
+              } else if (e.data === window.YT.PlayerState.ENDED) {
+                if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
+                  try { window.AndroidPlayerBridge.onPlaybackStateChanged(false); } catch (_) {}
+                }
+                appendLog(t.rank + "위 재생 완료 → 다음 곡 이동");
+                selectTrack(currentIndex + 1, true);
+              }
+            },
+            onError: (e) => {
+              const t = tracks[currentIndex];
+              if (!t) return;
+              const reason = explainError(e.data);
+              t.status = reason;
+              t.statusType = "err";
+              consecutiveErrors += 1;
+              renderTracks();
+              appendLog(t.rank + "위 [" + t.artist + "] 재생 실패: " + reason);
+
+              // 전곡 차단 시 무한 루프 방지
+              if (autoSkipEl.checked) {
+                if (consecutiveErrors < tracks.length) {
+                  appendLog("자동 스킵 켜짐 → 1.2초 후 다음 곡 시도");
+                  setTimeout(() => selectTrack(currentIndex + 1, true), 1200);
+                } else {
+                  appendLog("모든 수록곡의 임베드 재생이 제한되었습니다. 각 곡 우측의 'YT' 버튼을 이용해 주세요.");
+                }
+              }
+            }
+          }
+        });
+      }
+
+      window.onYouTubeIframeAPIReady = function () {
+        mountYouTubeIframePlayer();
+      };
+
+      function requestYouTubeApi() {
+        if (ytApiRequested) {
+          if (window.YT && window.YT.Player) mountYouTubeIframePlayer();
+          return;
+        }
+        ytApiRequested = true;
+        playerMountEl.textContent = "";
+        const loading = document.createElement("div");
+        loading.className = "fallback-stage";
+        const txt = document.createElement("div");
+        txt.className = "fallback-desc";
+        txt.textContent = "YouTube IFrame Player 로딩 중...";
+        loading.appendChild(txt);
+        playerMountEl.appendChild(loading);
+
+        const tag = document.createElement("script");
+        tag.src = "https://www.youtube.com/iframe_api";
+        tag.onerror = () => {
+          appendLog("YouTube IFrame API 스크립트 로드 실패 (네트워크 또는 뷰어 차단)");
+          renderLocalStage();
+        };
+        document.head.appendChild(tag);
+      }
+
+      async function copyTextToClipboard(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (!ok) throw new Error("execCommand copy failed");
+        return true;
+      }
+
+      function applyNewTrackList(newTracks, updateUrl) {
+        tracks = newTracks;
+        currentIndex = 0;
+        consecutiveErrors = 0;
+        updateTrackCount();
+        updateShareUrlPreview();
+        updateNowPlaying();
+        renderTracks();
+        enrichMetadataViaOEmbed();
+
+        if (updateUrl) {
+          const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
+          const nextUrl = cleanPath + "?ids=" + tracks.map((t) => t.id).join(",");
+          try {
+            window.history.replaceState(null, "", nextUrl);
+          } catch (_) {}
+        }
+
+        if (isHttpOrigin || forceEmbedInLocal) {
+          if (isPlayerReady && player) {
+            player.cueVideoById(tracks[0].id);
+          } else {
+            requestYouTubeApi();
+          }
+        } else {
+          renderLocalStage();
+        }
+      }
+
+      // 컨트롤 이벤트 바인딩
+      prevBtn.addEventListener("click", () => {
+        consecutiveErrors = 0;
+        selectTrack(currentIndex - 1, true);
+      });
+
+      nextBtn.addEventListener("click", () => {
+        consecutiveErrors = 0;
+        selectTrack(currentIndex + 1, true);
+      });
+
+      toggleBtn.addEventListener("click", () => {
+        if (!isHttpOrigin && !forceEmbedInLocal) {
+          window.open("https://www.youtube.com/watch?v=" + tracks[currentIndex].id, "_blank", "noopener,noreferrer");
+          return;
+        }
+        if (!isPlayerReady || !player) return;
+        const state = player.getPlayerState();
+        if (state === window.YT.PlayerState.PLAYING) {
+          player.pauseVideo();
+        } else {
+          player.playVideo();
+        }
+      });
+
+      applyIdsBtn.addEventListener("click", async () => {
+        const ids = extractVideoIds(customIdsInput.value);
+        if (ids.length === 0) {
+          appendLog("유효한 11자리 YouTube Video ID나 링크를 찾지 못했습니다.");
+          return;
+        }
+        const built = ids.map((id, idx) => hydrateCachedMetadata({
+          rank: idx + 1,
+          id,
+          title: "곡 정보 불러오는 중...",
+          artist: "Topic 채널 확인 중",
+          distributor: "",
+          duration: "",
+          status: "대기",
+          statusType: "",
+          needsMeta: true
+        }));
+        badgeDateEl.textContent = "TOP " + built.length + " (저장된 목록)";
+        try {
+          window.localStorage.setItem(STORAGE_KEY, ids.join(","));
+        } catch (_) {}
+        applyNewTrackList(built, true);
+
+        const shareUrl = buildCanonicalShareUrl(ids);
+        try {
+          await copyTextToClipboard(shareUrl);
+          appendLog(built.length + "곡 적용 및 전용 링크 복사 완료: " + shareUrl);
+        } catch (_) {
+          appendLog(built.length + "곡 적용 완료 (공유 파라미터: " + shareUrl + ")");
+        }
+      });
+
+      copyShareBtn.addEventListener("click", async () => {
+        const shareUrl = buildCanonicalShareUrl(tracks.map((t) => t.id));
+        try {
+          await copyTextToClipboard(shareUrl);
+          const prev = copyShareBtn.textContent;
+          copyShareBtn.textContent = "복사됨!";
+          appendLog("공유 링크 복사 완료: " + shareUrl);
+          setTimeout(() => {
+            copyShareBtn.textContent = prev;
+          }, 1800);
+        } catch (_) {
+          appendLog("자동 복사 실패 — 아래 공유 링크 박스를 직접 복사해 주세요.");
+        }
+      });
+
+      resetIdsBtn.addEventListener("click", () => {
+        customIdsInput.value = "";
+        badgeDateEl.textContent = "기본 TOP 30";
+        const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
+        try {
+          window.localStorage.removeItem(STORAGE_KEY);
+          window.history.replaceState(null, "", cleanPath);
+        } catch (_) {}
+        applyNewTrackList(
+          DEFAULT_TRACKS.map((t) => Object.assign({}, t)),
+          false
+        );
+        appendLog("기본 TOP 30 목록으로 초기화했습니다.");
+      });
+
+      // 초기 실행 환경 분기
+      if (isHttpOrigin) {
+        // HTTP / HTTPS 정상 호스팅 환경: 경고 배너를 즉시 숨기고 임베드 플레이어 구동
+        envNoticeEl.style.display = "none";
+      } else {
+        // 로컬 file:// 또는 content:// 브라우저 환경: JS는 작동 중임을 알리고 로컬 서버 / HTTPS 사용 안내
+        envNoticeEl.innerHTML =
+          "현재 <strong>로컬 경로(<code>" +
+          window.location.protocol +
+          "</code>)</strong>에서 열려 있습니다. 자바스크립트 기능(목록 적용·전용 링크 생성·곡별 새 탭 열기)은 정상 작동하지만, 유튜브 임베드는 HTTP Referer 부재로 <strong>오류 153</strong>이 발생합니다. 임베드 연속 재생을 쓰려면 <strong><code>https://yk9-hong.github.io/hq-player-web/</code> 배포 주소(또는 <code>?ids=...</code>)</strong>로 접속하세요.";
+      }
+
+      // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
+      const androidBgBarEl = document.getElementById("android-bg-bar");
+      const androidBatteryBtn = document.getElementById("android-battery-btn");
+      const apkDownloadRowEl = document.getElementById("apk-download-row");
+
+      function syncAndroidBridgeUi() {
+        const hasBridge = Boolean(window.AndroidPlayerBridge);
+        const hasNativeInsets =
+          hasBridge &&
+          typeof window.AndroidPlayerBridge.hasNativeSafeInsets === "function" &&
+          Boolean(window.AndroidPlayerBridge.hasNativeSafeInsets());
+        document.documentElement.classList.toggle("legacy-android-insets", hasBridge && !hasNativeInsets);
+        if (apkDownloadRowEl) {
+          apkDownloadRowEl.style.display = hasBridge ? "none" : "block";
+        }
+        if (androidBgBarEl) {
+          let showNotice = false;
+          if (hasBridge && typeof window.AndroidPlayerBridge.isIgnoringBatteryOptimizations === "function") {
+            try {
+              showNotice = !window.AndroidPlayerBridge.isIgnoringBatteryOptimizations();
+            } catch (_) {
+              showNotice = false;
+            }
+          }
+          androidBgBarEl.style.display = showNotice ? "block" : "none";
+        }
+      }
+
+      if (androidBatteryBtn) {
+        androidBatteryBtn.addEventListener("click", () => {
+          if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.requestIgnoreBatteryOptimizations === "function") {
+            try {
+              window.AndroidPlayerBridge.requestIgnoreBatteryOptimizations();
+            } catch (_) {}
+          }
+        });
+      }
+
+      window.__hqSyncBatteryNotice = syncAndroidBridgeUi;
+      window.addEventListener("focus", syncAndroidBridgeUi);
+      window.__hqPlayerControl = {
+        play: () => {
+          if (isPlayerReady && player) player.playVideo();
+        },
+        pause: () => {
+          if (isPlayerReady && player) player.pauseVideo();
+        },
+        toggle: () => {
+          toggleBtn.click();
+        },
+        next: () => {
+          nextBtn.click();
+        },
+        prev: () => {
+          prevBtn.click();
+        }
+      };
+      syncAndroidBridgeUi();
+
+      const initialTracks = parseTracksFromLocation();
+      customIdsInput.value = initialTracks.map((t) => t.id).join(", ");
+      applyNewTrackList(initialTracks, false);
+      window.addEventListener("hashchange", () => {
+        const nextTracks = parseTracksFromLocation();
+        customIdsInput.value = nextTracks.map((t) => t.id).join(", ");
+        applyNewTrackList(nextTracks, false);
+        appendLog("해시(#ids) 변경 감지 — " + nextTracks.length + "곡 목록을 다시 불러왔습니다.");
+      });
+
+      appendLog(
+        isHttpOrigin
+          ? "HTTP(S) 환경 감지 (" + window.location.origin + ") — 임베드 플레이어를 초기화합니다."
+          : "로컬 파일 환경 감지 (" + window.location.protocol + ") — 썸네일 런처 모드로 전환했습니다."
+      );
+    })();
+  </script>
+</body>
+</html>

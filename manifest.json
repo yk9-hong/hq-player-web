@@ -1,0 +1,19 @@
+{
+  "name": "고음질 아트트랙 플레이어",
+  "short_name": "아트트랙",
+  "description": "유튜브 공식 Topic 아트트랙 연속 재생 웹 플레이어",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

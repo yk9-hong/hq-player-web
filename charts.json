@@ -12,7 +12,8 @@
           "artist": "MEOMURU",
           "title": "The Adult I Dreamed Of",
           "distributor": "ALOADED AB",
-          "duration": "4:09"
+          "duration": "4:09",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
         },
         {
           "rank": 2,
@@ -20,7 +21,8 @@
           "artist": "BESTie",
           "title": "Love Options",
           "distributor": "Kakao Entertainment",
-          "duration": "3:15"
+          "duration": "3:15",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
           "rank": 3,
@@ -28,7 +30,8 @@
           "artist": "ILLIT",
           "title": "You’re Under Arrest",
           "distributor": "HYBE",
-          "duration": "3:02"
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 4,
@@ -36,7 +39,8 @@
           "artist": "A2O LITE",
           "title": "NEON",
           "distributor": "Genie Music Corporation",
-          "duration": "3:28"
+          "duration": "3:28",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.3MB)"
         },
         {
           "rank": 5,
@@ -44,7 +48,8 @@
           "artist": "CODE KUNST",
           "title": "Love is Blind (feat. Jung Kook)",
           "distributor": "Kakao Entertainment",
-          "duration": "3:18"
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
         },
         {
           "rank": 6,
@@ -52,7 +57,8 @@
           "artist": "aespa",
           "title": "KISS N TELL",
           "distributor": "WM Japan",
-          "duration": "2:46"
+          "duration": "2:46",
+          "audioSpec": ""
         },
         {
           "rank": 7,
@@ -60,7 +66,8 @@
           "artist": "BIGBANG",
           "title": "기립 (GiiiRIP)",
           "distributor": "YG PLUS (YGE)",
-          "duration": "2:45"
+          "duration": "2:45",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
         {
           "rank": 8,
@@ -68,7 +75,8 @@
           "artist": "RESCENE",
           "title": "With",
           "distributor": "Genie Music Corporation",
-          "duration": "3:11"
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
           "rank": 9,
@@ -76,7 +84,8 @@
           "artist": "ATEEZ",
           "title": "BAD",
           "distributor": "KQ Entertainment",
-          "duration": "3:20"
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
         },
         {
           "rank": 10,
@@ -84,7 +93,8 @@
           "artist": "CORTIS",
           "title": "REDRED",
           "distributor": "CORTIS - Topic",
-          "duration": "2:44"
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
         {
           "rank": 11,
@@ -92,7 +102,8 @@
           "artist": "Hearts2Hearts",
           "title": "RUDE!",
           "distributor": "SM Entertainment",
-          "duration": "3:20"
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
         },
         {
           "rank": 12,
@@ -100,7 +111,8 @@
           "artist": "ILLIT",
           "title": "It's Me",
           "distributor": "BELIFT LAB",
-          "duration": "2:19"
+          "duration": "2:19",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
         },
         {
           "rank": 13,
@@ -108,7 +120,8 @@
           "artist": "RESCENE",
           "title": "Inside Out",
           "distributor": "RESCENE - Topic",
-          "duration": "3:31"
+          "duration": "3:31",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
         },
         {
           "rank": 14,
@@ -116,7 +129,8 @@
           "artist": "RESCENE",
           "title": "LOVE ATTACK",
           "distributor": "Kakao Entertainment",
-          "duration": "3:02"
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
           "rank": 15,
@@ -124,7 +138,8 @@
           "artist": "aespa",
           "title": "LEMONADE",
           "distributor": "SM Entertainment",
-          "duration": "3:07"
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.0MB)"
         },
         {
           "rank": 16,
@@ -132,7 +147,8 @@
           "artist": "AKMU",
           "title": "The Guest",
           "distributor": "YG PLUS",
-          "duration": "3:36"
+          "duration": "3:36",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.4MB)"
         },
         {
           "rank": 17,
@@ -140,7 +156,8 @@
           "artist": "IVE",
           "title": "Looks Can Kill",
           "distributor": "Kakao Entertainment",
-          "duration": "3:16"
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
         },
         {
           "rank": 18,
@@ -148,7 +165,8 @@
           "artist": "Hatsune Miku, 重音テト, TRAP CHICK",
           "title": "Ghost Train",
           "distributor": "TuneCore",
-          "duration": "2:34"
+          "duration": "2:34",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.5MB)"
         },
         {
           "rank": 19,
@@ -156,7 +174,8 @@
           "artist": "RESCENE",
           "title": "Pretty Girl",
           "distributor": "Genie Music Corporation",
-          "duration": "3:30"
+          "duration": "3:30",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.3MB)"
         },
         {
           "rank": 20,
@@ -164,7 +183,8 @@
           "artist": "Jinyoung",
           "title": "One-sided love (feat. Choi Yu Ree)",
           "distributor": "Jinyoung - Topic",
-          "duration": "3:16"
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
         },
         {
           "rank": 21,
@@ -172,7 +192,8 @@
           "artist": "I.O.I",
           "title": "Suddenly",
           "distributor": "Genie Music Corporation",
-          "duration": "3:15"
+          "duration": "3:15",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.1MB)"
         },
         {
           "rank": 22,
@@ -180,7 +201,8 @@
           "artist": "RESCENE",
           "title": "Deja Vu",
           "distributor": "Kakao Entertainment",
-          "duration": "3:04"
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 23,
@@ -188,7 +210,8 @@
           "artist": "TAEYEON",
           "title": "Unspecial",
           "distributor": "TAEYEON - Topic",
-          "duration": "3:18"
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
         },
         {
           "rank": 24,
@@ -196,7 +219,8 @@
           "artist": "NMIXX",
           "title": "Heavy Serenade",
           "distributor": "JYP Entertainment Corporation",
-          "duration": "3:00"
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
         },
         {
           "rank": 25,
@@ -204,7 +228,8 @@
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
-          "duration": "4:02"
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 26,
@@ -212,7 +237,8 @@
           "artist": "TAEYEON",
           "title": "Bansanka",
           "distributor": "TAEYEON - Topic",
-          "duration": "3:39"
+          "duration": "3:39",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.6MB)"
         },
         {
           "rank": 27,
@@ -220,7 +246,8 @@
           "artist": "YENA",
           "title": "Catch Catch",
           "distributor": "Genie Music Corporation",
-          "duration": "3:00"
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.9MB)"
         },
         {
           "rank": 28,
@@ -228,7 +255,8 @@
           "artist": "CODE KUNST, DPR IAN",
           "title": "Prankstar (feat. DPR IAN)",
           "distributor": "CODE KUNST - Topic",
-          "duration": "3:58"
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 29,
@@ -236,7 +264,8 @@
           "artist": "fromis_9",
           "title": "White Memories",
           "distributor": "fromis_9 - Topic",
-          "duration": "3:01"
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
         },
         {
           "rank": 30,
@@ -244,7 +273,8 @@
           "artist": "Lim Young Woong",
           "title": "Moise",
           "distributor": "Kakao Entertainment",
-          "duration": "3:48"
+          "duration": "3:48",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.6MB)"
         }
       ]
     },
@@ -258,7 +288,8 @@
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
-          "duration": "4:02"
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 2,
@@ -266,7 +297,8 @@
           "artist": "Wham!",
           "title": "Last Christmas",
           "distributor": "Epic",
-          "duration": "4:47"
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
           "rank": 3,
@@ -274,7 +306,8 @@
           "artist": "Ella Langley",
           "title": "Choosin' Texas",
           "distributor": "EllaLangleyVEVO",
-          "duration": "3:52"
+          "duration": "3:52",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.9MB)"
         },
         {
           "rank": 4,
@@ -282,7 +315,8 @@
           "artist": "Brenda Lee",
           "title": "Rockin' Around The Christmas Tree",
           "distributor": "Universal Music Group",
-          "duration": "2:07"
+          "duration": "2:07",
+          "audioSpec": "opus 251 (48kHz · 125kbps · 1.9MB)"
         },
         {
           "rank": 5,
@@ -290,7 +324,8 @@
           "artist": "Bobby Helms",
           "title": "Jingle Bell Rock",
           "distributor": "Bobby Helms - Topic",
-          "duration": "2:11"
+          "duration": "2:11",
+          "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
         },
         {
           "rank": 6,
@@ -298,7 +333,8 @@
           "artist": "Sia",
           "title": "Snowman",
           "distributor": "Monkey Puzzle/Atlantic",
-          "duration": "3:00"
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 2.9MB)"
         },
         {
           "rank": 7,
@@ -306,7 +342,8 @@
           "artist": "Kelly Clarkson",
           "title": "Underneath the Tree",
           "distributor": "Legacy Recordings",
-          "duration": "3:50"
+          "duration": "3:50",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.5MB)"
         },
         {
           "rank": 8,
@@ -314,7 +351,8 @@
           "artist": "KAROL G, Judeline, rusowsky",
           "title": "BbY WOW",
           "distributor": "Universal Music Group",
-          "duration": "3:46"
+          "duration": "3:46",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.7MB)"
         },
         {
           "rank": 9,
@@ -322,7 +360,8 @@
           "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI",
           "title": "Golden",
           "distributor": "Universal Music Group",
-          "duration": "3:15"
+          "duration": "3:15",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
           "rank": 10,
@@ -330,7 +369,8 @@
           "artist": "Shakira, Burna Boy",
           "title": "Dai Dai",
           "distributor": "Sony Music Latin",
-          "duration": "3:44"
+          "duration": "3:44",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.7MB)"
         },
         {
           "rank": 11,
@@ -338,7 +378,8 @@
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
           "distributor": "Universal Music Group",
-          "duration": "3:25"
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
           "rank": 12,
@@ -346,7 +387,8 @@
           "artist": "The Ronettes",
           "title": "Sleigh Ride",
           "distributor": "Legacy Recordings",
-          "duration": "3:02"
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 100kbps · 2.2MB)"
         },
         {
           "rank": 13,
@@ -354,7 +396,8 @@
           "artist": "Michael Bublé",
           "title": "It's Beginning to Look a Lot like Christmas",
           "distributor": "143/Reprise",
-          "duration": "3:27"
+          "duration": "3:27",
+          "audioSpec": ""
         },
         {
           "rank": 14,
@@ -362,7 +405,8 @@
           "artist": "Colors, Tems",
           "title": "What You Need",
           "distributor": "RCA Records/Since 93'",
-          "duration": "3:52"
+          "duration": "3:52",
+          "audioSpec": "opus 251 (48kHz · 140kbps · 3.9MB)"
         },
         {
           "rank": 15,
@@ -370,7 +414,8 @@
           "artist": "Dalvin La Melodia, El Blachy",
           "title": "Alma Rota",
           "distributor": "Symphonic Distribution",
-          "duration": "4:06"
+          "duration": "4:06",
+          "audioSpec": "opus 251 (48kHz · 145kbps · 4.2MB)"
         },
         {
           "rank": 16,
@@ -378,7 +423,8 @@
           "artist": "Ashe",
           "title": "Stop The Wedding!",
           "distributor": "Atlantic Records",
-          "duration": "3:19"
+          "duration": "3:19",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
         },
         {
           "rank": 17,
@@ -386,7 +432,8 @@
           "artist": "Justin Bieber",
           "title": "Mistletoe",
           "distributor": "Universal Music Group",
-          "duration": "3:04"
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 18,
@@ -394,7 +441,8 @@
           "artist": "Drake",
           "title": "Janice STFU",
           "distributor": "Universal Music Group",
-          "duration": "3:58"
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.7MB)"
         },
         {
           "rank": 19,
@@ -402,7 +450,8 @@
           "artist": "Dean Martin",
           "title": "Let It Snow! Let It Snow! Let It Snow!",
           "distributor": "Kontor New Media GmbH",
-          "duration": "1:54"
+          "duration": "1:54",
+          "audioSpec": "opus 251 (48kHz · 108kbps · 1.5MB)"
         },
         {
           "rank": 20,
@@ -410,7 +459,8 @@
           "artist": "Belly Gang Kushington",
           "title": "WTF GOIN (feat. 21 Savage)",
           "distributor": "Belly Gang Kushington - Topic",
-          "duration": "3:05"
+          "duration": "3:05",
+          "audioSpec": "opus 251 (48kHz · 121kbps · 2.7MB)"
         },
         {
           "rank": 21,
@@ -418,7 +468,8 @@
           "artist": "Lenin Ramirez",
           "title": "Todo Lo Fue",
           "distributor": "DSTRO7, Inc. - CMS Delivery",
-          "duration": "3:13"
+          "duration": "3:13",
+          "audioSpec": "opus 251 (48kHz · 156kbps · 3.6MB)"
         },
         {
           "rank": 22,
@@ -426,7 +477,8 @@
           "artist": "José Feliciano, Fawijo",
           "title": "Feliz Navidad",
           "distributor": "The Orchard Enterprises",
-          "duration": "3:07"
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.9MB)"
         },
         {
           "rank": 23,
@@ -434,7 +486,8 @@
           "artist": "Horror Skunx",
           "title": "Freaky Holidays (Goon God)",
           "distributor": "Matter Collective, LLC",
-          "duration": "2:28"
+          "duration": "2:28",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
         },
         {
           "rank": 24,
@@ -442,7 +495,8 @@
           "artist": "Alyssa Grace",
           "title": "bloodstream",
           "distributor": "Artist House",
-          "duration": "2:58"
+          "duration": "2:58",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
         },
         {
           "rank": 25,
@@ -450,7 +504,8 @@
           "artist": "P!nk",
           "title": "Just Give Me A Reason (feat. Nate Ruess)",
           "distributor": "P!nk - Topic",
-          "duration": "4:03"
+          "duration": "4:03",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.8MB)"
         },
         {
           "rank": 26,
@@ -458,7 +513,8 @@
           "artist": "Jamie Miller",
           "title": "Babydoll (feat. Antonio Cipriano)",
           "distributor": "Universal Music Group",
-          "duration": "2:59"
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
         },
         {
           "rank": 27,
@@ -466,7 +522,8 @@
           "artist": "Andy Williams",
           "title": "It's the Most Wonderful Time of the Year",
           "distributor": "Columbia/Legacy",
-          "duration": "2:32"
+          "duration": "2:32",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.3MB)"
         },
         {
           "rank": 28,
@@ -474,7 +531,8 @@
           "artist": "Fuerza Regida",
           "title": "Suzuki",
           "distributor": "Atlantic Records",
-          "duration": "1:54"
+          "duration": "1:54",
+          "audioSpec": "opus 251 (48kHz · 142kbps · 1.9MB)"
         },
         {
           "rank": 29,
@@ -482,7 +540,8 @@
           "artist": "SIENNA SPIRO",
           "title": "The End Of The World",
           "distributor": "Universal Music Group",
-          "duration": "2:51"
+          "duration": "2:51",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.7MB)"
         },
         {
           "rank": 30,
@@ -490,7 +549,8 @@
           "artist": "Pentatonix",
           "title": "Mary, Did You Know?",
           "distributor": "RCA Records Label",
-          "duration": "3:24"
+          "duration": "3:24",
+          "audioSpec": "opus 251 (48kHz · 140kbps · 3.4MB)"
         }
       ]
     },
@@ -504,7 +564,8 @@
           "artist": "베스티",
           "title": "Love Options",
           "distributor": "Kakao Entertainment",
-          "duration": "3:15"
+          "duration": "3:15",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
           "rank": 2,
@@ -512,7 +573,8 @@
           "artist": "아일릿",
           "title": "체포하겠어",
           "distributor": "HYBE",
-          "duration": "3:02"
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 3,
@@ -520,7 +582,8 @@
           "artist": "코드 쿤스트 & 정국",
           "title": "Love is Blind",
           "distributor": "Kakao Entertainment",
-          "duration": "3:18"
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
         },
         {
           "rank": 4,
@@ -528,7 +591,8 @@
           "artist": "A2O & A2O LITE",
           "title": "NEON",
           "distributor": "Genie Music Corporation",
-          "duration": "3:28"
+          "duration": "3:28",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.3MB)"
         },
         {
           "rank": 5,
@@ -536,7 +600,8 @@
           "artist": "aespa",
           "title": "KISS N TELL",
           "distributor": "WM Japan",
-          "duration": "2:46"
+          "duration": "2:46",
+          "audioSpec": ""
         },
         {
           "rank": 6,
@@ -544,7 +609,8 @@
           "artist": "머무르",
           "title": "꿈꾸던 어른이 되었나요?",
           "distributor": "ALOADED AB",
-          "duration": "4:09"
+          "duration": "4:09",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
         },
         {
           "rank": 7,
@@ -552,7 +618,8 @@
           "artist": "리센느",
           "title": "With",
           "distributor": "Genie Music Corporation",
-          "duration": "3:11"
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
           "rank": 8,
@@ -560,7 +627,8 @@
           "artist": "코르티스",
           "title": "REDRED",
           "distributor": "CORTIS - Topic",
-          "duration": "2:44"
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
         {
           "rank": 9,
@@ -568,7 +636,8 @@
           "artist": "NMIXX",
           "title": "Heavy Serenade",
           "distributor": "JYP Entertainment Corporation",
-          "duration": "3:00"
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
         },
         {
           "rank": 10,
@@ -576,7 +645,8 @@
           "artist": "검정치마",
           "title": "Ling Ling",
           "distributor": "Genie Music",
-          "duration": "3:49"
+          "duration": "3:49",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
         },
         {
           "rank": 11,
@@ -584,7 +654,8 @@
           "artist": "Hearts2Hearts",
           "title": "RUDE!",
           "distributor": "SM Entertainment",
-          "duration": "3:20"
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
         },
         {
           "rank": 12,
@@ -592,7 +663,8 @@
           "artist": "팀",
           "title": "사랑한 만큼",
           "distributor": "MUSIC&NEW",
-          "duration": "4:42"
+          "duration": "4:42",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
         },
         {
           "rank": 13,
@@ -600,7 +672,8 @@
           "artist": "리센느",
           "title": "백화요란 (Inside Out)",
           "distributor": "Genie Music Corporation",
-          "duration": "3:31"
+          "duration": "3:31",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
         },
         {
           "rank": 14,
@@ -608,7 +681,8 @@
           "artist": "리센느",
           "title": "LOVE ATTACK",
           "distributor": "Kakao Entertainment",
-          "duration": "3:02"
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
           "rank": 15,
@@ -616,7 +690,8 @@
           "artist": "아일릿",
           "title": "It's Me",
           "distributor": "BELIFT LAB",
-          "duration": "2:19"
+          "duration": "2:19",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
         },
         {
           "rank": 16,
@@ -624,7 +699,8 @@
           "artist": "코드 쿤스트 & DPR IAN",
           "title": "Prankstar",
           "distributor": "Kakao Entertainment",
-          "duration": "3:58"
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 17,
@@ -632,7 +708,8 @@
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
-          "duration": "4:02"
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 18,
@@ -640,7 +717,8 @@
           "artist": "GOT7",
           "title": "하지하지마",
           "distributor": "JYP Entertainment Corporation",
-          "duration": "3:17"
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
         },
         {
           "rank": 19,
@@ -648,7 +726,8 @@
           "artist": "최정철",
           "title": "사랑은 왜 해",
           "distributor": "Recording Industry Association of Korea",
-          "duration": "3:59"
+          "duration": "3:59",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
         },
         {
           "rank": 20,
@@ -656,7 +735,8 @@
           "artist": "투모로우바이투게더",
           "title": "Angel Bite",
           "distributor": "HYBE",
-          "duration": "2:33"
+          "duration": "2:33",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
         },
         {
           "rank": 21,
@@ -664,7 +744,8 @@
           "artist": "검정치마",
           "title": "한시 오분 (1:05)",
           "distributor": "YG PLUS",
-          "duration": "4:00"
+          "duration": "4:00",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
           "rank": 22,
@@ -672,7 +753,8 @@
           "artist": "진영",
           "title": "외사랑 (feat. 최유리)",
           "distributor": "Kakao Entertainment",
-          "duration": "3:16"
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
         },
         {
           "rank": 23,
@@ -680,7 +762,8 @@
           "artist": "에이티즈",
           "title": "BAD",
           "distributor": "KQ Entertainment",
-          "duration": "3:20"
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
         },
         {
           "rank": 24,
@@ -688,7 +771,8 @@
           "artist": "Hearts2Hearts",
           "title": "Lemon Tang",
           "distributor": "SM Entertainment",
-          "duration": "2:43"
+          "duration": "2:43",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
         },
         {
           "rank": 25,
@@ -696,7 +780,8 @@
           "artist": "최유리",
           "title": "생각을 멈추다 보면",
           "distributor": "NHN BUGS",
-          "duration": "3:17"
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
         },
         {
           "rank": 26,
@@ -704,7 +789,8 @@
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Sony Music CG",
-          "duration": "4:26"
+          "duration": "4:26",
+          "audioSpec": "opus 251 (48kHz · 119kbps · 3.8MB)"
         },
         {
           "rank": 27,
@@ -712,7 +798,8 @@
           "artist": "튜이드",
           "title": "SUN KISS",
           "distributor": "HYBE",
-          "duration": "3:01"
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
         },
         {
           "rank": 28,
@@ -720,7 +807,8 @@
           "artist": "aespa",
           "title": "LEMONADE",
           "distributor": "SM Entertainment",
-          "duration": "3:07"
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.0MB)"
         },
         {
           "rank": 29,
@@ -728,7 +816,8 @@
           "artist": "아일릿",
           "title": "Magnetic",
           "distributor": "BELIFT LAB",
-          "duration": "2:41"
+          "duration": "2:41",
+          "audioSpec": "opus 251 (48kHz · 144kbps · 2.8MB)"
         },
         {
           "rank": 30,
@@ -736,7 +825,8 @@
           "artist": "식케이 & 릴 모쉬핏",
           "title": "OK OK OK (feat. ZICO)",
           "distributor": "Kakao Entertainment",
-          "duration": "2:58"
+          "duration": "2:58",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 2.9MB)"
         }
       ]
     },
@@ -750,7 +840,8 @@
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
-          "duration": "4:02"
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 2,
@@ -758,7 +849,8 @@
           "artist": "Bobby Helms",
           "title": "Jingle Bell Rock",
           "distributor": "Bobby Helms - Topic",
-          "duration": "2:11"
+          "duration": "2:11",
+          "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
         },
         {
           "rank": 3,
@@ -766,7 +858,8 @@
           "artist": "Kelly Clarkson",
           "title": "Underneath the Tree",
           "distributor": "Legacy Recordings",
-          "duration": "3:50"
+          "duration": "3:50",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.5MB)"
         },
         {
           "rank": 4,
@@ -774,7 +867,8 @@
           "artist": "The Ronettes",
           "title": "Sleigh Ride",
           "distributor": "Legacy Recordings",
-          "duration": "3:02"
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 100kbps · 2.2MB)"
         },
         {
           "rank": 5,
@@ -782,7 +876,8 @@
           "artist": "Brenda Lee",
           "title": "Rockin' Around the Christmas Tree",
           "distributor": "Universal Music Group",
-          "duration": "2:07"
+          "duration": "2:07",
+          "audioSpec": "opus 251 (48kHz · 125kbps · 1.9MB)"
         },
         {
           "rank": 6,
@@ -790,7 +885,8 @@
           "artist": "Gene Autry",
           "title": "Rudolph the Red-Nosed Reindeer",
           "distributor": "Columbia/Legacy",
-          "duration": "3:07"
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 111kbps · 2.5MB)"
         },
         {
           "rank": 7,
@@ -798,7 +894,8 @@
           "artist": "Nat \"King\" Cole",
           "title": "The Christmas Song (Merry Christmas to You)",
           "distributor": "Universal Music Group",
-          "duration": "3:11"
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
           "rank": 8,
@@ -806,7 +903,8 @@
           "artist": "Dean Martin",
           "title": "Let It Snow! Let It Snow! Let It Snow!",
           "distributor": "Kontor New Media GmbH",
-          "duration": "1:54"
+          "duration": "1:54",
+          "audioSpec": "opus 251 (48kHz · 108kbps · 1.5MB)"
         },
         {
           "rank": 9,
@@ -814,7 +912,8 @@
           "artist": "Andy Williams",
           "title": "It's the Most Wonderful Time of the Year",
           "distributor": "Columbia/Legacy",
-          "duration": "2:32"
+          "duration": "2:32",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.3MB)"
         },
         {
           "rank": 10,
@@ -822,7 +921,8 @@
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Sony Music CG",
-          "duration": "4:26"
+          "duration": "4:26",
+          "audioSpec": "opus 251 (48kHz · 119kbps · 3.8MB)"
         },
         {
           "rank": 11,
@@ -830,7 +930,8 @@
           "artist": "Jonas Brothers",
           "title": "Like It's Christmas",
           "distributor": "Universal Music Group",
-          "duration": "3:21"
+          "duration": "3:21",
+          "audioSpec": "opus 251 (48kHz · 140kbps · 3.3MB)"
         },
         {
           "rank": 12,
@@ -838,7 +939,8 @@
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
           "distributor": "Universal Music Group",
-          "duration": "3:25"
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
           "rank": 13,
@@ -846,7 +948,8 @@
           "artist": "Ella Langley",
           "title": "Choosin' Texas",
           "distributor": "EllaLangleyVEVO",
-          "duration": "3:52"
+          "duration": "3:52",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.9MB)"
         },
         {
           "rank": 14,
@@ -854,7 +957,8 @@
           "artist": "Michael Bublé",
           "title": "It's Beginning to Look a Lot like Christmas",
           "distributor": "143/Reprise",
-          "duration": "3:27"
+          "duration": "3:27",
+          "audioSpec": ""
         },
         {
           "rank": 15,
@@ -862,7 +966,8 @@
           "artist": "Don Toliver",
           "title": "VOGUE (feat. Tame Impala & FKA twigs)",
           "distributor": "CactusJack/Donnway/ATL",
-          "duration": "3:08"
+          "duration": "3:08",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
         },
         {
           "rank": 16,
@@ -870,7 +975,8 @@
           "artist": "Justin Bieber",
           "title": "Mistletoe",
           "distributor": "Universal Music Group",
-          "duration": "3:04"
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 17,
@@ -878,7 +984,8 @@
           "artist": "Elton John",
           "title": "Step into Christmas",
           "distributor": "Universal Music Group",
-          "duration": "4:30"
+          "duration": "4:30",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
         },
         {
           "rank": 18,
@@ -886,7 +993,8 @@
           "artist": "Darlene Love",
           "title": "Christmas (Baby Please Come Home)",
           "distributor": "The Orchard Enterprises",
-          "duration": "2:52"
+          "duration": "2:52",
+          "audioSpec": "opus 251 (48kHz · 114kbps · 2.3MB)"
         },
         {
           "rank": 19,
@@ -894,7 +1002,8 @@
           "artist": "Eagles",
           "title": "Please Come Home for Christmas",
           "distributor": "Rhino/Elektra",
-          "duration": "3:00"
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
         },
         {
           "rank": 20,
@@ -902,7 +1011,8 @@
           "artist": "Burl Ives",
           "title": "A Holly Jolly Christmas (Single Version)",
           "distributor": "Virgin Music Group",
-          "duration": "2:13"
+          "duration": "2:13",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 2.2MB)"
         },
         {
           "rank": 21,
@@ -910,7 +1020,8 @@
           "artist": "Chuck Berry",
           "title": "Run Rudolph Run",
           "distributor": "recordJet",
-          "duration": "2:44"
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
         },
         {
           "rank": 22,
@@ -918,7 +1029,8 @@
           "artist": "Drake",
           "title": "Janice STFU",
           "distributor": "Universal Music Group",
-          "duration": "3:58"
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.7MB)"
         },
         {
           "rank": 23,
@@ -926,7 +1038,8 @@
           "artist": "Wham!",
           "title": "Last Christmas",
           "distributor": "Epic",
-          "duration": "4:47"
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
           "rank": 24,
@@ -934,7 +1047,8 @@
           "artist": "José Feliciano",
           "title": "Feliz Navidad",
           "distributor": "Sony Music Catalog",
-          "duration": "3:03"
+          "duration": "3:03",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
         },
         {
           "rank": 25,
@@ -942,7 +1056,8 @@
           "artist": "Don Toliver",
           "title": "MSG (feat. SZA)",
           "distributor": "CactusJack/Donnway/ATL",
-          "duration": "2:40"
+          "duration": "2:40",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.6MB)"
         },
         {
           "rank": 26,
@@ -950,7 +1065,8 @@
           "artist": "Lil Baby",
           "title": "Freestyle",
           "distributor": "Universal Music Group",
-          "duration": "2:43"
+          "duration": "2:43",
+          "audioSpec": "opus 251 (48kHz · 117kbps · 2.3MB)"
         },
         {
           "rank": 27,
@@ -958,7 +1074,8 @@
           "artist": "Lil Baby",
           "title": "In A Minute",
           "distributor": "Universal Music Group",
-          "duration": "3:21"
+          "duration": "3:21",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.4MB)"
         },
         {
           "rank": 28,
@@ -966,7 +1083,8 @@
           "artist": "Dan + Shay",
           "title": "Officially Christmas",
           "distributor": "Dan + Shay - Topic",
-          "duration": "2:59"
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 2.9MB)"
         },
         {
           "rank": 29,
@@ -974,7 +1092,8 @@
           "artist": "KAROL G, Judeline & rusowsky",
           "title": "BbY WOW",
           "distributor": "Universal Music Group",
-          "duration": "3:46"
+          "duration": "3:46",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.7MB)"
         },
         {
           "rank": 30,
@@ -982,7 +1101,8 @@
           "artist": "Stevie Wonder",
           "title": "What Christmas Means To Me",
           "distributor": "Universal Music Group",
-          "duration": "2:28"
+          "duration": "2:28",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
         }
       ]
     }

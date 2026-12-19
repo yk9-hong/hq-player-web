@@ -107,6 +107,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap;
     }
     .header h1 {
       margin: 0;
@@ -121,22 +122,31 @@
       background-color: var(--card);
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath fill='%2398a2b3' d='M0 0l5 6 5-6z'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
-      background-position: right 9px center;
+      background-position: right 11px center;
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 6px 25px 6px 10px;
-      font-size: 12px;
+      padding: 7px 28px 7px 11px;
+      font-size: 12.5px;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
       flex-shrink: 0;
-      max-width: 185px;
-      text-overflow: ellipsis;
+      max-width: 100%;
     }
     .chart-select:focus {
       outline: none;
       border-color: var(--accent);
+    }
+    @media (max-width: 480px) {
+      .header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .chart-select {
+        width: 100%;
+      }
     }
     /* 기본값 display: block — JS가 차단된 모바일 기본 HTML 뷰어에서도 안내 배너가 반드시 보이도록 반전 설계 */
     .notice {
@@ -306,17 +316,24 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 12.5px;
+      font-size: 11.5px;
       color: var(--muted);
       margin-bottom: 10px;
       gap: 8px;
+      white-space: nowrap;
+    }
+    .option-row > span {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .option-row label {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       cursor: pointer;
       user-select: none;
+      flex-shrink: 0;
     }
     .track-list {
       display: flex;

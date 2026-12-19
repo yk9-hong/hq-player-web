@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T21:32:08+09:00",
-  "date": "2026-12-19",
+  "updatedAt": "2026-12-20T03:26:44+09:00",
+  "date": "2026-12-20",
   "charts": {
     "ytm_kr": {
       "label": "YT Music 한국 Top 30",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "tracks": [
         {
           "rank": 1,
@@ -119,9 +119,9 @@
           "id": "nrBsmCzbE0U",
           "artist": "RESCENE",
           "title": "Inside Out",
-          "distributor": "RESCENE - Topic",
+          "distributor": "Genie Music Corporation",
           "duration": "3:31",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
+          "audioSpec": ""
         },
         {
           "rank": 14,
@@ -182,9 +182,9 @@
           "id": "v8mCh6TZfEU",
           "artist": "Jinyoung",
           "title": "One-sided love (feat. Choi Yu Ree)",
-          "distributor": "Jinyoung - Topic",
+          "distributor": "Kakao Entertainment",
           "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
+          "audioSpec": ""
         },
         {
           "rank": 21,
@@ -236,9 +236,9 @@
           "id": "UOKLtaE2U90",
           "artist": "TAEYEON",
           "title": "Bansanka",
-          "distributor": "TAEYEON - Topic",
+          "distributor": "Kakao Entertainment",
           "duration": "3:39",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.6MB)"
+          "audioSpec": ""
         },
         {
           "rank": 27,
@@ -254,9 +254,9 @@
           "id": "fKUKduhTP9I",
           "artist": "CODE KUNST, DPR IAN",
           "title": "Prankstar (feat. DPR IAN)",
-          "distributor": "CODE KUNST - Topic",
+          "distributor": "Kakao Entertainment",
           "duration": "3:58",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+          "audioSpec": ""
         },
         {
           "rank": 29,
@@ -280,7 +280,7 @@
     },
     "ytm_us": {
       "label": "YT Music 미국 Top 30",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "tracks": [
         {
           "rank": 1,
@@ -307,7 +307,7 @@
           "title": "Choosin' Texas",
           "distributor": "EllaLangleyVEVO",
           "duration": "3:52",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 3.9MB)"
+          "audioSpec": ""
         },
         {
           "rank": 4,
@@ -323,9 +323,9 @@
           "id": "Z0ajuTaHBtM",
           "artist": "Bobby Helms",
           "title": "Jingle Bell Rock",
-          "distributor": "Bobby Helms - Topic",
+          "distributor": "Universal Music Group",
           "duration": "2:11",
-          "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
+          "audioSpec": ""
         },
         {
           "rank": 6,
@@ -556,7 +556,7 @@
     },
     "apple_kr": {
       "label": "Apple Music 한국 Top 30",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "tracks": [
         {
           "rank": 1,
@@ -650,21 +650,21 @@
         },
         {
           "rank": 11,
-          "id": "yQgYjGOCAxQ",
-          "artist": "Hearts2Hearts",
-          "title": "RUDE!",
-          "distributor": "SM Entertainment",
-          "duration": "3:20",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
-        },
-        {
-          "rank": 12,
           "id": "CgmGJZjLmes",
           "artist": "팀",
           "title": "사랑한 만큼",
           "distributor": "MUSIC&NEW",
           "duration": "4:42",
           "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
+        },
+        {
+          "rank": 12,
+          "id": "yQgYjGOCAxQ",
+          "artist": "Hearts2Hearts",
+          "title": "RUDE!",
+          "distributor": "SM Entertainment",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
         },
         {
           "rank": 13,
@@ -677,6 +677,15 @@
         },
         {
           "rank": 14,
+          "id": "fRyhqobl0sk",
+          "artist": "Mariah Carey",
+          "title": "All I Want for Christmas Is You",
+          "distributor": "Columbia",
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 15,
           "id": "1uDzUPzS2w8",
           "artist": "리센느",
           "title": "LOVE ATTACK",
@@ -685,7 +694,7 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": "XDzGoMtSqZA",
           "artist": "아일릿",
           "title": "It's Me",
@@ -694,21 +703,12 @@
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": "fKUKduhTP9I",
           "artist": "코드 쿤스트 & DPR IAN",
           "title": "Prankstar",
           "distributor": "Kakao Entertainment",
           "duration": "3:58",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
-        },
-        {
-          "rank": 17,
-          "id": "fRyhqobl0sk",
-          "artist": "Mariah Carey",
-          "title": "All I Want for Christmas Is You",
-          "distributor": "Columbia",
-          "duration": "4:02",
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
@@ -731,15 +731,6 @@
         },
         {
           "rank": 20,
-          "id": "5JkTq9rOYI8",
-          "artist": "투모로우바이투게더",
-          "title": "Angel Bite",
-          "distributor": "HYBE",
-          "duration": "2:33",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
-        },
-        {
-          "rank": 21,
           "id": "-_r_Y5nuHlo",
           "artist": "검정치마",
           "title": "한시 오분 (1:05)",
@@ -748,16 +739,7 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
-          "rank": 22,
-          "id": "v8mCh6TZfEU",
-          "artist": "진영",
-          "title": "외사랑 (feat. 최유리)",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
-        },
-        {
-          "rank": 23,
+          "rank": 21,
           "id": "P3sRGVn974I",
           "artist": "에이티즈",
           "title": "BAD",
@@ -766,7 +748,34 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
         },
         {
+          "rank": 22,
+          "id": "5JkTq9rOYI8",
+          "artist": "투모로우바이투게더",
+          "title": "Angel Bite",
+          "distributor": "HYBE",
+          "duration": "2:33",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
+        },
+        {
+          "rank": 23,
+          "id": "MUKrZoeA9Rc",
+          "artist": "Wham!",
+          "title": "Last Christmas (Single Version)",
+          "distributor": "Sony Music CG",
+          "duration": "4:26",
+          "audioSpec": "opus 251 (48kHz · 119kbps · 3.8MB)"
+        },
+        {
           "rank": 24,
+          "id": "v8mCh6TZfEU",
+          "artist": "진영",
+          "title": "외사랑 (feat. 최유리)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
+        },
+        {
+          "rank": 25,
           "id": "-ECJuQPvBYU",
           "artist": "Hearts2Hearts",
           "title": "Lemon Tang",
@@ -775,22 +784,13 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "id": "jWYFI10cZfw",
           "artist": "최유리",
           "title": "생각을 멈추다 보면",
           "distributor": "NHN BUGS",
           "duration": "3:17",
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
-        },
-        {
-          "rank": 26,
-          "id": "MUKrZoeA9Rc",
-          "artist": "Wham!",
-          "title": "Last Christmas (Single Version)",
-          "distributor": "Sony Music CG",
-          "duration": "4:26",
-          "audioSpec": "opus 251 (48kHz · 119kbps · 3.8MB)"
         },
         {
           "rank": 27,
@@ -832,7 +832,7 @@
     },
     "apple_us": {
       "label": "Apple Music 미국 Top 30",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "tracks": [
         {
           "rank": 1,
@@ -848,9 +848,9 @@
           "id": "Z0ajuTaHBtM",
           "artist": "Bobby Helms",
           "title": "Jingle Bell Rock",
-          "distributor": "Bobby Helms - Topic",
+          "distributor": "Universal Music Group",
           "duration": "2:11",
-          "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
+          "audioSpec": ""
         },
         {
           "rank": 3,
@@ -935,6 +935,15 @@
         },
         {
           "rank": 12,
+          "id": "hLOheGDwD_0",
+          "artist": "Ella Langley",
+          "title": "Choosin' Texas",
+          "distributor": "EllaLangleyVEVO",
+          "duration": "3:52",
+          "audioSpec": ""
+        },
+        {
+          "rank": 13,
           "id": "2TEAh5SHZGs",
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
@@ -943,25 +952,7 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
-          "rank": 13,
-          "id": "hLOheGDwD_0",
-          "artist": "Ella Langley",
-          "title": "Choosin' Texas",
-          "distributor": "EllaLangleyVEVO",
-          "duration": "3:52",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 3.9MB)"
-        },
-        {
           "rank": 14,
-          "id": "Meh4tHXaaGM",
-          "artist": "Michael Bublé",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "distributor": "143/Reprise",
-          "duration": "3:27",
-          "audioSpec": ""
-        },
-        {
-          "rank": 15,
           "id": "btxXtQPiYJk",
           "artist": "Don Toliver",
           "title": "VOGUE (feat. Tame Impala & FKA twigs)",
@@ -970,22 +961,31 @@
           "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
         },
         {
-          "rank": 16,
-          "id": "RQIhtiP2iRc",
-          "artist": "Justin Bieber",
-          "title": "Mistletoe",
-          "distributor": "Universal Music Group",
-          "duration": "3:04",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+          "rank": 15,
+          "id": "Meh4tHXaaGM",
+          "artist": "Michael Bublé",
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "distributor": "143/Reprise",
+          "duration": "3:27",
+          "audioSpec": ""
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "EwntAXX9rGc",
           "artist": "Elton John",
           "title": "Step into Christmas",
           "distributor": "Universal Music Group",
           "duration": "4:30",
           "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
+        },
+        {
+          "rank": 17,
+          "id": "RQIhtiP2iRc",
+          "artist": "Justin Bieber",
+          "title": "Mistletoe",
+          "distributor": "Universal Music Group",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 18,
@@ -1016,15 +1016,24 @@
         },
         {
           "rank": 21,
-          "id": "SRTNVzeiqUk",
-          "artist": "Chuck Berry",
-          "title": "Run Rudolph Run",
-          "distributor": "recordJet",
-          "duration": "2:44",
-          "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
+          "id": "8RMXigC_SNU",
+          "artist": "Lil Baby",
+          "title": "In A Minute",
+          "distributor": "Universal Music Group",
+          "duration": "3:21",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.4MB)"
         },
         {
           "rank": 22,
+          "id": "mcB_TNU_apI",
+          "artist": "Lil Baby",
+          "title": "Freestyle",
+          "distributor": "Universal Music Group",
+          "duration": "2:43",
+          "audioSpec": "opus 251 (48kHz · 117kbps · 2.3MB)"
+        },
+        {
+          "rank": 23,
           "id": "h5u4dKq8C2w",
           "artist": "Drake",
           "title": "Janice STFU",
@@ -1033,22 +1042,13 @@
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.7MB)"
         },
         {
-          "rank": 23,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas",
-          "distributor": "Epic",
-          "duration": "4:47",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
-        },
-        {
           "rank": 24,
-          "id": "CmIBl7P71ew",
-          "artist": "José Feliciano",
-          "title": "Feliz Navidad",
-          "distributor": "Sony Music Catalog",
-          "duration": "3:03",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
+          "id": "SRTNVzeiqUk",
+          "artist": "Chuck Berry",
+          "title": "Run Rudolph Run",
+          "distributor": "recordJet",
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
         },
         {
           "rank": 25,
@@ -1061,33 +1061,6 @@
         },
         {
           "rank": 26,
-          "id": "mcB_TNU_apI",
-          "artist": "Lil Baby",
-          "title": "Freestyle",
-          "distributor": "Universal Music Group",
-          "duration": "2:43",
-          "audioSpec": "opus 251 (48kHz · 117kbps · 2.3MB)"
-        },
-        {
-          "rank": 27,
-          "id": "8RMXigC_SNU",
-          "artist": "Lil Baby",
-          "title": "In A Minute",
-          "distributor": "Universal Music Group",
-          "duration": "3:21",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 3.4MB)"
-        },
-        {
-          "rank": 28,
-          "id": "5iASnv_6qDg",
-          "artist": "Dan + Shay",
-          "title": "Officially Christmas",
-          "distributor": "Dan + Shay - Topic",
-          "duration": "2:59",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 2.9MB)"
-        },
-        {
-          "rank": 29,
           "id": "ljAH6jNaApU",
           "artist": "KAROL G, Judeline & rusowsky",
           "title": "BbY WOW",
@@ -1096,13 +1069,40 @@
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.7MB)"
         },
         {
+          "rank": 27,
+          "id": "MLrx0P8p_s8",
+          "artist": "Wham!",
+          "title": "Last Christmas",
+          "distributor": "Epic",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 28,
+          "id": "y9qO_xgE34Q",
+          "artist": "Future",
+          "title": "WAIT FOR U (feat. Drake & Tems)",
+          "distributor": "Epic/Freebandz",
+          "duration": "3:10",
+          "audioSpec": ""
+        },
+        {
+          "rank": 29,
+          "id": "CmIBl7P71ew",
+          "artist": "José Feliciano",
+          "title": "Feliz Navidad",
+          "distributor": "Sony Music Catalog",
+          "duration": "3:03",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
+        },
+        {
           "rank": 30,
-          "id": "Wi4sYuhpeEw",
-          "artist": "Stevie Wonder",
-          "title": "What Christmas Means To Me",
-          "distributor": "Universal Music Group",
-          "duration": "2:28",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
+          "id": "CyPa2ZkWc88",
+          "artist": "Future",
+          "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+          "distributor": "Epic/Freebandz",
+          "duration": "2:13",
+          "audioSpec": ""
         }
       ]
     }

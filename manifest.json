@@ -1,7 +1,7 @@
 {
-  "name": "고음질 아트트랙 플레이어",
-  "short_name": "아트트랙",
-  "description": "유튜브 공식 Topic 아트트랙 연속 재생 웹 플레이어",
+  "name": "고음질 차트 플레이어",
+  "short_name": "차트 플레이어",
+  "description": "유튜브 공식 음원 차트 연속 재생 웹 플레이어",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

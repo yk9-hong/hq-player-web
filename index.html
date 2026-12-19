@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="theme-color" content="#0f1115" />
-  <title>고음질 아트트랙 플레이어</title>
+  <title>고음질 차트 플레이어</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon.svg" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="아트트랙" />
+  <meta name="apple-mobile-web-app-title" content="차트 플레이어" />
   <style>
     :root {
       --bg: #0f1115;
@@ -467,12 +467,13 @@
   <div class="app">
     <div class="top-pane">
       <div class="header">
-        <h1 id="page-heading">고음질 아트트랙 플레이어</h1>
+        <h1 id="page-heading">고음질 차트 플레이어</h1>
         <select id="chart-select" class="chart-select" aria-label="차트 선택">
           <option value="default">기본 TOP 30</option>
           <option value="ytm_kr">YT Music 한국 Top 30</option>
           <option value="ytm_us">YT Music 미국 Top 30</option>
           <option value="apple_kr">Apple Music 한국 Top 30</option>
+          <option value="apple_us">Apple Music 미국 Top 30</option>
           <option value="custom" id="chart-opt-custom" hidden>사용자 목록</option>
         </select>
       </div>
@@ -487,7 +488,7 @@
 
     <!-- 1차 방어선: JS가 막힌 스마트폰 기본 HTML 뷰어에서도 즉시 표시되는 안내 배너 (HTTP/HTTPS 정상 실행 시 JS가 자동 숨김) -->
     <div id="env-notice" class="notice">
-      <strong>기본 HTML 뷰어(자바스크립트 제한 환경) 안내:</strong> 스마트폰 파일 앱에서 직접 열면 기본 뷰어가 스크립트와 임베드 플레이어를 차단합니다. 지금 화면에서도 아래 수록곡의 <strong>YT</strong> 링크는 바로 작동하며, 자체 연속 재생 플레이어를 쓰려면 <strong>Chrome/브라우저에서 <code>https://yk9-hong.github.io/hq-player-web/</code> 주소(또는 <code>?ids=...</code> 공유 링크)로 접속</strong>하세요.
+      <strong>기본 HTML 뷰어(자바스크립트 제한 환경) 안내:</strong> 스마트폰 파일 앱에서 직접 열면 기본 뷰어가 스크립트와 임베드 플레이어를 차단합니다. 지금 화면에서도 상단의 <strong>유튜브에서 연속 재생 열기</strong> 버튼은 바로 작동하며, 자체 연속 재생 플레이어를 쓰려면 <strong>Chrome/브라우저에서 <code>https://yk9-hong.github.io/hq-player-web/</code> 주소(또는 <code>?ids=...</code> 공유 링크)로 접속</strong>하세요.
     </div>
 
     <!-- 임베드 플레이어 영역 (정적 폴백 내장 -> JS 실행 시 환경에 맞게 마운트) -->
@@ -532,12 +533,11 @@
             <div class="rank">1</div>
             <div class="meta">
               <div class="meta-title">꿈꾸던 어른이 되었나요?</div>
-              <div class="meta-sub">머무르 (MEOMURU) · Sound Republica · 3:28</div>
+              <div class="meta-sub">머무르 (MEOMURU) · 3:28 · Sound Republica</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=JJx_WQXOeK0" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -545,12 +545,11 @@
             <div class="rank">2</div>
             <div class="meta">
               <div class="meta-title">연애의 조건 (Love Options)</div>
-              <div class="meta-sub">베스티 (BESTie) · Kakao Entertainment · 3:15</div>
+              <div class="meta-sub">베스티 (BESTie) · 3:15 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=jWwdHeJ8XeU" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -558,12 +557,11 @@
             <div class="rank">3</div>
             <div class="meta">
               <div class="meta-title">체포하겠어 (You’re Under Arrest)</div>
-              <div class="meta-sub">아일릿 (ILLIT) · HYBE · 3:02</div>
+              <div class="meta-sub">아일릿 (ILLIT) · 3:02 · HYBE</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=qsqvJpOgrWw" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -571,12 +569,11 @@
             <div class="rank">4</div>
             <div class="meta">
               <div class="meta-title">Love wins all</div>
-              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 4:32</div>
+              <div class="meta-sub">아이유 (IU) · 4:32 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Wu5FY8J6P8Q" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -584,12 +581,11 @@
             <div class="rank">5</div>
             <div class="meta">
               <div class="meta-title">Blueming</div>
-              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:38</div>
+              <div class="meta-sub">아이유 (IU) · 3:38 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=I0_ZXHzKysc" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -597,12 +593,11 @@
             <div class="rank">6</div>
             <div class="meta">
               <div class="meta-title">Celebrity</div>
-              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:16</div>
+              <div class="meta-sub">아이유 (IU) · 3:16 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ZThVobEtp_o" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -610,12 +605,11 @@
             <div class="rank">7</div>
             <div class="meta">
               <div class="meta-title">가을 아침 (Autumn morning)</div>
-              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:39</div>
+              <div class="meta-sub">아이유 (IU) · 3:39 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ZDoH5dQ58ps" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -623,12 +617,11 @@
             <div class="rank">8</div>
             <div class="meta">
               <div class="meta-title">바이, 썸머 (Bye, Summer)</div>
-              <div class="meta-sub">아이유 (IU) · Topic 공식 음원 · 3:39</div>
+              <div class="meta-sub">아이유 (IU) · 3:39 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=AlNEtjBX1wU" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -636,12 +629,11 @@
             <div class="rank">9</div>
             <div class="meta">
               <div class="meta-title">Happening</div>
-              <div class="meta-sub">AKMU (악뮤) · Topic 공식 음원 · 3:45</div>
+              <div class="meta-sub">AKMU (악뮤) · 3:45 · YG Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Y29ju9t1zS0" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -649,12 +641,11 @@
             <div class="rank">10</div>
             <div class="meta">
               <div class="meta-title">Give Love</div>
-              <div class="meta-sub">AKMU (악뮤) · Topic 공식 음원 · 2:57</div>
+              <div class="meta-sub">AKMU (악뮤) · 2:57 · YG Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=_bWN1LYQHvI" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -662,12 +653,11 @@
             <div class="rank">11</div>
             <div class="meta">
               <div class="meta-title">괴물 (Monster)</div>
-              <div class="meta-sub">DAY6 (데이식스) · Topic 공식 음원 · 3:37</div>
+              <div class="meta-sub">DAY6 (데이식스) · 3:37 · JYP Entertainment Corporation</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=q2qpjQ_FucI" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -675,12 +665,11 @@
             <div class="rank">12</div>
             <div class="meta">
               <div class="meta-title">Gravity</div>
-              <div class="meta-sub">태연 (TAEYEON) · Topic 공식 음원 · 4:00</div>
+              <div class="meta-sub">태연 (TAEYEON) · 4:00 · SM Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=hCRPgfP3V2Q" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -688,12 +677,11 @@
             <div class="rank">13</div>
             <div class="meta">
               <div class="meta-title">11:11</div>
-              <div class="meta-sub">태연 (TAEYEON) · Topic 공식 음원 · 3:44</div>
+              <div class="meta-sub">태연 (TAEYEON) · 3:44 · SM Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Hu8MeS5q6JU" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -701,12 +689,11 @@
             <div class="rank">14</div>
             <div class="meta">
               <div class="meta-title">그대네요 (Duet With 아이유)</div>
-              <div class="meta-sub">성시경 (Sung Si Kyung) · Topic 공식 음원 · 4:35</div>
+              <div class="meta-sub">성시경 (Sung Si Kyung) · 4:35 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=8TrAOJPG2-Y" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -714,12 +701,11 @@
             <div class="rank">15</div>
             <div class="meta">
               <div class="meta-title">삐그덕 (seesaw)</div>
-              <div class="meta-sub">크러쉬 (Crush) · Topic 공식 음원 · 3:01</div>
+              <div class="meta-sub">크러쉬 (Crush) · 3:01 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=bB8rDZPNjyI" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -727,12 +713,11 @@
             <div class="rank">16</div>
             <div class="meta">
               <div class="meta-title">여행</div>
-              <div class="meta-sub">볼빨간사춘기 (BOL4) · Topic 공식 음원 · 3:41</div>
+              <div class="meta-sub">볼빨간사춘기 (BOL4) · 3:41 · NHN BUGS</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=DMcRIihAq9Q" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -740,12 +725,11 @@
             <div class="rank">17</div>
             <div class="meta">
               <div class="meta-title">If You Ask Me What Love Is</div>
-              <div class="meta-sub">로이킴 (Roy Kim) · Topic 공식 음원 · 3:44</div>
+              <div class="meta-sub">로이킴 (Roy Kim) · 3:44 · Genie Music Corporation</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ZcHRydIz0eM" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -753,12 +737,11 @@
             <div class="rank">18</div>
             <div class="meta">
               <div class="meta-title">0+0</div>
-              <div class="meta-sub">한로로 (HANRORO) · Topic 공식 음원 · 3:12</div>
+              <div class="meta-sub">한로로 (HANRORO) · 3:12 · FLUXUS</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=sgxwL8V39Lc" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -766,12 +749,11 @@
             <div class="rank">19</div>
             <div class="meta">
               <div class="meta-title">생각을 멈추다 보면</div>
-              <div class="meta-sub">최유리 (Choi Yu Ree) · Topic 공식 음원 · 3:17</div>
+              <div class="meta-sub">최유리 (Choi Yu Ree) · 3:17 · NHN BUGS</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=jWYFI10cZfw" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -779,12 +761,11 @@
             <div class="rank">20</div>
             <div class="meta">
               <div class="meta-title">건물 사이에 피어난 장미 (Rose Blossom)</div>
-              <div class="meta-sub">하이키 (H1-KEY) · Topic 공식 음원 · 3:16</div>
+              <div class="meta-sub">하이키 (H1-KEY) · 3:16 · GLG</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Na_sJ7XtDl0" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -792,12 +773,11 @@
             <div class="rank">21</div>
             <div class="meta">
               <div class="meta-title">뜨거운 안녕 (ft. 성시경)</div>
-              <div class="meta-sub">싸이 (Psy) · Topic 공식 음원 · 3:30</div>
+              <div class="meta-sub">싸이 (Psy) · 3:30 · YG Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=BD3MbtUBuTM" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -805,12 +785,11 @@
             <div class="rank">22</div>
             <div class="meta">
               <div class="meta-title">어땠을까 (ft. 박정현)</div>
-              <div class="meta-sub">싸이 (Psy) · Topic 공식 음원 · 4:05</div>
+              <div class="meta-sub">싸이 (Psy) · 4:05 · YG Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=iT267zwmFBw" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -818,12 +797,11 @@
             <div class="rank">23</div>
             <div class="meta">
               <div class="meta-title">신청곡 (Your Untold Story)</div>
-              <div class="meta-sub">이소라 (Lee Sora) · Topic 공식 음원 · 4:28</div>
+              <div class="meta-sub">이소라 (Lee Sora) · 4:28 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=Xrm3boJDpXQ" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -831,12 +809,11 @@
             <div class="rank">24</div>
             <div class="meta">
               <div class="meta-title">Even If I Wake Up Alone</div>
-              <div class="meta-sub">이창섭 (LEECHANGSUB) · Topic 공식 음원 · 4:20</div>
+              <div class="meta-sub">이창섭 (LEECHANGSUB) · 4:20 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=aXV0lWLBCu0" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -844,12 +821,11 @@
             <div class="rank">25</div>
             <div class="meta">
               <div class="meta-title">Break The Silence</div>
-              <div class="meta-sub">김성규 (Kim Sung Kyu) · Topic 공식 음원 · 3:15</div>
+              <div class="meta-sub">김성규 (Kim Sung Kyu) · 3:15 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=LXIh4lp6t9o" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -857,12 +833,11 @@
             <div class="rank">26</div>
             <div class="meta">
               <div class="meta-title">Good night (Feat. ASH ISLAND)</div>
-              <div class="meta-sub">비오 (BE&#x27;O) · Topic 공식 음원 · 2:40</div>
+              <div class="meta-sub">비오 (BE&#x27;O) · 2:40 · Kakao Entertainment</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=R7cHKQ2rw7w" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -870,12 +845,11 @@
             <div class="rank">27</div>
             <div class="meta">
               <div class="meta-title">Hugs &amp; Kisses</div>
-              <div class="meta-sub">지수 (JISOO) · Topic 공식 음원 · 3:10</div>
+              <div class="meta-sub">지수 (JISOO) · 3:10 · YG PLUS</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=FzPuvQ4NJI0" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -883,12 +857,11 @@
             <div class="rank">28</div>
             <div class="meta">
               <div class="meta-title">GiiiRIP</div>
-              <div class="meta-sub">BIGBANG · Topic 공식 음원 · 2:45</div>
+              <div class="meta-sub">BIGBANG · 2:45 · YG PLUS (YGE)</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=IQI2qaqHFlg" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -896,12 +869,11 @@
             <div class="rank">29</div>
             <div class="meta">
               <div class="meta-title">Insomnia</div>
-              <div class="meta-sub">유키카 (YUKIKA) · Topic 공식 음원 · 3:28</div>
+              <div class="meta-sub">유키카 (YUKIKA) · 3:28 · YG PLUS</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=ueoW3TiBuoc" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
         <div class="track">
@@ -909,12 +881,11 @@
             <div class="rank">30</div>
             <div class="meta">
               <div class="meta-title">Snowball</div>
-              <div class="meta-sub">엔플라잉 (N.Flying) · Topic 공식 음원 · 3:19</div>
+              <div class="meta-sub">엔플라잉 (N.Flying) · 3:19 · YG PLUS</div>
             </div>
           </div>
           <div class="track-right">
             <span class="status">대기</span>
-            <a class="btn mini-link" href="https://www.youtube.com/watch?v=tVMc1KoI31k" target="_blank" rel="noopener noreferrer">YT</a>
           </div>
         </div>
       </div>
@@ -992,7 +963,7 @@
           rank: 4,
           artist: "아이유 (IU)",
           title: "Love wins all",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "4:32",
           id: "Wu5FY8J6P8Q",
           status: "대기",
@@ -1003,7 +974,7 @@
           rank: 5,
           artist: "아이유 (IU)",
           title: "Blueming",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "3:38",
           id: "I0_ZXHzKysc",
           status: "대기",
@@ -1014,7 +985,7 @@
           rank: 6,
           artist: "아이유 (IU)",
           title: "Celebrity",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "3:16",
           id: "ZThVobEtp_o",
           status: "대기",
@@ -1025,7 +996,7 @@
           rank: 7,
           artist: "아이유 (IU)",
           title: "가을 아침 (Autumn morning)",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "3:39",
           id: "ZDoH5dQ58ps",
           status: "대기",
@@ -1036,7 +1007,7 @@
           rank: 8,
           artist: "아이유 (IU)",
           title: "바이, 썸머 (Bye, Summer)",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "3:39",
           id: "AlNEtjBX1wU",
           status: "대기",
@@ -1047,7 +1018,7 @@
           rank: 9,
           artist: "AKMU (악뮤)",
           title: "Happening",
-          distributor: "Topic 공식 음원",
+          distributor: "YG Entertainment",
           duration: "3:45",
           id: "Y29ju9t1zS0",
           status: "대기",
@@ -1058,7 +1029,7 @@
           rank: 10,
           artist: "AKMU (악뮤)",
           title: "Give Love",
-          distributor: "Topic 공식 음원",
+          distributor: "YG Entertainment",
           duration: "2:57",
           id: "_bWN1LYQHvI",
           status: "대기",
@@ -1069,7 +1040,7 @@
           rank: 11,
           artist: "DAY6 (데이식스)",
           title: "괴물 (Monster)",
-          distributor: "Topic 공식 음원",
+          distributor: "JYP Entertainment Corporation",
           duration: "3:37",
           id: "q2qpjQ_FucI",
           status: "대기",
@@ -1080,7 +1051,7 @@
           rank: 12,
           artist: "태연 (TAEYEON)",
           title: "Gravity",
-          distributor: "Topic 공식 음원",
+          distributor: "SM Entertainment",
           duration: "4:00",
           id: "hCRPgfP3V2Q",
           status: "대기",
@@ -1091,7 +1062,7 @@
           rank: 13,
           artist: "태연 (TAEYEON)",
           title: "11:11",
-          distributor: "Topic 공식 음원",
+          distributor: "SM Entertainment",
           duration: "3:44",
           id: "Hu8MeS5q6JU",
           status: "대기",
@@ -1102,7 +1073,7 @@
           rank: 14,
           artist: "성시경 (Sung Si Kyung)",
           title: "그대네요 (Duet With 아이유)",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "4:35",
           id: "8TrAOJPG2-Y",
           status: "대기",
@@ -1113,7 +1084,7 @@
           rank: 15,
           artist: "크러쉬 (Crush)",
           title: "삐그덕 (seesaw)",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "3:01",
           id: "bB8rDZPNjyI",
           status: "대기",
@@ -1124,7 +1095,7 @@
           rank: 16,
           artist: "볼빨간사춘기 (BOL4)",
           title: "여행",
-          distributor: "Topic 공식 음원",
+          distributor: "NHN BUGS",
           duration: "3:41",
           id: "DMcRIihAq9Q",
           status: "대기",
@@ -1135,7 +1106,7 @@
           rank: 17,
           artist: "로이킴 (Roy Kim)",
           title: "If You Ask Me What Love Is",
-          distributor: "Topic 공식 음원",
+          distributor: "Genie Music Corporation",
           duration: "3:44",
           id: "ZcHRydIz0eM",
           status: "대기",
@@ -1146,7 +1117,7 @@
           rank: 18,
           artist: "한로로 (HANRORO)",
           title: "0+0",
-          distributor: "Topic 공식 음원",
+          distributor: "FLUXUS",
           duration: "3:12",
           id: "sgxwL8V39Lc",
           status: "대기",
@@ -1157,7 +1128,7 @@
           rank: 19,
           artist: "최유리 (Choi Yu Ree)",
           title: "생각을 멈추다 보면",
-          distributor: "Topic 공식 음원",
+          distributor: "NHN BUGS",
           duration: "3:17",
           id: "jWYFI10cZfw",
           status: "대기",
@@ -1168,7 +1139,7 @@
           rank: 20,
           artist: "하이키 (H1-KEY)",
           title: "건물 사이에 피어난 장미 (Rose Blossom)",
-          distributor: "Topic 공식 음원",
+          distributor: "GLG",
           duration: "3:16",
           id: "Na_sJ7XtDl0",
           status: "대기",
@@ -1179,7 +1150,7 @@
           rank: 21,
           artist: "싸이 (Psy)",
           title: "뜨거운 안녕 (ft. 성시경)",
-          distributor: "Topic 공식 음원",
+          distributor: "YG Entertainment",
           duration: "3:30",
           id: "BD3MbtUBuTM",
           status: "대기",
@@ -1190,7 +1161,7 @@
           rank: 22,
           artist: "싸이 (Psy)",
           title: "어땠을까 (ft. 박정현)",
-          distributor: "Topic 공식 음원",
+          distributor: "YG Entertainment",
           duration: "4:05",
           id: "iT267zwmFBw",
           status: "대기",
@@ -1201,7 +1172,7 @@
           rank: 23,
           artist: "이소라 (Lee Sora)",
           title: "신청곡 (Your Untold Story)",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "4:28",
           id: "Xrm3boJDpXQ",
           status: "대기",
@@ -1212,7 +1183,7 @@
           rank: 24,
           artist: "이창섭 (LEECHANGSUB)",
           title: "Even If I Wake Up Alone",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "4:20",
           id: "aXV0lWLBCu0",
           status: "대기",
@@ -1223,7 +1194,7 @@
           rank: 25,
           artist: "김성규 (Kim Sung Kyu)",
           title: "Break The Silence",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "3:15",
           id: "LXIh4lp6t9o",
           status: "대기",
@@ -1234,7 +1205,7 @@
           rank: 26,
           artist: "비오 (BE'O)",
           title: "Good night (Feat. ASH ISLAND)",
-          distributor: "Topic 공식 음원",
+          distributor: "Kakao Entertainment",
           duration: "2:40",
           id: "R7cHKQ2rw7w",
           status: "대기",
@@ -1245,7 +1216,7 @@
           rank: 27,
           artist: "지수 (JISOO)",
           title: "Hugs & Kisses",
-          distributor: "Topic 공식 음원",
+          distributor: "YG PLUS",
           duration: "3:10",
           id: "FzPuvQ4NJI0",
           status: "대기",
@@ -1256,7 +1227,7 @@
           rank: 28,
           artist: "BIGBANG",
           title: "GiiiRIP",
-          distributor: "Topic 공식 음원",
+          distributor: "YG PLUS (YGE)",
           duration: "2:45",
           id: "IQI2qaqHFlg",
           status: "대기",
@@ -1267,7 +1238,7 @@
           rank: 29,
           artist: "유키카 (YUKIKA)",
           title: "Insomnia",
-          distributor: "Topic 공식 음원",
+          distributor: "YG PLUS",
           duration: "3:28",
           id: "ueoW3TiBuoc",
           status: "대기",
@@ -1278,7 +1249,7 @@
           rank: 30,
           artist: "엔플라잉 (N.Flying)",
           title: "Snowball",
-          distributor: "Topic 공식 음원",
+          distributor: "YG PLUS",
           duration: "3:19",
           id: "tVMc1KoI31k",
           status: "대기",
@@ -1291,7 +1262,7 @@
       const STORAGE_KEY = "hq_arttrack_saved_ids_v1";
       const CHART_STORAGE_KEY = "hq_selected_chart_v1";
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
-      const PRESET_CHART_KEYS = new Set(["default", "ytm_kr", "ytm_us", "apple_kr"]);
+      const PRESET_CHART_KEYS = new Set(["default", "ytm_kr", "ytm_us", "apple_kr", "apple_us"]);
       const HOSTED_BASE_URL = "https://yk9-hong.github.io/hq-player-web/";
       const DEFAULT_TRACK_MAP = new Map(DEFAULT_TRACKS.map((t) => [t.id, t]));
       const isHttpOrigin = window.location.protocol === "http:" || window.location.protocol === "https:";
@@ -1621,9 +1592,10 @@
               const rawAuthor = String(data.author_name);
               if (/\s*-\s*Topic$/i.test(rawAuthor)) {
                 t.artist = rawAuthor.replace(/\s*-\s*Topic$/i, "").trim();
-                if (!t.distributor) t.distributor = "Topic 공식 음원";
+                if (!t.distributor) t.distributor = rawAuthor;
               } else {
                 t.artist = rawAuthor;
+                if (!t.distributor) t.distributor = rawAuthor;
               }
             }
             t.needsMeta = false;
@@ -1775,7 +1747,7 @@
           navigator.mediaSession.metadata = new MediaMetadata({
             title: t.title,
             artist: t.artist,
-            album: t.distributor || "고음질 아트트랙 플레이어",
+            album: t.distributor || "고음질 차트 플레이어",
             artwork: [
               { src: "https://i.ytimg.com/vi/" + t.id + "/hqdefault.jpg", sizes: "480x360", type: "image/jpeg" }
             ]
@@ -1853,8 +1825,8 @@
           const subEl = document.createElement("div");
           subEl.className = "meta-sub";
           const subParts = [t.artist];
-          if (t.distributor) subParts.push(t.distributor);
           if (t.duration) subParts.push(t.duration);
+          if (t.distributor) subParts.push(t.distributor);
           subEl.textContent = subParts.join(" · ");
 
           metaEl.appendChild(titleEl);
@@ -1871,16 +1843,7 @@
           badge.className = "status" + (t.statusType ? " " + t.statusType : "");
           badge.textContent = t.status;
 
-          const ytLink = document.createElement("a");
-          ytLink.className = "btn mini-link";
-          ytLink.href = "https://www.youtube.com/watch?v=" + t.id;
-          ytLink.target = "_blank";
-          ytLink.rel = "noopener noreferrer";
-          ytLink.textContent = "YT";
-          ytLink.addEventListener("click", (e) => e.stopPropagation());
-
           right.appendChild(badge);
-          right.appendChild(ytLink);
           row.appendChild(left);
           row.appendChild(right);
           trackListEl.appendChild(row);

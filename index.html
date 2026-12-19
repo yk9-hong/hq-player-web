@@ -96,7 +96,7 @@
       background: #2e3647;
       border-radius: 999px;
     }
-    @media (max-height: 540px) {
+    @media (max-height: 650px) {
       html, body {
         height: auto;
         overflow-y: auto;
@@ -238,33 +238,18 @@
     }
     .player-wrap {
       position: relative;
-      width: 220px;
-      height: 220px;
+      width: 360px;
       max-width: 100%;
+      aspect-ratio: 1 / 1;
       margin: 0 auto;
       background: #090b0f;
       border-radius: 10px;
       overflow: hidden;
       border: 1px solid #202531;
-      transition: width 0.18s ease, height 0.18s ease;
     }
     .player-wrap.wide {
       width: 100%;
-      height: auto;
       aspect-ratio: 16 / 9;
-    }
-    @media (max-width: 480px) {
-      .player-wrap:not(.wide) {
-        width: 208px;
-        height: 208px;
-      }
-    }
-    .player-wrap:not(.wide) .fallback-stage {
-      padding: 10px;
-      gap: 6px;
-    }
-    .player-wrap:not(.wide) .fallback-desc {
-      font-size: 11px;
     }
     .player-wrap iframe {
       width: 100%;
@@ -557,7 +542,7 @@
       <div class="now-playing">
         <div class="now-title-row">
           <div id="now-title" class="now-title">1위. 꿈꾸던 어른이 되었나요?</div>
-          <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 크기 전환 (기본 미니 ↔ 16:9)">16:9 화면</button>
+          <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 비율 전환 (기본 1:1 360px ↔ 16:9)">16:9 화면</button>
         </div>
         <div id="now-sub" class="now-sub">머무르 (MEOMURU) · 3:28 · <span class="now-codec">opus 251 (48kHz · 135kbps · 3.3MB)</span></div>
       </div>
@@ -2305,7 +2290,7 @@
           const isWide = playerMountEl.classList.toggle("wide");
           sizeToggleBtn.classList.toggle("active", isWide);
           sizeToggleBtn.setAttribute("aria-pressed", isWide ? "true" : "false");
-          sizeToggleBtn.textContent = isWide ? "미니 화면" : "16:9 화면";
+          sizeToggleBtn.textContent = isWide ? "1:1 화면" : "16:9 화면";
         });
       }
 

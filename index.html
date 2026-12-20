@@ -176,6 +176,20 @@
       border-radius: 4px;
       font-size: 11.5px;
     }
+    .notice-update {
+      background: #13281d;
+      border-color: #1f5c39;
+      color: #d8f8e3;
+    }
+    .notice-update strong {
+      color: #4ade80;
+    }
+    .notice-actions {
+      margin-top: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -536,6 +550,18 @@
           <option value="custom" id="chart-opt-custom" hidden>사용자 목록</option>
         </select>
       </div>
+
+    <!-- Android 앱 구버전 사용 시 표시되는 새 버전 업데이트 안내 배너 (일반 브라우저 및 최신 버전에서는 자동 숨김) -->
+    <div id="apk-update-bar" class="notice notice-update" style="display:none;">
+      <div>
+        <strong id="apk-update-title">새 앱 업데이트 (v1.0.3) 출시:</strong>
+        <span id="apk-update-note">미재생 대기 시 백그라운드 배터리 소모 문제 수정 및 새 버전 알림 지원</span>
+      </div>
+      <div class="notice-actions">
+        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.3" style="flex:1;">새 버전 다운로드 · 업데이트</a>
+        <button id="apk-update-dismiss-btn" type="button" style="flex-shrink:0;">나중에</button>
+      </div>
+    </div>
 
     <!-- Android 앱 내부에서만 표시되는 배터리 최적화 해제 안내 (일반 브라우저 및 권한 허용 후 자동 숨김) -->
     <div id="android-bg-bar" class="notice" style="display:none;">
@@ -980,7 +1006,7 @@
         </div>
         <div id="share-url-box" class="url-box"></div>
         <div id="apk-download-row" style="margin-top:6px;">
-          <a class="btn" href="./hq-player.apk" download="hq-player.apk" style="width:100%;">Android 백그라운드 앱 (APK) 다운로드</a>
+          <a id="apk-download-link" class="btn" href="./hq-player.apk" download="hq-player.apk" style="width:100%;">Android 백그라운드 앱 (APK) 다운로드</a>
         </div>
       </div>
     </details>
@@ -2457,14 +2483,164 @@
       }
 
       // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
+      const APK_DISMISS_KEY = "hq_dismissed_apk_code_v1";
+      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.3";
+      const APK_RELEASE_CHECK_INTERVAL_MS = 30 * 60 * 1000;
+      let latestApkRelease = {
+        versionCode: 4,
+        versionName: "1.0.3",
+        note: "미재생 대기 시 백그라운드 배터리 소모 문제 수정 및 새 버전 알림 지원",
+        downloadUrl: APK_DEFAULT_DOWNLOAD_URL
+      };
+      let lastApkReleaseCheckAt = 0;
+
+      const apkUpdateBarEl = document.getElementById("apk-update-bar");
+      const apkUpdateTitleEl = document.getElementById("apk-update-title");
+      const apkUpdateNoteEl = document.getElementById("apk-update-note");
+      const apkUpdateBtnEl = document.getElementById("apk-update-btn");
+      const apkUpdateDismissBtnEl = document.getElementById("apk-update-dismiss-btn");
       const androidBgBarEl = document.getElementById("android-bg-bar");
       const androidBatteryBtn = document.getElementById("android-battery-btn");
       const apkDownloadRowEl = document.getElementById("apk-download-row");
+      const apkDownloadLinkEl = document.getElementById("apk-download-link");
+
+      function getInstalledAndroidVersion() {
+        const bridge = window.AndroidPlayerBridge;
+        if (!bridge) return null;
+        let code = 1;
+        if (typeof bridge.getAppVersionCode === "function") {
+          try {
+            const parsed = Number(bridge.getAppVersionCode());
+            if (Number.isFinite(parsed) && parsed > 0) code = parsed;
+          } catch (_) {
+            code = 1;
+          }
+        } else {
+          let hasNative = false;
+          try {
+            hasNative = typeof bridge.hasNativeSafeInsets === "function" && Boolean(bridge.hasNativeSafeInsets());
+          } catch (_) {}
+          code = hasNative ? 3 : 1;
+        }
+        let name = code >= 2 ? "1.0.2 이하" : "1.0.0";
+        if (typeof bridge.getAppVersionName === "function") {
+          try {
+            const rawName = String(bridge.getAppVersionName() || "").trim();
+            if (rawName) name = rawName;
+          } catch (_) {}
+        }
+        return { code, name };
+      }
+
+      function renderApkUpdateUi() {
+        const installed = getInstalledAndroidVersion();
+        const hasBridge = Boolean(installed);
+        const targetCode = Number(latestApkRelease.versionCode || 4);
+        const targetName = String(latestApkRelease.versionName || "1.0.3");
+        const targetNote = String(latestApkRelease.note || "최신 안정화 및 기능 개선 버전이 출시되었습니다.");
+        const targetUrl = String(latestApkRelease.downloadUrl || APK_DEFAULT_DOWNLOAD_URL);
+        const isOutdated = Boolean(installed && installed.code < targetCode);
+
+        let dismissedCode = 0;
+        try {
+          dismissedCode = Number(window.localStorage.getItem(APK_DISMISS_KEY) || "0");
+        } catch (_) {}
+        const isDismissed = dismissedCode === targetCode;
+
+        if (apkUpdateBarEl) {
+          if (isOutdated && !isDismissed) {
+            if (apkUpdateTitleEl) {
+              apkUpdateTitleEl.textContent = "새 앱 업데이트 (v" + targetName + ") 출시:";
+            }
+            if (apkUpdateNoteEl) {
+              apkUpdateNoteEl.textContent = targetNote + " (현재 앱: " + installed.name + ")";
+            }
+            if (apkUpdateBtnEl) {
+              apkUpdateBtnEl.setAttribute("href", targetUrl);
+            }
+            apkUpdateBarEl.style.display = "block";
+          } else {
+            apkUpdateBarEl.style.display = "none";
+          }
+        }
+
+        if (apkDownloadRowEl) {
+          apkDownloadRowEl.style.display = (!hasBridge || isOutdated) ? "block" : "none";
+        }
+        if (apkDownloadLinkEl) {
+          if (hasBridge && isOutdated) {
+            apkDownloadLinkEl.setAttribute("href", targetUrl);
+            apkDownloadLinkEl.removeAttribute("download");
+            apkDownloadLinkEl.textContent = "새 버전 Android 앱 (v" + targetName + " APK) 다운로드 · 업데이트";
+          } else {
+            apkDownloadLinkEl.setAttribute("href", "./hq-player.apk");
+            apkDownloadLinkEl.setAttribute("download", "hq-player.apk");
+            apkDownloadLinkEl.textContent = "Android 백그라운드 앱 (APK) 다운로드";
+          }
+        }
+      }
+
+      async function checkLatestApkRelease(force) {
+        if (!isHttpOrigin || !window.AndroidPlayerBridge) return;
+        const now = Date.now();
+        if (!force && lastApkReleaseCheckAt > 0 && now - lastApkReleaseCheckAt < APK_RELEASE_CHECK_INTERVAL_MS) {
+          return;
+        }
+        lastApkReleaseCheckAt = now;
+        try {
+          const res = await fetch("./manifest.json?t=" + now, { cache: "no-store" });
+          if (!res.ok) return;
+          const data = await res.json();
+          const rel = data && data.apk_release;
+          if (rel && Number(rel.versionCode) >= Number(latestApkRelease.versionCode || 0)) {
+            latestApkRelease = {
+              versionCode: Number(rel.versionCode),
+              versionName: String(rel.versionName || latestApkRelease.versionName),
+              note: String(rel.note || latestApkRelease.note),
+              downloadUrl: String(rel.downloadUrl || latestApkRelease.downloadUrl)
+            };
+            renderApkUpdateUi();
+            syncTopNoticeLayout();
+          }
+        } catch (_) {}
+      }
+
+      function handleAndroidApkLinkClick(el, e) {
+        if (!el || !window.AndroidPlayerBridge) return;
+        if (typeof window.AndroidPlayerBridge.openExternalDownload === "function") {
+          const href = el.getAttribute("href") || "";
+          if (href.startsWith("https://")) {
+            e.preventDefault();
+            try {
+              window.AndroidPlayerBridge.openExternalDownload(href);
+            } catch (_) {}
+          }
+        }
+      }
+
+      if (apkUpdateBtnEl) {
+        apkUpdateBtnEl.addEventListener("click", (e) => handleAndroidApkLinkClick(apkUpdateBtnEl, e));
+      }
+      if (apkDownloadLinkEl) {
+        apkDownloadLinkEl.addEventListener("click", (e) => handleAndroidApkLinkClick(apkDownloadLinkEl, e));
+      }
+      if (apkUpdateDismissBtnEl && apkUpdateBarEl) {
+        apkUpdateDismissBtnEl.addEventListener("click", () => {
+          try {
+            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 4));
+          } catch (_) {}
+          apkUpdateBarEl.style.display = "none";
+          syncTopNoticeLayout();
+        });
+      }
 
       function syncTopNoticeLayout() {
         const isShown = (el) => Boolean(el && window.getComputedStyle(el).display !== "none");
         const anyNoticeVisible =
-          isShown(androidBgBarEl) || isShown(qualityGuideBarEl) || isShown(envNoticeEl);
+          isShown(apkUpdateBarEl) ||
+          isShown(androidBgBarEl) ||
+          isShown(qualityGuideBarEl) ||
+          isShown(envNoticeEl);
         document.documentElement.classList.toggle("has-top-notice", anyNoticeVisible);
       }
 
@@ -2493,9 +2669,7 @@
           Boolean(window.AndroidPlayerBridge.hasNativeSafeInsets());
         document.documentElement.classList.toggle("legacy-android-insets", hasBridge && !hasNativeInsets);
         document.documentElement.classList.toggle("native-android-insets", hasNativeInsets);
-        if (apkDownloadRowEl) {
-          apkDownloadRowEl.style.display = hasBridge ? "none" : "block";
-        }
+        renderApkUpdateUi();
         if (androidBgBarEl) {
           let showNotice = false;
           if (hasBridge && typeof window.AndroidPlayerBridge.isIgnoringBatteryOptimizations === "function") {
@@ -2508,6 +2682,9 @@
           androidBgBarEl.style.display = showNotice ? "block" : "none";
         }
         syncTopNoticeLayout();
+        if (hasBridge) {
+          checkLatestApkRelease(false);
+        }
       }
 
       if (androidBatteryBtn) {

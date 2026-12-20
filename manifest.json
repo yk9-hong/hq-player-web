@@ -15,5 +15,11 @@
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "apk_release": {
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "note": "미재생 대기 시 백그라운드 배터리 소모 문제 수정 및 새 버전 알림 지원",
+    "downloadUrl": "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.3"
+  }
 }

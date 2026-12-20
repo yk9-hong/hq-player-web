@@ -254,7 +254,7 @@
         min-width: 0;
       }
       html.has-top-notice .player-wrap:not(.wide) {
-        width: 220px;
+        width: 208px;
       }
     }
     /* 기본값 display: block — JS가 차단된 모바일 기본 HTML 뷰어에서도 안내 배너가 반드시 보이도록 반전 설계 */
@@ -354,7 +354,7 @@
     }
     .player-wrap {
       position: relative;
-      width: 360px;
+      width: 224px;
       max-width: 100%;
       aspect-ratio: 1 / 1;
       margin: 0 auto;
@@ -364,7 +364,9 @@
       border: 1px solid #202531;
     }
     .player-wrap.wide {
-      width: 100%;
+      width: 360px;
+      max-width: 100%;
+      min-height: 200px;
       aspect-ratio: 16 / 9;
     }
     .player-wrap iframe {
@@ -899,11 +901,11 @@
     <!-- Android 앱 구버전 사용 시 표시되는 새 버전 업데이트 안내 배너 (일반 브라우저 및 최신 버전에서는 자동 숨김) -->
     <div id="apk-update-bar" class="notice notice-update" style="display:none;">
       <div>
-        <strong id="apk-update-title">새 앱 업데이트 (v1.0.5) 출시:</strong>
-        <span id="apk-update-note">WebView 무광고 재생(PoC) 기본 적용 및 상단 무광고 ON/OFF 즉시 전환 지원</span>
+        <strong id="apk-update-title">새 앱 업데이트 (v1.0.6) 출시:</strong>
+        <span id="apk-update-note">기본 화질 360p 자동 사전 설정(수동 변경 보존) 및 저데이터 스트리밍 최적화</span>
       </div>
       <div class="notice-actions">
-        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.5" style="flex:1;">새 버전 다운로드 · 업데이트</a>
+        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.6" style="flex:1;">새 버전 다운로드 · 업데이트</a>
         <button id="apk-update-dismiss-btn" type="button" style="flex-shrink:0;">나중에</button>
       </div>
     </div>
@@ -947,7 +949,7 @@
           <div id="now-title" class="now-title">1위. 꿈꾸던 어른이 되었나요?</div>
           <div class="now-actions">
             <span id="vq-badge" class="vq-badge" title="현재 유튜브 영상 재생 화질">화질 대기</span>
-            <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 비율 전환 (기본 1:1 360px ↔ 16:9)">16:9 화면</button>
+            <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 비율 전환 (기본 1:1 224px 저데이터 뷰 ↔ 16:9)">16:9 화면</button>
           </div>
         </div>
         <div id="now-sub" class="now-sub">머무르 (MEOMURU) · 3:28 · <span class="now-codec">opus 251 (48kHz · 135kbps · 3.3MB)</span></div>
@@ -3091,6 +3093,8 @@
         const iframe = document.createElement("iframe");
         iframe.id = "yt-player";
         iframe.title = "YouTube Art Track Player";
+        iframe.width = "224";
+        iframe.height = "224";
         iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
         iframe.setAttribute(
           "allow",
@@ -3564,12 +3568,12 @@
 
       // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
       const APK_DISMISS_KEY = "hq_dismissed_apk_code_v1";
-      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.5";
+      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.6";
       const APK_RELEASE_CHECK_INTERVAL_MS = 30 * 60 * 1000;
       let latestApkRelease = {
-        versionCode: 6,
-        versionName: "1.0.5",
-        note: "WebView 무광고 재생(PoC) 기본 적용 및 상단 무광고 ON/OFF 즉시 전환 지원",
+        versionCode: 7,
+        versionName: "1.0.6",
+        note: "기본 화질 360p 자동 사전 설정(수동 변경 보존) 및 저데이터 스트리밍 최적화",
         downloadUrl: APK_DEFAULT_DOWNLOAD_URL
       };
       let lastApkReleaseCheckAt = 0;
@@ -3615,8 +3619,8 @@
       function renderApkUpdateUi() {
         const installed = getInstalledAndroidVersion();
         const hasBridge = Boolean(installed);
-        const targetCode = Number(latestApkRelease.versionCode || 6);
-        const targetName = String(latestApkRelease.versionName || "1.0.5");
+        const targetCode = Number(latestApkRelease.versionCode || 7);
+        const targetName = String(latestApkRelease.versionName || "1.0.6");
         const targetNote = String(latestApkRelease.note || "최신 안정화 및 기능 개선 버전이 출시되었습니다.");
         const targetUrl = String(latestApkRelease.downloadUrl || APK_DEFAULT_DOWNLOAD_URL);
         const isOutdated = Boolean(installed && installed.code < targetCode);
@@ -3707,7 +3711,7 @@
       if (apkUpdateDismissBtnEl && apkUpdateBarEl) {
         apkUpdateDismissBtnEl.addEventListener("click", () => {
           try {
-            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 6));
+            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 7));
           } catch (_) {}
           apkUpdateBarEl.style.display = "none";
           syncTopNoticeLayout();

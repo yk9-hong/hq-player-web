@@ -17,9 +17,9 @@
     }
   ],
   "apk_release": {
-    "versionCode": 5,
-    "versionName": "1.0.4",
-    "note": "블루투스·이어폰 분리 시 자동 일시정지, 딥링크 절전 즉시 복귀 및 뒤로가기 보관함 닫기 개선",
-    "downloadUrl": "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.4"
+    "versionCode": 6,
+    "versionName": "1.0.5",
+    "note": "WebView 무광고 재생(PoC) 기본 적용 및 상단 무광고 ON/OFF 즉시 전환 지원",
+    "downloadUrl": "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.5"
   }
 }

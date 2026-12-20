@@ -183,11 +183,16 @@
       align-items: center;
       gap: 8px;
     }
+    .library-btn[hidden],
+    .save-playlist-btn[hidden],
     .custom-action-bar[hidden],
     .unsave-confirm-bar[hidden],
     .drawer-backdrop[hidden],
     .drawer-json-panel[hidden] {
       display: none !important;
+    }
+    .save-playlist-btn[hidden] + .share-custom-btn {
+      flex: 1;
     }
     .save-playlist-btn {
       flex: 1;
@@ -874,13 +879,13 @@
             <option value="apple_us">Apple Music 미국 Top 30</option>
             <option value="custom" id="chart-opt-custom" hidden>사용자 목록</option>
           </select>
-          <button id="library-toggle-btn" type="button" class="library-btn" aria-haspopup="dialog" aria-controls="library-drawer">★ 내 보관함 <span id="library-count-badge" class="library-count">0</span></button>
+          <button id="library-toggle-btn" type="button" class="library-btn" aria-haspopup="dialog" aria-controls="library-drawer" hidden>★ 내 보관함 <span id="library-count-badge" class="library-count">0</span></button>
         </div>
       </div>
 
       <!-- 커스텀 리스트(?ids=...) 진입 시 노출되는 보관함 저장·공유 액션 바 -->
       <div id="custom-action-bar" class="custom-action-bar" hidden>
-        <button id="save-playlist-btn" type="button" class="save-playlist-btn" aria-pressed="false">★ 보관함에 저장</button>
+        <button id="save-playlist-btn" type="button" class="save-playlist-btn" aria-pressed="false" hidden>★ 보관함에 저장</button>
         <button id="share-custom-btn" type="button" class="share-custom-btn">공유</button>
       </div>
       <div id="unsave-confirm-bar" class="unsave-confirm-bar" hidden>
@@ -894,11 +899,11 @@
     <!-- Android 앱 구버전 사용 시 표시되는 새 버전 업데이트 안내 배너 (일반 브라우저 및 최신 버전에서는 자동 숨김) -->
     <div id="apk-update-bar" class="notice notice-update" style="display:none;">
       <div>
-        <strong id="apk-update-title">새 앱 업데이트 (v1.0.4) 출시:</strong>
-        <span id="apk-update-note">블루투스·이어폰 분리 시 자동 일시정지, 딥링크 절전 즉시 복귀 및 뒤로가기 보관함 닫기 개선</span>
+        <strong id="apk-update-title">새 앱 업데이트 (v1.0.5) 출시:</strong>
+        <span id="apk-update-note">WebView 무광고 재생(PoC) 기본 적용 및 상단 무광고 ON/OFF 즉시 전환 지원</span>
       </div>
       <div class="notice-actions">
-        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.4" style="flex:1;">새 버전 다운로드 · 업데이트</a>
+        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.5" style="flex:1;">새 버전 다운로드 · 업데이트</a>
         <button id="apk-update-dismiss-btn" type="button" style="flex-shrink:0;">나중에</button>
       </div>
     </div>
@@ -3559,12 +3564,12 @@
 
       // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
       const APK_DISMISS_KEY = "hq_dismissed_apk_code_v1";
-      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.4";
+      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.5";
       const APK_RELEASE_CHECK_INTERVAL_MS = 30 * 60 * 1000;
       let latestApkRelease = {
-        versionCode: 5,
-        versionName: "1.0.4",
-        note: "블루투스·이어폰 분리 시 자동 일시정지, 딥링크 절전 즉시 복귀 및 뒤로가기 보관함 닫기 개선",
+        versionCode: 6,
+        versionName: "1.0.5",
+        note: "WebView 무광고 재생(PoC) 기본 적용 및 상단 무광고 ON/OFF 즉시 전환 지원",
         downloadUrl: APK_DEFAULT_DOWNLOAD_URL
       };
       let lastApkReleaseCheckAt = 0;
@@ -3610,8 +3615,8 @@
       function renderApkUpdateUi() {
         const installed = getInstalledAndroidVersion();
         const hasBridge = Boolean(installed);
-        const targetCode = Number(latestApkRelease.versionCode || 5);
-        const targetName = String(latestApkRelease.versionName || "1.0.4");
+        const targetCode = Number(latestApkRelease.versionCode || 6);
+        const targetName = String(latestApkRelease.versionName || "1.0.5");
         const targetNote = String(latestApkRelease.note || "최신 안정화 및 기능 개선 버전이 출시되었습니다.");
         const targetUrl = String(latestApkRelease.downloadUrl || APK_DEFAULT_DOWNLOAD_URL);
         const isOutdated = Boolean(installed && installed.code < targetCode);
@@ -3702,7 +3707,7 @@
       if (apkUpdateDismissBtnEl && apkUpdateBarEl) {
         apkUpdateDismissBtnEl.addEventListener("click", () => {
           try {
-            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 5));
+            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 6));
           } catch (_) {}
           apkUpdateBarEl.style.display = "none";
           syncTopNoticeLayout();

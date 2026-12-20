@@ -17,9 +17,9 @@
     }
   ],
   "apk_release": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "note": "미재생 대기 시 백그라운드 배터리 소모 문제 수정 및 새 버전 알림 지원",
-    "downloadUrl": "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.3"
+    "versionCode": 5,
+    "versionName": "1.0.4",
+    "note": "블루투스·이어폰 분리 시 자동 일시정지, 딥링크 절전 즉시 복귀 및 뒤로가기 보관함 닫기 개선",
+    "downloadUrl": "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.4"
   }
 }

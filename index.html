@@ -894,11 +894,11 @@
     <!-- Android 앱 구버전 사용 시 표시되는 새 버전 업데이트 안내 배너 (일반 브라우저 및 최신 버전에서는 자동 숨김) -->
     <div id="apk-update-bar" class="notice notice-update" style="display:none;">
       <div>
-        <strong id="apk-update-title">새 앱 업데이트 (v1.0.3) 출시:</strong>
-        <span id="apk-update-note">미재생 대기 시 백그라운드 배터리 소모 문제 수정 및 새 버전 알림 지원</span>
+        <strong id="apk-update-title">새 앱 업데이트 (v1.0.4) 출시:</strong>
+        <span id="apk-update-note">블루투스·이어폰 분리 시 자동 일시정지, 딥링크 절전 즉시 복귀 및 뒤로가기 보관함 닫기 개선</span>
       </div>
       <div class="notice-actions">
-        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.3" style="flex:1;">새 버전 다운로드 · 업데이트</a>
+        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.4" style="flex:1;">새 버전 다운로드 · 업데이트</a>
         <button id="apk-update-dismiss-btn" type="button" style="flex-shrink:0;">나중에</button>
       </div>
     </div>
@@ -3559,12 +3559,12 @@
 
       // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
       const APK_DISMISS_KEY = "hq_dismissed_apk_code_v1";
-      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.3";
+      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.4";
       const APK_RELEASE_CHECK_INTERVAL_MS = 30 * 60 * 1000;
       let latestApkRelease = {
-        versionCode: 4,
-        versionName: "1.0.3",
-        note: "미재생 대기 시 백그라운드 배터리 소모 문제 수정 및 새 버전 알림 지원",
+        versionCode: 5,
+        versionName: "1.0.4",
+        note: "블루투스·이어폰 분리 시 자동 일시정지, 딥링크 절전 즉시 복귀 및 뒤로가기 보관함 닫기 개선",
         downloadUrl: APK_DEFAULT_DOWNLOAD_URL
       };
       let lastApkReleaseCheckAt = 0;
@@ -3610,8 +3610,8 @@
       function renderApkUpdateUi() {
         const installed = getInstalledAndroidVersion();
         const hasBridge = Boolean(installed);
-        const targetCode = Number(latestApkRelease.versionCode || 4);
-        const targetName = String(latestApkRelease.versionName || "1.0.3");
+        const targetCode = Number(latestApkRelease.versionCode || 5);
+        const targetName = String(latestApkRelease.versionName || "1.0.4");
         const targetNote = String(latestApkRelease.note || "최신 안정화 및 기능 개선 버전이 출시되었습니다.");
         const targetUrl = String(latestApkRelease.downloadUrl || APK_DEFAULT_DOWNLOAD_URL);
         const isOutdated = Boolean(installed && installed.code < targetCode);
@@ -3702,7 +3702,7 @@
       if (apkUpdateDismissBtnEl && apkUpdateBarEl) {
         apkUpdateDismissBtnEl.addEventListener("click", () => {
           try {
-            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 4));
+            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 5));
           } catch (_) {}
           apkUpdateBarEl.style.display = "none";
           syncTopNoticeLayout();
@@ -3773,6 +3773,17 @@
       }
 
       window.__hqSyncBatteryNotice = syncAndroidBridgeUi;
+      window.__hqHandleBack = function () {
+        if (unsaveConfirmBarEl && !unsaveConfirmBarEl.hidden) {
+          unsaveConfirmBarEl.hidden = true;
+          return true;
+        }
+        if (libraryDrawerEl && !libraryDrawerEl.hidden) {
+          closeLibraryDrawer();
+          return true;
+        }
+        return false;
+      };
       window.addEventListener("focus", syncAndroidBridgeUi);
       window.__hqPlayerControl = {
         play: () => {

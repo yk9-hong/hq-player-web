@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T23:11:10+09:00",
-  "date": "2026-12-20",
+  "updatedAt": "2026-12-21T03:39:05+09:00",
+  "date": "2026-12-21",
   "charts": {
     "ytm_kr": {
       "label": "YT Music 한국 Top 30",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "tracks": [
         {
           "rank": 1,
@@ -55,7 +55,7 @@
           "rank": 6,
           "id": "12s3TIigzeI",
           "artist": "CODE KUNST",
-          "title": "Love is Blind",
+          "title": "Love is Blind (feat. Jung Kook)",
           "distributor": "Kakao Entertainment",
           "duration": "3:18",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
@@ -100,7 +100,7 @@
           "rank": 11,
           "id": "hmzlgMhbefo",
           "artist": "Aiobahn",
-          "title": "DEMON'S SHOT",
+          "title": "DEMON'S SHOT (feat. DEMONDICE)",
           "distributor": "avex trax",
           "duration": "4:16",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.9MB)"
@@ -190,7 +190,7 @@
           "rank": 21,
           "id": "bB8rDZPNjyI",
           "artist": "Crush",
-          "title": "seesaw",
+          "title": "seesaw (feat. IU)",
           "distributor": "Kakao Entertainment",
           "duration": "3:01",
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
@@ -208,7 +208,7 @@
           "rank": 23,
           "id": "v8mCh6TZfEU",
           "artist": "Jinyoung",
-          "title": "One-sided love",
+          "title": "One-sided love (feat. Choi Yu Ree)",
           "distributor": "Kakao Entertainment",
           "duration": "3:16",
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
@@ -280,7 +280,7 @@
     },
     "ytm_us": {
       "label": "YT Music 미국 Top 30",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "tracks": [
         {
           "rank": 1,
@@ -302,12 +302,12 @@
         },
         {
           "rank": 3,
-          "id": "hLOheGDwD_0",
+          "id": "xukbqwRuN5w",
           "artist": "Ella Langley",
           "title": "Choosin' Texas",
-          "distributor": "EllaLangleyVEVO",
+          "distributor": "SAWGOD/Columbia",
           "duration": "3:52",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 3.9MB)"
+          "audioSpec": ""
         },
         {
           "rank": 4,
@@ -340,7 +340,7 @@
           "rank": 7,
           "id": "vUw0fWWWP1Y",
           "artist": "Justice",
-          "title": "Flower In A Hurricane",
+          "title": "Flower In A Hurricane (feat. Tame Impala, SZA & King Lizard Wizard)",
           "distributor": "Atlantic Records",
           "duration": "3:42",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.5MB)"
@@ -466,7 +466,7 @@
           "rank": 21,
           "id": "YxyHh1llzH8",
           "artist": "Belly Gang Kushington",
-          "title": "WTF GOIN",
+          "title": "WTF GOIN (feat. 21 Savage)",
           "distributor": "The Orchard Enterprises",
           "duration": "3:05",
           "audioSpec": "opus 251 (48kHz · 121kbps · 2.7MB)"
@@ -529,7 +529,7 @@
           "rank": 28,
           "id": "a1pWN2ixeVY",
           "artist": "P!nk",
-          "title": "Just Give Me A Reason",
+          "title": "Just Give Me A Reason (feat. Nate Ruess)",
           "distributor": "RCA Records Label",
           "duration": "4:03",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.8MB)"
@@ -538,7 +538,7 @@
           "rank": 29,
           "id": "G_FNGJeAWlk",
           "artist": "Jamie Miller",
-          "title": "Babydoll",
+          "title": "Babydoll (feat. Antonio Cipriano)",
           "distributor": "Universal Music Group",
           "duration": "2:59",
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
@@ -556,7 +556,7 @@
     },
     "apple_kr": {
       "label": "Apple Music 한국 Top 30",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "tracks": [
         {
           "rank": 1,
@@ -569,21 +569,21 @@
         },
         {
           "rank": 2,
-          "id": "12s3TIigzeI",
-          "artist": "코드 쿤스트 & 정국",
-          "title": "Love is Blind",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:18",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
-        },
-        {
-          "rank": 3,
           "id": "qsqvJpOgrWw",
           "artist": "아일릿",
           "title": "체포하겠어",
           "distributor": "HYBE",
           "duration": "3:02",
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 3,
+          "id": "12s3TIigzeI",
+          "artist": "코드 쿤스트 & 정국",
+          "title": "Love is Blind",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
         },
         {
           "rank": 4,
@@ -668,15 +668,6 @@
         },
         {
           "rank": 13,
-          "id": "z0em-2fqIZE",
-          "artist": "식케이 & 릴 모쉬핏",
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-          "distributor": "Kakao Entertainment",
-          "duration": "4:40",
-          "audioSpec": ""
-        },
-        {
-          "rank": 14,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
@@ -685,22 +676,31 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
-          "rank": 15,
-          "id": "1uDzUPzS2w8",
-          "artist": "리센느",
-          "title": "LOVE ATTACK",
+          "rank": 14,
+          "id": "z0em-2fqIZE",
+          "artist": "식케이 & 릴 모쉬핏",
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
           "distributor": "Kakao Entertainment",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
+          "duration": "4:40",
+          "audioSpec": ""
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "nrBsmCzbE0U",
           "artist": "리센느",
           "title": "백화요란 (Inside Out)",
           "distributor": "Genie Music Corporation",
           "duration": "3:31",
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
+        },
+        {
+          "rank": 16,
+          "id": "1uDzUPzS2w8",
+          "artist": "리센느",
+          "title": "LOVE ATTACK",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
           "rank": 17,
@@ -713,21 +713,21 @@
         },
         {
           "rank": 18,
-          "id": "fKUKduhTP9I",
-          "artist": "코드 쿤스트 & DPR IAN",
-          "title": "Prankstar",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:58",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
-        },
-        {
-          "rank": 19,
           "id": "-_r_Y5nuHlo",
           "artist": "검정치마",
           "title": "한시 오분 (1:05)",
           "distributor": "YG PLUS",
           "duration": "4:00",
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
+        },
+        {
+          "rank": 19,
+          "id": "fKUKduhTP9I",
+          "artist": "코드 쿤스트 & DPR IAN",
+          "title": "Prankstar",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 20,
@@ -749,21 +749,21 @@
         },
         {
           "rank": 22,
-          "id": "bB8rDZPNjyI",
-          "artist": "Crush",
-          "title": "삐그덕 (feat. 아이유)",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:01",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
-        },
-        {
-          "rank": 23,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Epic",
           "duration": "4:47",
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 23,
+          "id": "bB8rDZPNjyI",
+          "artist": "Crush",
+          "title": "삐그덕 (feat. 아이유)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
         },
         {
           "rank": 24,
@@ -785,21 +785,21 @@
         },
         {
           "rank": 26,
-          "id": "v8mCh6TZfEU",
-          "artist": "진영",
-          "title": "외사랑 (feat. 최유리)",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
-        },
-        {
-          "rank": 27,
           "id": "-ECJuQPvBYU",
           "artist": "Hearts2Hearts",
           "title": "Lemon Tang",
           "distributor": "SM Entertainment",
           "duration": "2:43",
           "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
+        },
+        {
+          "rank": 27,
+          "id": "v8mCh6TZfEU",
+          "artist": "진영",
+          "title": "외사랑 (feat. 최유리)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
         },
         {
           "rank": 28,
@@ -821,18 +821,18 @@
         },
         {
           "rank": 30,
-          "id": "DWGROwMNFek",
-          "artist": "튜이드",
-          "title": "SUN KISS",
-          "distributor": "HYBE",
-          "duration": "3:01",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
+          "id": "LBhcqYqeu0U",
+          "artist": "aespa",
+          "title": "LEMONADE",
+          "distributor": "SM Entertainment",
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.0MB)"
         }
       ]
     },
     "apple_us": {
       "label": "Apple Music 미국 Top 30",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "tracks": [
         {
           "rank": 1,
@@ -917,21 +917,21 @@
         },
         {
           "rank": 10,
-          "id": "2pPhuG_VJgA",
-          "artist": "Jonas Brothers",
-          "title": "Like It's Christmas",
-          "distributor": "Universal Music Group",
-          "duration": "3:21",
-          "audioSpec": "opus 251 (48kHz · 140kbps · 3.3MB)"
-        },
-        {
-          "rank": 11,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Epic",
           "duration": "4:47",
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 11,
+          "id": "2pPhuG_VJgA",
+          "artist": "Jonas Brothers",
+          "title": "Like It's Christmas",
+          "distributor": "Universal Music Group",
+          "duration": "3:21",
+          "audioSpec": "opus 251 (48kHz · 140kbps · 3.3MB)"
         },
         {
           "rank": 12,
@@ -971,12 +971,12 @@
         },
         {
           "rank": 16,
-          "id": "a7J35SCxAG4",
-          "artist": "Darlene Love",
-          "title": "Christmas (Baby Please Come Home)",
-          "distributor": "The Orchard Enterprises",
-          "duration": "2:52",
-          "audioSpec": "opus 251 (48kHz · 114kbps · 2.3MB)"
+          "id": "xukbqwRuN5w",
+          "artist": "Ella Langley",
+          "title": "Choosin' Texas",
+          "distributor": "SAWGOD/Columbia",
+          "duration": "3:52",
+          "audioSpec": ""
         },
         {
           "rank": 17,
@@ -989,12 +989,12 @@
         },
         {
           "rank": 18,
-          "id": "hLOheGDwD_0",
-          "artist": "Ella Langley",
-          "title": "Choosin' Texas",
-          "distributor": "EllaLangleyVEVO",
-          "duration": "3:52",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 3.9MB)"
+          "id": "a7J35SCxAG4",
+          "artist": "Darlene Love",
+          "title": "Christmas (Baby Please Come Home)",
+          "distributor": "The Orchard Enterprises",
+          "duration": "2:52",
+          "audioSpec": "opus 251 (48kHz · 114kbps · 2.3MB)"
         },
         {
           "rank": 19,
@@ -1007,21 +1007,21 @@
         },
         {
           "rank": 20,
-          "id": "SRTNVzeiqUk",
-          "artist": "Chuck Berry",
-          "title": "Run Rudolph Run",
-          "distributor": "recordJet",
-          "duration": "2:44",
-          "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
-        },
-        {
-          "rank": 21,
           "id": "btxXtQPiYJk",
           "artist": "Don Toliver",
           "title": "VOGUE (feat. Tame Impala & FKA twigs)",
           "distributor": "CactusJack/Donnway/ATL",
           "duration": "3:08",
           "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
+        },
+        {
+          "rank": 21,
+          "id": "SRTNVzeiqUk",
+          "artist": "Chuck Berry",
+          "title": "Run Rudolph Run",
+          "distributor": "recordJet",
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
         },
         {
           "rank": 22,
@@ -1061,6 +1061,24 @@
         },
         {
           "rank": 26,
+          "id": "8RMXigC_SNU",
+          "artist": "Lil Baby",
+          "title": "In A Minute",
+          "distributor": "Universal Music Group",
+          "duration": "3:21",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.4MB)"
+        },
+        {
+          "rank": 27,
+          "id": "mcB_TNU_apI",
+          "artist": "Lil Baby",
+          "title": "Freestyle",
+          "distributor": "Universal Music Group",
+          "duration": "2:43",
+          "audioSpec": "opus 251 (48kHz · 117kbps · 2.3MB)"
+        },
+        {
+          "rank": 28,
           "id": "7QxxwMsSGhM",
           "artist": "Taylor Swift",
           "title": "Christmas Tree Farm",
@@ -1069,40 +1087,22 @@
           "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
         },
         {
-          "rank": 27,
-          "id": "UF19hswQUq4",
-          "artist": "Doris Day",
-          "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
-          "distributor": "Legacy/Columbia",
-          "duration": "2:37",
-          "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
-        },
-        {
-          "rank": 28,
-          "id": "nYmPZrvThW8",
-          "artist": "Jackson 5",
-          "title": "Santa Claus Is Coming To Town",
-          "distributor": "Universal Music Group",
-          "duration": "2:25",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
-        },
-        {
           "rank": 29,
-          "id": "BQrhDx4TQ1M",
-          "artist": "Katy Perry",
-          "title": "Cozy Little Christmas",
-          "distributor": "Universal Music Group",
-          "duration": "3:03",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
-        },
-        {
-          "rank": 30,
           "id": "h5u4dKq8C2w",
           "artist": "Drake",
           "title": "Janice STFU",
           "distributor": "Universal Music Group",
           "duration": "3:58",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.7MB)"
+        },
+        {
+          "rank": 30,
+          "id": "UF19hswQUq4",
+          "artist": "Doris Day",
+          "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+          "distributor": "Legacy/Columbia",
+          "duration": "2:37",
+          "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
         }
       ]
     }

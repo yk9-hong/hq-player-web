@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:02:07+09:00",
+  "updatedAt": "2026-12-21T21:44:58+09:00",
   "date": "2026-12-21",
   "charts": {
     "ytm_kr": {
@@ -632,21 +632,21 @@
         },
         {
           "rank": 9,
-          "id": "CgmGJZjLmes",
-          "artist": "팀",
-          "title": "사랑한 만큼",
-          "distributor": "MUSIC&NEW",
-          "duration": "4:42",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
-        },
-        {
-          "rank": 10,
           "id": "hGqYdubpcCM",
           "artist": "NMIXX",
           "title": "Heavy Serenade",
           "distributor": "JYP Entertainment Corporation",
           "duration": "3:00",
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
+        },
+        {
+          "rank": 10,
+          "id": "CgmGJZjLmes",
+          "artist": "팀",
+          "title": "사랑한 만큼",
+          "distributor": "MUSIC&NEW",
+          "duration": "4:42",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
         },
         {
           "rank": 11,
@@ -659,21 +659,21 @@
         },
         {
           "rank": 12,
-          "id": "yQgYjGOCAxQ",
-          "artist": "Hearts2Hearts",
-          "title": "RUDE!",
-          "distributor": "SM Entertainment",
-          "duration": "3:20",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
-        },
-        {
-          "rank": 13,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
           "duration": "4:02",
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 13,
+          "id": "yQgYjGOCAxQ",
+          "artist": "Hearts2Hearts",
+          "title": "RUDE!",
+          "distributor": "SM Entertainment",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
         },
         {
           "rank": 14,
@@ -686,15 +686,6 @@
         },
         {
           "rank": 15,
-          "id": "-_r_Y5nuHlo",
-          "artist": "검정치마",
-          "title": "한시 오분 (1:05)",
-          "distributor": "YG PLUS",
-          "duration": "4:00",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
-        },
-        {
-          "rank": 16,
           "id": "nrBsmCzbE0U",
           "artist": "리센느",
           "title": "백화요란 (Inside Out)",
@@ -703,13 +694,22 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "fKUKduhTP9I",
           "artist": "코드 쿤스트 & DPR IAN",
           "title": "Prankstar",
           "distributor": "Kakao Entertainment",
           "duration": "3:58",
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 17,
+          "id": "-_r_Y5nuHlo",
+          "artist": "검정치마",
+          "title": "한시 오분 (1:05)",
+          "distributor": "YG PLUS",
+          "duration": "4:00",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
           "rank": 18,
@@ -776,15 +776,6 @@
         },
         {
           "rank": 25,
-          "id": "jWYFI10cZfw",
-          "artist": "최유리",
-          "title": "생각을 멈추다 보면",
-          "distributor": "NHN BUGS",
-          "duration": "3:17",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
-        },
-        {
-          "rank": 26,
           "id": "P3sRGVn974I",
           "artist": "에이티즈",
           "title": "BAD",
@@ -793,7 +784,7 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "id": "5JkTq9rOYI8",
           "artist": "투모로우바이투게더",
           "title": "Angel Bite",
@@ -802,16 +793,16 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
         },
         {
-          "rank": 28,
-          "id": "PGADim6UzHE",
-          "artist": "검정치마",
-          "title": "Antifreeze",
-          "distributor": "YG PLUS",
-          "duration": "4:04",
-          "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
+          "rank": 27,
+          "id": "jWYFI10cZfw",
+          "artist": "최유리",
+          "title": "생각을 멈추다 보면",
+          "distributor": "NHN BUGS",
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
         },
         {
-          "rank": 29,
+          "rank": 28,
           "id": "-ECJuQPvBYU",
           "artist": "Hearts2Hearts",
           "title": "Lemon Tang",
@@ -820,13 +811,22 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
         },
         {
-          "rank": 30,
+          "rank": 29,
           "id": "5USBozeR4eg",
           "artist": "정승환",
           "title": "눈사람",
           "distributor": "Loen Entertainment Inc",
           "duration": "3:57",
           "audioSpec": ""
+        },
+        {
+          "rank": 30,
+          "id": "PGADim6UzHE",
+          "artist": "검정치마",
+          "title": "Antifreeze",
+          "distributor": "YG PLUS",
+          "duration": "4:04",
+          "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
         }
       ]
     },
@@ -926,6 +926,15 @@
         },
         {
           "rank": 11,
+          "id": "MLrx0P8p_s8",
+          "artist": "Wham!",
+          "title": "Last Christmas (Single Version)",
+          "distributor": "Epic",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 12,
           "id": "2TEAh5SHZGs",
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
@@ -934,22 +943,13 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "id": "EwntAXX9rGc",
           "artist": "Elton John",
           "title": "Step into Christmas",
           "distributor": "Universal Music Group",
           "duration": "4:30",
           "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
-        },
-        {
-          "rank": 13,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas (Single Version)",
-          "distributor": "Epic",
-          "duration": "4:47",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
           "rank": 14,
@@ -962,21 +962,21 @@
         },
         {
           "rank": 15,
-          "id": "5LUfDEATQHM",
-          "artist": "Eagles",
-          "title": "Please Come Home for Christmas",
-          "distributor": "Rhino/Elektra",
-          "duration": "3:00",
-          "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
-        },
-        {
-          "rank": 16,
           "id": "RQIhtiP2iRc",
           "artist": "Justin Bieber",
           "title": "Mistletoe",
           "distributor": "Universal Music Group",
           "duration": "3:04",
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 16,
+          "id": "5LUfDEATQHM",
+          "artist": "Eagles",
+          "title": "Please Come Home for Christmas",
+          "distributor": "Rhino/Elektra",
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
         },
         {
           "rank": 17,
@@ -1025,21 +1025,21 @@
         },
         {
           "rank": 22,
-          "id": "Wi4sYuhpeEw",
-          "artist": "Stevie Wonder",
-          "title": "What Christmas Means To Me",
-          "distributor": "Universal Music Group",
-          "duration": "2:28",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
-        },
-        {
-          "rank": 23,
           "id": "as5K53VFLzc",
           "artist": "Eartha Kitt",
           "title": "Santa Baby",
           "distributor": "RCA Records Label",
           "duration": "3:26",
           "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
+        },
+        {
+          "rank": 23,
+          "id": "Wi4sYuhpeEw",
+          "artist": "Stevie Wonder",
+          "title": "What Christmas Means To Me",
+          "distributor": "Universal Music Group",
+          "duration": "2:28",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
         },
         {
           "rank": 24,
@@ -1070,24 +1070,6 @@
         },
         {
           "rank": 27,
-          "id": "nYmPZrvThW8",
-          "artist": "Jackson 5",
-          "title": "Santa Claus Is Coming To Town",
-          "distributor": "Universal Music Group",
-          "duration": "2:25",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
-        },
-        {
-          "rank": 28,
-          "id": "BQrhDx4TQ1M",
-          "artist": "Katy Perry",
-          "title": "Cozy Little Christmas",
-          "distributor": "Universal Music Group",
-          "duration": "3:03",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
-        },
-        {
-          "rank": 29,
           "id": "btxXtQPiYJk",
           "artist": "Don Toliver",
           "title": "VOGUE (feat. Tame Impala & FKA twigs)",
@@ -1096,12 +1078,30 @@
           "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
         },
         {
+          "rank": 28,
+          "id": "nYmPZrvThW8",
+          "artist": "Jackson 5",
+          "title": "Santa Claus Is Coming To Town",
+          "distributor": "Universal Music Group",
+          "duration": "2:25",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
+        },
+        {
+          "rank": 29,
+          "id": "BQrhDx4TQ1M",
+          "artist": "Katy Perry",
+          "title": "Cozy Little Christmas",
+          "distributor": "Universal Music Group",
+          "duration": "3:03",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
+        },
+        {
           "rank": 30,
-          "id": "VcMWUArO8ak",
-          "artist": "Donny Hathaway",
-          "title": "This Christmas",
-          "distributor": "Atlantic Records",
-          "duration": "3:52",
+          "id": "IEwwQkqJbN8",
+          "artist": "Bing Crosby",
+          "title": "White Christmas",
+          "distributor": "The Orchard Enterprises",
+          "duration": "3:08",
           "audioSpec": ""
         }
       ]

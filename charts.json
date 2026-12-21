@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:50:22+09:00",
+  "updatedAt": "2026-12-21T16:02:07+09:00",
   "date": "2026-12-21",
   "charts": {
     "ytm_kr": {
@@ -641,21 +641,21 @@
         },
         {
           "rank": 10,
-          "id": "5sOgJQ3N03Q",
-          "artist": "코르티스",
-          "title": "REDRED",
-          "distributor": "CORTIS - Topic",
-          "duration": "2:44",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
-        },
-        {
-          "rank": 11,
           "id": "hGqYdubpcCM",
           "artist": "NMIXX",
           "title": "Heavy Serenade",
           "distributor": "JYP Entertainment Corporation",
           "duration": "3:00",
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
+        },
+        {
+          "rank": 11,
+          "id": "5sOgJQ3N03Q",
+          "artist": "코르티스",
+          "title": "REDRED",
+          "distributor": "CORTIS - Topic",
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
         {
           "rank": 12,
@@ -668,21 +668,21 @@
         },
         {
           "rank": 13,
-          "id": "z0em-2fqIZE",
-          "artist": "식케이 & 릴 모쉬핏",
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-          "distributor": "Kakao Entertainment",
-          "duration": "4:40",
-          "audioSpec": ""
-        },
-        {
-          "rank": 14,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
           "duration": "4:02",
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 14,
+          "id": "z0em-2fqIZE",
+          "artist": "식케이 & 릴 모쉬핏",
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "distributor": "Kakao Entertainment",
+          "duration": "4:40",
+          "audioSpec": ""
         },
         {
           "rank": 15,
@@ -704,6 +704,15 @@
         },
         {
           "rank": 17,
+          "id": "fKUKduhTP9I",
+          "artist": "코드 쿤스트 & DPR IAN",
+          "title": "Prankstar",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 18,
           "id": "1uDzUPzS2w8",
           "artist": "리센느",
           "title": "LOVE ATTACK",
@@ -712,22 +721,13 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "XDzGoMtSqZA",
           "artist": "아일릿",
           "title": "It's Me",
           "distributor": "BELIFT LAB",
           "duration": "2:19",
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
-        },
-        {
-          "rank": 19,
-          "id": "fKUKduhTP9I",
-          "artist": "코드 쿤스트 & DPR IAN",
-          "title": "Prankstar",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:58",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 20,
@@ -767,15 +767,6 @@
         },
         {
           "rank": 24,
-          "id": "P3sRGVn974I",
-          "artist": "에이티즈",
-          "title": "BAD",
-          "distributor": "KQ Entertainment",
-          "duration": "3:20",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
-        },
-        {
-          "rank": 25,
           "id": "v8mCh6TZfEU",
           "artist": "진영",
           "title": "외사랑 (feat. 최유리)",
@@ -784,25 +775,7 @@
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
         },
         {
-          "rank": 26,
-          "id": "5JkTq9rOYI8",
-          "artist": "투모로우바이투게더",
-          "title": "Angel Bite",
-          "distributor": "HYBE",
-          "duration": "2:33",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
-        },
-        {
-          "rank": 27,
-          "id": "-ECJuQPvBYU",
-          "artist": "Hearts2Hearts",
-          "title": "Lemon Tang",
-          "distributor": "SM Entertainment",
-          "duration": "2:43",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
-        },
-        {
-          "rank": 28,
+          "rank": 25,
           "id": "jWYFI10cZfw",
           "artist": "최유리",
           "title": "생각을 멈추다 보면",
@@ -811,13 +784,40 @@
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
         },
         {
-          "rank": 29,
+          "rank": 26,
+          "id": "P3sRGVn974I",
+          "artist": "에이티즈",
+          "title": "BAD",
+          "distributor": "KQ Entertainment",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
+        },
+        {
+          "rank": 27,
+          "id": "5JkTq9rOYI8",
+          "artist": "투모로우바이투게더",
+          "title": "Angel Bite",
+          "distributor": "HYBE",
+          "duration": "2:33",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
+        },
+        {
+          "rank": 28,
           "id": "PGADim6UzHE",
           "artist": "검정치마",
           "title": "Antifreeze",
           "distributor": "YG PLUS",
           "duration": "4:04",
           "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
+        },
+        {
+          "rank": 29,
+          "id": "-ECJuQPvBYU",
+          "artist": "Hearts2Hearts",
+          "title": "Lemon Tang",
+          "distributor": "SM Entertainment",
+          "duration": "2:43",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
         },
         {
           "rank": 30,
@@ -926,15 +926,6 @@
         },
         {
           "rank": 11,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas (Single Version)",
-          "distributor": "Epic",
-          "duration": "4:47",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
-        },
-        {
-          "rank": 12,
           "id": "2TEAh5SHZGs",
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
@@ -943,13 +934,22 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "id": "EwntAXX9rGc",
           "artist": "Elton John",
           "title": "Step into Christmas",
           "distributor": "Universal Music Group",
           "duration": "4:30",
           "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
+        },
+        {
+          "rank": 13,
+          "id": "MLrx0P8p_s8",
+          "artist": "Wham!",
+          "title": "Last Christmas (Single Version)",
+          "distributor": "Epic",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
           "rank": 14,
@@ -1034,15 +1034,6 @@
         },
         {
           "rank": 23,
-          "id": "btxXtQPiYJk",
-          "artist": "Don Toliver",
-          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-          "distributor": "CactusJack/Donnway/ATL",
-          "duration": "3:08",
-          "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
-        },
-        {
-          "rank": 24,
           "id": "as5K53VFLzc",
           "artist": "Eartha Kitt",
           "title": "Santa Baby",
@@ -1051,7 +1042,7 @@
           "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "id": "CmIBl7P71ew",
           "artist": "José Feliciano",
           "title": "Feliz Navidad",
@@ -1060,7 +1051,7 @@
           "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "id": "UF19hswQUq4",
           "artist": "Doris Day",
           "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
@@ -1069,7 +1060,7 @@
           "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "id": "7QxxwMsSGhM",
           "artist": "Taylor Swift",
           "title": "Christmas Tree Farm",
@@ -1078,7 +1069,7 @@
           "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
         },
         {
-          "rank": 28,
+          "rank": 27,
           "id": "nYmPZrvThW8",
           "artist": "Jackson 5",
           "title": "Santa Claus Is Coming To Town",
@@ -1087,13 +1078,22 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
         },
         {
-          "rank": 29,
+          "rank": 28,
           "id": "BQrhDx4TQ1M",
           "artist": "Katy Perry",
           "title": "Cozy Little Christmas",
           "distributor": "Universal Music Group",
           "duration": "3:03",
           "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
+        },
+        {
+          "rank": 29,
+          "id": "btxXtQPiYJk",
+          "artist": "Don Toliver",
+          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+          "distributor": "CactusJack/Donnway/ATL",
+          "duration": "3:08",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
         },
         {
           "rank": 30,

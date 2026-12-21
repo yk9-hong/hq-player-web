@@ -1,10 +1,573 @@
 {
-  "updatedAt": "2026-12-22T03:35:18+09:00",
+  "updatedAt": "2026-12-22T04:12:24+09:00",
   "date": "2026-12-22",
+  "refreshCycleHours": 3,
+  "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
   "charts": {
-    "ytm_kr": {
-      "label": "YT Music 한국 Top 30",
+    "default": {
+      "id": "default",
+      "label": "Melon TOP 30",
+      "refreshPolicy": "3h",
       "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "CHBGHjOWnm4",
+          "artist": "머무르",
+          "title": "꿈꾸던 어른이 되었나요?",
+          "distributor": "ALOADED AB",
+          "duration": "4:09",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
+        },
+        {
+          "rank": 2,
+          "id": "jWwdHeJ8XeU",
+          "artist": "베스티",
+          "title": "연애의 조건 (Love Options)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:15",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 3,
+          "id": "qsqvJpOgrWw",
+          "artist": "아일릿(ILLIT)",
+          "title": "체포하겠어",
+          "distributor": "HYBE",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 4,
+          "id": "rlYOsUfpi3M",
+          "artist": "A2O, A2O LITE",
+          "title": "NEON",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:28",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.3MB)"
+        },
+        {
+          "rank": 5,
+          "id": "rodFpxo7wkE",
+          "artist": "RESCENE (리센느)",
+          "title": "With",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 6,
+          "id": "jWYFI10cZfw",
+          "artist": "최유리",
+          "title": "생각을 멈추다 보면",
+          "distributor": "NHN BUGS",
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
+        },
+        {
+          "rank": 7,
+          "id": "1uDzUPzS2w8",
+          "artist": "RESCENE (리센느)",
+          "title": "LOVE ATTACK",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
+        },
+        {
+          "rank": 8,
+          "id": "12s3TIigzeI",
+          "artist": "코드 쿤스트 (CODE KUNST), 정국",
+          "title": "Love is Blind (Feat. Jung Kook of BTS)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
+        },
+        {
+          "rank": 9,
+          "id": "H3SmCdXw_9A",
+          "artist": "아이오아이 (I.O.I)",
+          "title": "갑자기",
+          "distributor": "Collab Asia Music",
+          "duration": "7:32",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 7.1MB)"
+        },
+        {
+          "rank": 10,
+          "id": "nrBsmCzbE0U",
+          "artist": "RESCENE (리센느)",
+          "title": "백화요란 (Inside Out)",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:31",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
+        },
+        {
+          "rank": 11,
+          "id": "ZrPE-8vPPRQ",
+          "artist": "EXO",
+          "title": "첫 눈",
+          "distributor": "SM Entertainment",
+          "duration": "3:28",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
+        },
+        {
+          "rank": 12,
+          "id": "Jn76SCBTTpY",
+          "artist": "WOODZ",
+          "title": "Drowning",
+          "distributor": "DistroKid",
+          "duration": "2:15",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 2.2MB)"
+        },
+        {
+          "rank": 13,
+          "id": "_1juftZumOQ",
+          "artist": "RESCENE (리센느)",
+          "title": "Deja Vu",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 14,
+          "id": "5sOgJQ3N03Q",
+          "artist": "CORTIS (코르티스)",
+          "title": "REDRED",
+          "distributor": "CORTIS - Topic",
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
+        },
+        {
+          "rank": 15,
+          "id": "v8mCh6TZfEU",
+          "artist": "진영 (GOT7)",
+          "title": "외사랑 (feat. 최유리)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
+        },
+        {
+          "rank": 16,
+          "id": "P3sRGVn974I",
+          "artist": "ATEEZ(에이티즈)",
+          "title": "BAD",
+          "distributor": "KQ Entertainment",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
+        },
+        {
+          "rank": 17,
+          "id": "EAnOKe_B4k8",
+          "artist": "IVE (아이브)",
+          "title": "Looks Can Kill",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
+        },
+        {
+          "rank": 18,
+          "id": "YVjcmz9sBIs",
+          "artist": "RESCENE (리센느)",
+          "title": "Pretty Girl",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:30",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.3MB)"
+        },
+        {
+          "rank": 19,
+          "id": "KczYjTVrK_o",
+          "artist": "AKMU (악뮤)",
+          "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+          "distributor": "YG Entertainment",
+          "duration": "4:51",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 4.9MB)"
+        },
+        {
+          "rank": 20,
+          "id": "e8yat1jrWj4",
+          "artist": "BIGBANG (빅뱅)",
+          "title": "기립 (GiiiRIP)",
+          "distributor": "YG PLUS (YGE)",
+          "duration": "2:45",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
+        },
+        {
+          "rank": 21,
+          "id": "hGqYdubpcCM",
+          "artist": "NMIXX",
+          "title": "Heavy Serenade",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
+        },
+        {
+          "rank": 22,
+          "id": "bB8rDZPNjyI",
+          "artist": "Crush",
+          "title": "삐그덕 (Feat. 아이유)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
+        },
+        {
+          "rank": 23,
+          "id": "QxGt54-oh1A",
+          "artist": "화사 (HWASA)",
+          "title": "Good Goodbye",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:43",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.6MB)"
+        },
+        {
+          "rank": 24,
+          "id": "XDzGoMtSqZA",
+          "artist": "아일릿(ILLIT)",
+          "title": "It′s Me",
+          "distributor": "BELIFT LAB",
+          "duration": "2:19",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
+        },
+        {
+          "rank": 25,
+          "id": "fRyhqobl0sk",
+          "artist": "Mariah Carey",
+          "title": "All I Want for Christmas Is You",
+          "distributor": "Columbia",
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 26,
+          "id": "29lj9jFfJvY",
+          "artist": "우디 (Woody)",
+          "title": "어제보다 슬픈 오늘",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:57",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.9MB)"
+        },
+        {
+          "rank": 27,
+          "id": "IhKjZk5AYRg",
+          "artist": "도경수(D.O.)",
+          "title": "Popcorn",
+          "distributor": "FLUXUS",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.1MB)"
+        },
+        {
+          "rank": 28,
+          "id": "yQgYjGOCAxQ",
+          "artist": "Hearts2Hearts (하츠투하츠)",
+          "title": "RUDE!",
+          "distributor": "SM Entertainment",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
+        },
+        {
+          "rank": 29,
+          "id": "LBhcqYqeu0U",
+          "artist": "aespa",
+          "title": "LEMONADE",
+          "distributor": "SM Entertainment",
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.0MB)"
+        },
+        {
+          "rank": 30,
+          "id": "eladlX34NSQ",
+          "artist": "NMIXX",
+          "title": "Blue Valentine",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:06",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
+        }
+      ]
+    },
+    "melon_hot": {
+      "id": "melon_hot",
+      "label": "Melon HOT 30",
+      "refreshPolicy": "3h",
+      "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "rodFpxo7wkE",
+          "artist": "RESCENE (리센느)",
+          "title": "With",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 2,
+          "id": "12s3TIigzeI",
+          "artist": "코드 쿤스트 (CODE KUNST), 정국",
+          "title": "Love is Blind (Feat. Jung Kook of BTS)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
+        },
+        {
+          "rank": 3,
+          "id": "nrBsmCzbE0U",
+          "artist": "RESCENE (리센느)",
+          "title": "백화요란 (Inside Out)",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:31",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
+        },
+        {
+          "rank": 4,
+          "id": "Uw6LRf2Bgu4",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "REBELS",
+          "distributor": "GENIE MUSIC",
+          "duration": "2:52",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.8MB)"
+        },
+        {
+          "rank": 5,
+          "id": "qsqvJpOgrWw",
+          "artist": "아일릿(ILLIT)",
+          "title": "체포하겠어",
+          "distributor": "HYBE",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 6,
+          "id": "rlYOsUfpi3M",
+          "artist": "A2O, A2O LITE",
+          "title": "NEON",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:28",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.3MB)"
+        },
+        {
+          "rank": 7,
+          "id": "LDXdK6K3IO8",
+          "artist": "PLAVE",
+          "title": "Star Trace",
+          "distributor": "YG PLUS",
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.8MB)"
+        },
+        {
+          "rank": 8,
+          "id": "V_kzqTam8lQ",
+          "artist": "RESCENE (리센느)",
+          "title": "Finest Thing",
+          "distributor": "Genie Music Corporation",
+          "duration": "2:20",
+          "audioSpec": "opus 251 (48kHz · 143kbps · 2.4MB)"
+        },
+        {
+          "rank": 9,
+          "id": "zQhJGoSvyAg",
+          "artist": "PLAVE, RIIZE",
+          "title": "Lowkey",
+          "distributor": "SM Entertainment",
+          "duration": "3:08",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.0MB)"
+        },
+        {
+          "rank": 10,
+          "id": "uGM5hvD6ku4",
+          "artist": "RESCENE (리센느)",
+          "title": "MEME",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
+        },
+        {
+          "rank": 11,
+          "id": "e8yat1jrWj4",
+          "artist": "BIGBANG (빅뱅)",
+          "title": "기립 (GiiiRIP)",
+          "distributor": "YG PLUS (YGE)",
+          "duration": "2:45",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
+        },
+        {
+          "rank": 12,
+          "id": "2mi_9Q01MkI",
+          "artist": "RESCENE (리센느)",
+          "title": "Dragon",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:40",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.6MB)"
+        },
+        {
+          "rank": 13,
+          "id": "E7CSVaczMJU",
+          "artist": "PLAVE",
+          "title": "푸른 하늘에 단비",
+          "distributor": "PLAVE 플레이브",
+          "duration": "3:38",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.5MB)"
+        },
+        {
+          "rank": 14,
+          "id": "UAbzDLmL94E",
+          "artist": "PLAVE",
+          "title": "The Answer Is Yes",
+          "distributor": "YG PLUS",
+          "duration": "2:36",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
+        },
+        {
+          "rank": 15,
+          "id": "GBRzoOeHV9c",
+          "artist": "PLAVE",
+          "title": "Rewind",
+          "distributor": "PLAVE 플레이브",
+          "duration": "2:40",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.6MB)"
+        },
+        {
+          "rank": 16,
+          "id": "NCrqAAdZlGk",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "연애세포 (恋愛細胞)",
+          "distributor": "ISEGYE IDOL",
+          "duration": "2:54",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 2.8MB)"
+        },
+        {
+          "rank": 17,
+          "id": "nxKcZUjatYk",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "BACK 2 THE FUTURE",
+          "distributor": "GENIE MUSIC",
+          "duration": "3:13",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 18,
+          "id": "RFpPEZ0eBQQ",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "ANTI-HERO",
+          "distributor": "GENIE MUSIC",
+          "duration": "2:56",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
+        },
+        {
+          "rank": 19,
+          "id": "MbH23aD990Q",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "Dream Residue",
+          "distributor": "GENIE MUSIC",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.9MB)"
+        },
+        {
+          "rank": 20,
+          "id": "tXvMFFtxnog",
+          "artist": "PLAVE",
+          "title": "Star Trace (Afro Remix by IMLAY)",
+          "distributor": "YG PLUS",
+          "duration": "3:48",
+          "audioSpec": "opus 251 (48kHz · 144kbps · 3.9MB)"
+        },
+        {
+          "rank": 21,
+          "id": "sRke51RR_Ow",
+          "artist": "PLAVE",
+          "title": "Star Trace (Future House Remix by jeonghyeon)",
+          "distributor": "YG PLUS",
+          "duration": "2:45",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.7MB)"
+        },
+        {
+          "rank": 22,
+          "id": "5JkTq9rOYI8",
+          "artist": "투모로우바이투게더",
+          "title": "Angel Bite",
+          "distributor": "HYBE",
+          "duration": "2:33",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
+        },
+        {
+          "rank": 23,
+          "id": "bB8rDZPNjyI",
+          "artist": "Crush",
+          "title": "삐그덕 (Feat. 아이유)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
+        },
+        {
+          "rank": 24,
+          "id": "EAnOKe_B4k8",
+          "artist": "IVE (아이브)",
+          "title": "Looks Can Kill",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
+        },
+        {
+          "rank": 25,
+          "id": "pC4RJkujtcY",
+          "artist": "하데스(HADES)",
+          "title": "ZOOM",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:06",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.0MB)"
+        },
+        {
+          "rank": 26,
+          "id": "wRWgoRUX3OE",
+          "artist": "하데스(HADES)",
+          "title": "ABC",
+          "distributor": "Kakao Entertainment",
+          "duration": "2:04",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.0MB)"
+        },
+        {
+          "rank": 27,
+          "id": "LE1Ps3U5oX8",
+          "artist": "RESCENE (리센느)",
+          "title": "Magic (From \"헥스: 마녀왕국\"/Korean Single Version)",
+          "distributor": "Universal Music Group",
+          "duration": "3:48",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.6MB)"
+        },
+        {
+          "rank": 28,
+          "id": "jW2a1JbwRpo",
+          "artist": "코드 쿤스트 (CODE KUNST), WOODZ",
+          "title": "Sink! (Feat. WOODZ)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:35",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.4MB)"
+        },
+        {
+          "rank": 29,
+          "id": "UeLTBByOC0k",
+          "artist": "ALLDAY PROJECT",
+          "title": "CRASH",
+          "distributor": "ALLDAY PROJECT",
+          "duration": "2:54",
+          "audioSpec": "opus 251 (48kHz · 128kbps · 2.6MB)"
+        },
+        {
+          "rank": 30,
+          "id": "Wjg_JOiqsUs",
+          "artist": "WOODZ",
+          "title": "Come into my world!",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 127kbps · 3.1MB)"
+        }
+      ]
+    },
+    "ytm_kr": {
+      "id": "ytm_kr",
+      "label": "YT Music 한국 Top 30",
+      "refreshPolicy": "3h",
+      "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T04:12:24+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -55,7 +618,7 @@
           "rank": 6,
           "id": "12s3TIigzeI",
           "artist": "CODE KUNST",
-          "title": "Love is Blind (feat. Jung Kook)",
+          "title": "Love is Blind",
           "distributor": "Kakao Entertainment",
           "duration": "3:18",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
@@ -89,10 +652,10 @@
         },
         {
           "rank": 10,
-          "id": "5sOgJQ3N03Q",
+          "id": "DBOyG7y_FQg",
           "artist": "CORTIS",
           "title": "REDRED",
-          "distributor": "CORTIS - Topic",
+          "distributor": "BIGHIT MUSIC",
           "duration": "2:44",
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
@@ -100,19 +663,19 @@
           "rank": 11,
           "id": "hmzlgMhbefo",
           "artist": "Aiobahn",
-          "title": "DEMON'S SHOT (feat. DEMONDICE)",
+          "title": "DEMON'S SHOT",
           "distributor": "avex trax",
           "duration": "4:16",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.9MB)"
         },
         {
           "rank": 12,
-          "id": "yQgYjGOCAxQ",
+          "id": "Q4AE3ub4nBM",
           "artist": "Hearts2Hearts",
           "title": "RUDE!",
           "distributor": "SM Entertainment",
           "duration": "3:20",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.2MB)"
         },
         {
           "rank": 13,
@@ -190,7 +753,7 @@
           "rank": 21,
           "id": "bB8rDZPNjyI",
           "artist": "Crush",
-          "title": "seesaw (feat. IU)",
+          "title": "seesaw",
           "distributor": "Kakao Entertainment",
           "duration": "3:01",
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
@@ -208,7 +771,7 @@
           "rank": 23,
           "id": "v8mCh6TZfEU",
           "artist": "Jinyoung",
-          "title": "One-sided love (feat. Choi Yu Ree)",
+          "title": "One-sided love",
           "distributor": "Kakao Entertainment",
           "duration": "3:16",
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
@@ -279,8 +842,11 @@
       ]
     },
     "ytm_us": {
+      "id": "ytm_us",
       "label": "YT Music 미국 Top 30",
+      "refreshPolicy": "3h",
       "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T03:51:43+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -307,7 +873,7 @@
           "title": "Choosin' Texas",
           "distributor": "SAWGOD/Columbia",
           "duration": "3:52",
-          "audioSpec": ""
+          "audioSpec": "opus 251 (48kHz · 142kbps · 3.9MB)"
         },
         {
           "rank": 4,
@@ -340,7 +906,7 @@
           "rank": 7,
           "id": "vUw0fWWWP1Y",
           "artist": "Justice",
-          "title": "Flower In A Hurricane (feat. Tame Impala, SZA & King Lizard Wizard)",
+          "title": "Flower In A Hurricane",
           "distributor": "Atlantic Records",
           "duration": "3:42",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.5MB)"
@@ -466,7 +1032,7 @@
           "rank": 21,
           "id": "YxyHh1llzH8",
           "artist": "Belly Gang Kushington",
-          "title": "WTF GOIN (feat. 21 Savage)",
+          "title": "WTF GOIN",
           "distributor": "The Orchard Enterprises",
           "duration": "3:05",
           "audioSpec": "opus 251 (48kHz · 121kbps · 2.7MB)"
@@ -529,7 +1095,7 @@
           "rank": 28,
           "id": "a1pWN2ixeVY",
           "artist": "P!nk",
-          "title": "Just Give Me A Reason (feat. Nate Ruess)",
+          "title": "Just Give Me A Reason",
           "distributor": "RCA Records Label",
           "duration": "4:03",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.8MB)"
@@ -538,7 +1104,7 @@
           "rank": 29,
           "id": "G_FNGJeAWlk",
           "artist": "Jamie Miller",
-          "title": "Babydoll (feat. Antonio Cipriano)",
+          "title": "Babydoll",
           "distributor": "Universal Music Group",
           "duration": "2:59",
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
@@ -555,8 +1121,11 @@
       ]
     },
     "apple_kr": {
+      "id": "apple_kr",
       "label": "Apple Music 한국 Top 30",
+      "refreshPolicy": "3h",
       "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T04:12:24+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -650,10 +1219,10 @@
         },
         {
           "rank": 11,
-          "id": "5sOgJQ3N03Q",
+          "id": "DBOyG7y_FQg",
           "artist": "코르티스",
           "title": "REDRED",
-          "distributor": "CORTIS - Topic",
+          "distributor": "BIGHIT MUSIC",
           "duration": "2:44",
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
@@ -668,12 +1237,12 @@
         },
         {
           "rank": 13,
-          "id": "yQgYjGOCAxQ",
+          "id": "Q4AE3ub4nBM",
           "artist": "Hearts2Hearts",
           "title": "RUDE!",
           "distributor": "SM Entertainment",
           "duration": "3:20",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.2MB)"
         },
         {
           "rank": 14,
@@ -803,12 +1372,12 @@
         },
         {
           "rank": 28,
-          "id": "h0b4nw7NDhA",
+          "id": "ZrPE-8vPPRQ",
           "artist": "EXO",
           "title": "첫 눈",
           "distributor": "SM Entertainment",
           "duration": "3:28",
-          "audioSpec": ""
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
         },
         {
           "rank": 29,
@@ -826,13 +1395,16 @@
           "title": "눈사람",
           "distributor": "Loen Entertainment Inc",
           "duration": "3:57",
-          "audioSpec": ""
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.8MB)"
         }
       ]
     },
     "apple_us": {
+      "id": "apple_us",
       "label": "Apple Music 미국 Top 30",
+      "refreshPolicy": "3h",
       "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T03:51:43+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1003,7 +1575,7 @@
           "title": "Choosin' Texas",
           "distributor": "SAWGOD/Columbia",
           "duration": "3:52",
-          "audioSpec": ""
+          "audioSpec": "opus 251 (48kHz · 142kbps · 3.9MB)"
         },
         {
           "rank": 20,
@@ -1102,7 +1674,1044 @@
           "title": "White Christmas",
           "distributor": "The Orchard Enterprises",
           "duration": "3:08",
-          "audioSpec": ""
+          "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
+        }
+      ]
+    },
+    "ytm_pop_classic": {
+      "id": "ytm_pop_classic",
+      "label": "YT Music 감성적인 팝 클래식",
+      "refreshPolicy": "3h",
+      "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "Fo3z4ljmRM4",
+          "artist": "Ed Sheeran",
+          "title": "Thinking Out Loud",
+          "distributor": "Atlantic Records UK",
+          "duration": "4:42",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 4.7MB)"
+        },
+        {
+          "rank": 2,
+          "id": "AyCrypt1pdI",
+          "artist": "Lewis Capaldi",
+          "title": "Someone You Loved",
+          "distributor": "Universal Music Group",
+          "duration": "3:03",
+          "audioSpec": "opus 251 (48kHz · 146kbps · 3.2MB)"
+        },
+        {
+          "rank": 3,
+          "id": "6bGmUTAfh-A",
+          "artist": "Passenger",
+          "title": "Let Her Go",
+          "distributor": "Quarterlab",
+          "duration": "4:13",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 4.1MB)"
+        },
+        {
+          "rank": 4,
+          "id": "TA1W-pHNKl8",
+          "artist": "Christina Perri",
+          "title": "A Thousand Years",
+          "distributor": "Atlantic Records",
+          "duration": "4:46",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 4.7MB)"
+        },
+        {
+          "rank": 5,
+          "id": "C6AWJtlAhQk",
+          "artist": "Teddy Swims",
+          "title": "Lose Control",
+          "distributor": "Warner Records",
+          "duration": "3:27",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.4MB)"
+        },
+        {
+          "rank": 6,
+          "id": "5O2ke_wZp4c",
+          "artist": "A Great Big World, Christina Aguilera",
+          "title": "Say Something",
+          "distributor": "Epic",
+          "duration": "3:54",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.9MB)"
+        },
+        {
+          "rank": 7,
+          "id": "RObFa5oJAYU",
+          "artist": "Timbaland",
+          "title": "Apologize ft. OneRepublic",
+          "distributor": "Universal Music Group",
+          "duration": "3:05",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.1MB)"
+        },
+        {
+          "rank": 8,
+          "id": "T4exXbCn0O4",
+          "artist": "Benson Boone",
+          "title": "Beautiful Things",
+          "distributor": "Night Street Records, Inc./Warner Records Inc",
+          "duration": "2:53",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
+        },
+        {
+          "rank": 9,
+          "id": "nLQFBq9ykjI",
+          "artist": "SAM SMITH",
+          "title": "Stay With Me (Radio Edit)",
+          "distributor": "Universal Music Group",
+          "duration": "2:54",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.7MB)"
+        },
+        {
+          "rank": 10,
+          "id": "dULL8_EGadU",
+          "artist": "Rihanna",
+          "title": "Stay ft. Mikky Ekko",
+          "distributor": "Universal Music Group",
+          "duration": "4:01",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
+        },
+        {
+          "rank": 11,
+          "id": "WKZO-CWeOVA",
+          "artist": "Billie Eilish",
+          "title": "BIRDS OF A FEATHER",
+          "distributor": "Universal Music Group",
+          "duration": "3:31",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.4MB)"
+        },
+        {
+          "rank": 12,
+          "id": "ffqliB42Nh4",
+          "artist": "Charlie Puth",
+          "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+          "distributor": "Artist Partner",
+          "duration": "3:38",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.5MB)"
+        },
+        {
+          "rank": 13,
+          "id": "6eW99oNNRvI",
+          "artist": "Ellie Goulding",
+          "title": "Love Me Like You Do",
+          "distributor": "Universal Music Group",
+          "duration": "4:13",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.9MB)"
+        },
+        {
+          "rank": 14,
+          "id": "TUnEJM6W-Fw",
+          "artist": "James Arthur",
+          "title": "Say You Won't Let Go",
+          "distributor": "Columbia",
+          "duration": "3:32",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.6MB)"
+        },
+        {
+          "rank": 15,
+          "id": "xOazTYPrt64",
+          "artist": "Gotye",
+          "title": "Somebody That I Used To Know (feat. Kimbra)",
+          "distributor": "Universal Music Group",
+          "duration": "4:05",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.8MB)"
+        },
+        {
+          "rank": 16,
+          "id": "wGUKBXpfU1o",
+          "artist": "Bruno Mars",
+          "title": "Just The Way You Are",
+          "distributor": "Atlantic Records",
+          "duration": "3:41",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.6MB)"
+        },
+        {
+          "rank": 17,
+          "id": "94S_itqheoI",
+          "artist": "Beyoncé",
+          "title": "Halo",
+          "distributor": "Music World Music/Columbia",
+          "duration": "3:45",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.6MB)"
+        },
+        {
+          "rank": 18,
+          "id": "fsGjRf-N71I",
+          "artist": "Olivia Dean",
+          "title": "Man I Need",
+          "distributor": "Universal Music Group",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
+        },
+        {
+          "rank": 19,
+          "id": "nq2ekIMMYXA",
+          "artist": "Fueled By Ramen",
+          "title": "Fun.: We Are Young ft. Janelle Monáe",
+          "distributor": "Fueled By Ramen",
+          "duration": "4:11",
+          "audioSpec": "opus 251 (48kHz · 126kbps · 3.8MB)"
+        },
+        {
+          "rank": 20,
+          "id": "9qnqYL0eNNI",
+          "artist": "Coldplay",
+          "title": "Yellow",
+          "distributor": "Parlophone UK",
+          "duration": "4:27",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 4.3MB)"
+        },
+        {
+          "rank": 21,
+          "id": "YRkWZO4iLYk",
+          "artist": "Tom Odell",
+          "title": "Another Love",
+          "distributor": "ITNO/Columbia",
+          "duration": "4:11",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 4.0MB)"
+        },
+        {
+          "rank": 22,
+          "id": "B1PIEMofJuQ",
+          "artist": "Lana Del Rey",
+          "title": "Summertime Sadness",
+          "distributor": "Universal Music Group",
+          "duration": "4:26",
+          "audioSpec": "opus 251 (48kHz · 126kbps · 4.0MB)"
+        },
+        {
+          "rank": 23,
+          "id": "LHBbWBX_azA",
+          "artist": "Maroon 5",
+          "title": "She Will Be Loved",
+          "distributor": "Universal Music Group",
+          "duration": "4:18",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 4.3MB)"
+        },
+        {
+          "rank": 24,
+          "id": "dNOz_LUH770",
+          "artist": "Jason Mraz",
+          "title": "I'm Yours [4K Remaster]",
+          "distributor": "Rhino Atlantic",
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 121kbps · 3.5MB)"
+        },
+        {
+          "rank": 25,
+          "id": "uLL2xTK35Qc",
+          "artist": "Taylor Swift",
+          "title": "Lover",
+          "distributor": "Universal Music Group",
+          "duration": "3:42",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.5MB)"
+        },
+        {
+          "rank": 26,
+          "id": "iGbPR36zGx4",
+          "artist": "The Calling",
+          "title": "Wherever You Will Go",
+          "distributor": "RCA Records Label",
+          "duration": "3:29",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.4MB)"
+        },
+        {
+          "rank": 27,
+          "id": "leXaZhbBpjA",
+          "artist": "Kelly Clarkson",
+          "title": "Because Of You (Official HD Video)",
+          "distributor": "RCA Records Label",
+          "duration": "3:59",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.8MB)"
+        },
+        {
+          "rank": 28,
+          "id": "rWIHds4pSQA",
+          "artist": "Savage Garden",
+          "title": "Truly Madly Deeply",
+          "distributor": "Sony Music Entertainment",
+          "duration": "4:37",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 4.5MB)"
+        },
+        {
+          "rank": 29,
+          "id": "9ep1pjnt2nI",
+          "artist": "Avril Lavigne",
+          "title": "When You're Gone",
+          "distributor": "RCA Records Label",
+          "duration": "4:01",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.9MB)"
+        },
+        {
+          "rank": 30,
+          "id": "B8IuVzHy19o",
+          "artist": "Robbie Williams",
+          "title": "Feel",
+          "distributor": "Universal Music Group",
+          "duration": "4:24",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 4.3MB)"
+        }
+      ]
+    },
+    "now_latest": {
+      "id": "now_latest",
+      "label": "Now! 125",
+      "refreshPolicy": "weekly",
+      "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "releaseNumber": 125,
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "_5-Dzam3jPU",
+          "artist": "SIENNA SPIRO",
+          "title": "Great Expectation",
+          "distributor": "Universal Music Group",
+          "duration": "2:54",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
+        },
+        {
+          "rank": 2,
+          "id": "OzAmRkR33eo",
+          "artist": "STELLA LEFTY",
+          "title": "Boston",
+          "distributor": "STELLA LEFTY - Topic",
+          "duration": "2:51",
+          "audioSpec": "opus 251 (48kHz · 147kbps · 3.0MB)"
+        },
+        {
+          "rank": 3,
+          "id": "DKaxuPbgyFM",
+          "artist": "Olivia Rodrigo",
+          "title": "stupid song",
+          "distributor": "Universal Music Group",
+          "duration": "3:29",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.3MB)"
+        },
+        {
+          "rank": 4,
+          "id": "aqKj0hy56UE",
+          "artist": "Ariana Grande",
+          "title": "petal",
+          "distributor": "Universal Music Group",
+          "duration": "2:55",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 2.9MB)"
+        },
+        {
+          "rank": 5,
+          "id": "dScPWds_mZI",
+          "artist": "HUGEL, Imael Angel, Ultra Naté",
+          "title": "Movin' to the Sun",
+          "distributor": "Make The Girls Dance Records",
+          "duration": "2:23",
+          "audioSpec": "opus 251 (48kHz · 127kbps · 2.2MB)"
+        },
+        {
+          "rank": 6,
+          "id": "3DC68QxuPPQ",
+          "artist": "Silva Bumpa",
+          "title": "On 2nite",
+          "distributor": "Room Two Recordings",
+          "duration": "2:39",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
+        },
+        {
+          "rank": 7,
+          "id": "K0CLc_zOWYc",
+          "artist": "ADÉLA",
+          "title": "Ain't in LA",
+          "distributor": "Universal Music Group",
+          "duration": "3:05",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.9MB)"
+        },
+        {
+          "rank": 8,
+          "id": "Z6G9ba0irT8",
+          "artist": "KATSEYE",
+          "title": "Animal",
+          "distributor": "Kedoo Ltd",
+          "duration": "2:49",
+          "audioSpec": "opus 251 (48kHz · 146kbps · 2.9MB)"
+        },
+        {
+          "rank": 9,
+          "id": "BF2_ipR1OI0",
+          "artist": "Bruno Mars",
+          "title": "Risk It All",
+          "distributor": "Atlantic Records",
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.3MB)"
+        },
+        {
+          "rank": 10,
+          "id": "G_FNGJeAWlk",
+          "artist": "Jamie Miller",
+          "title": "Babydoll",
+          "distributor": "Universal Music Group",
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
+        },
+        {
+          "rank": 11,
+          "id": "MX7FSAnRPug",
+          "artist": "Tame Impala",
+          "title": "Loser",
+          "distributor": "Columbia",
+          "duration": "3:44",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.6MB)"
+        },
+        {
+          "rank": 12,
+          "id": "yGHEis32s2Y",
+          "artist": "Steve Lacy",
+          "title": "oh yeah?",
+          "distributor": "SteveLacyVEVO",
+          "duration": "2:50",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.6MB)"
+        },
+        {
+          "rank": 13,
+          "id": "lIU0eFtGeg0",
+          "artist": "Ashe",
+          "title": "Stop the Wedding!",
+          "distributor": "Atlantic Records",
+          "duration": "3:19",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
+        },
+        {
+          "rank": 14,
+          "id": "--CL5uH8-bg",
+          "artist": "Audrey Hobert",
+          "title": "Sue me",
+          "distributor": "Audrey Hobert/RCA Records",
+          "duration": "2:51",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 2.8MB)"
+        },
+        {
+          "rank": 15,
+          "id": "LlD8-j7ddDg",
+          "artist": "Charli xcx",
+          "title": "Camera",
+          "distributor": "Atlantic Records",
+          "duration": "2:32",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 2.4MB)"
+        },
+        {
+          "rank": 16,
+          "id": "OgE1S7sEbVk",
+          "artist": "ROLE MODEL",
+          "title": "High Hopes 3000",
+          "distributor": "Universal Music Group",
+          "duration": "4:06",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.8MB)"
+        },
+        {
+          "rank": 17,
+          "id": "n1o0mKbpivc",
+          "artist": "Benson Boone",
+          "title": "The Time of My Life",
+          "distributor": "Night Street Records, Inc./Warner Records Inc",
+          "duration": "3:36",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.4MB)"
+        },
+        {
+          "rank": 18,
+          "id": "of6KPs4PTN0",
+          "artist": "Noah Kahan",
+          "title": "Orbiter",
+          "distributor": "Universal Music Group",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 4.7MB)"
+        },
+        {
+          "rank": 19,
+          "id": "RB8abTc848E",
+          "artist": "Luke Combs",
+          "title": "Where the Wild Things Are",
+          "distributor": "River House Artists/Columbia Nashville",
+          "duration": "4:00",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 4.0MB)"
+        },
+        {
+          "rank": 20,
+          "id": "A0ttKAXj1xU",
+          "artist": "Ella Langley",
+          "title": "Be Her",
+          "distributor": "SAWGOD/Columbia",
+          "duration": "3:38",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.5MB)"
+        },
+        {
+          "rank": 21,
+          "id": "Cvq6lHDatNs",
+          "artist": "Dolly Parton & Kenny Rogers",
+          "title": "Islands in the Stream",
+          "distributor": "RCA/Legacy",
+          "duration": "4:12",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 4.0MB)"
+        },
+        {
+          "rank": 22,
+          "id": "LuxizOvIbog",
+          "artist": "Olivia Rodrigo",
+          "title": "the cure",
+          "distributor": "Universal Music Group",
+          "duration": "4:58",
+          "audioSpec": "opus 251 (48kHz · 140kbps · 5.0MB)"
+        },
+        {
+          "rank": 23,
+          "id": "Y5cHsxX_LGA",
+          "artist": "Gracie Abrams",
+          "title": "Look at My Life",
+          "distributor": "Universal Music Group",
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 127kbps · 2.9MB)"
+        },
+        {
+          "rank": 24,
+          "id": "h-zuG75Ds-w",
+          "artist": "ADÉLA",
+          "title": "Nicole Kidman",
+          "distributor": "Universal Music Group",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
+        },
+        {
+          "rank": 25,
+          "id": "v4Vw4Ffo06s",
+          "artist": "Alex Warren",
+          "title": "RESCUER",
+          "distributor": "Atlantic Records",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.3MB)"
+        },
+        {
+          "rank": 26,
+          "id": "plcTMgR3jDc",
+          "artist": "Teddy Swims",
+          "title": "Perfect Man",
+          "distributor": "Teddy Swims",
+          "duration": "3:34",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.5MB)"
+        },
+        {
+          "rank": 27,
+          "id": "kgK3iGwtqr4",
+          "artist": "KAROL G, Bruno Mars",
+          "title": "Still",
+          "distributor": "Universal Music Group",
+          "duration": "3:41",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.6MB)"
+        },
+        {
+          "rank": 28,
+          "id": "bkBhPEu5_V8",
+          "artist": "James Blunt",
+          "title": "Tastes Like Summer",
+          "distributor": "Atlantic Records UK",
+          "duration": "3:40",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.6MB)"
+        },
+        {
+          "rank": 29,
+          "id": "KB-BDJUB84Y",
+          "artist": "Take That",
+          "title": "Higher",
+          "distributor": "Universal Music Group",
+          "duration": "3:44",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.5MB)"
+        },
+        {
+          "rank": 30,
+          "id": "vom5maj0u2M",
+          "artist": "Carly Rae Jepsen",
+          "title": "Don't Leave Me on the Dance Floor",
+          "distributor": "Universal Music Group",
+          "duration": "3:13",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
+        },
+        {
+          "rank": 31,
+          "id": "9eaPyo9uKoo",
+          "artist": "Chaka Khan",
+          "title": "Chakzilla",
+          "distributor": "BMG Rights Management (UK) Ltd",
+          "duration": "3:28",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.3MB)"
+        },
+        {
+          "rank": 32,
+          "id": "T3Tou8YYg9c",
+          "artist": "Jungle",
+          "title": "Someday Somewhere",
+          "distributor": "JungleFansPageOG",
+          "duration": "3:39",
+          "audioSpec": "opus 251 (48kHz · 122kbps · 3.2MB)"
+        },
+        {
+          "rank": 33,
+          "id": "sdcQ7DBxz8A",
+          "artist": "Sonny Fodera & Becky Hill",
+          "title": "Say Something",
+          "distributor": "Solotoko",
+          "duration": "3:49",
+          "audioSpec": "opus 251 (48kHz · 128kbps · 3.5MB)"
+        },
+        {
+          "rank": 34,
+          "id": "w9y3e90ovyE",
+          "artist": "Sugababes",
+          "title": "Ghost",
+          "distributor": "The Orchard Enterprises",
+          "duration": "3:38",
+          "audioSpec": "opus 251 (48kHz · 128kbps · 3.3MB)"
+        },
+        {
+          "rank": 35,
+          "id": "I3cfc1LHxsI",
+          "artist": "Delta Goodrem",
+          "title": "Hologram",
+          "distributor": "Universal Music Group",
+          "duration": "3:15",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
+        },
+        {
+          "rank": 36,
+          "id": "g0GMt7Jy6xs",
+          "artist": "Blue",
+          "title": "You Should Know",
+          "distributor": "CDBaby",
+          "duration": "3:52",
+          "audioSpec": "opus 251 (48kHz · 126kbps · 3.5MB)"
+        },
+        {
+          "rank": 37,
+          "id": "aLxM_EZ4eT4",
+          "artist": "Sam Smith feat. the TwoCity Chorus",
+          "title": "Oh Mother",
+          "distributor": "Universal Music Group",
+          "duration": "3:33",
+          "audioSpec": "opus 251 (48kHz · 125kbps · 3.2MB)"
+        },
+        {
+          "rank": 38,
+          "id": "uvqXg7kNDhQ",
+          "artist": "Simple Minds",
+          "title": "Beginner Boys",
+          "distributor": "BMG Rights Management (UK) Ltd",
+          "duration": "4:16",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 4.0MB)"
+        },
+        {
+          "rank": 39,
+          "id": "YKB6E8HlFq8",
+          "artist": "Nothing but Thieves",
+          "title": "Baby Kool (Evelyn)",
+          "distributor": "RCA Records Label",
+          "duration": "3:45",
+          "audioSpec": "opus 251 (48kHz · 127kbps · 3.4MB)"
+        },
+        {
+          "rank": 40,
+          "id": "lN3zKmHMlyY",
+          "artist": "The Rolling Stones",
+          "title": "Jealous Lover",
+          "distributor": "Universal Music Group",
+          "duration": "3:50",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.6MB)"
+        },
+        {
+          "rank": 41,
+          "id": "fSeFxzeo5Ts",
+          "artist": "Bonnie Tyler",
+          "title": "Total Eclipse of the Heart",
+          "distributor": "Sony Music CG",
+          "duration": "6:58",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 6.7MB)"
+        }
+      ]
+    },
+    "now_prev": {
+      "id": "now_prev",
+      "label": "Now! 124",
+      "refreshPolicy": "weekly",
+      "updated": "2026-12-22",
+      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "releaseNumber": 124,
+      "tracks": [
+        {
+          "rank": 1,
+          "id": "15CLQpn05AM",
+          "artist": "Olivia Rodrigo",
+          "title": "drop dead",
+          "distributor": "Universal Music Group",
+          "duration": "3:43",
+          "audioSpec": "opus 251 (48kHz · 127kbps · 3.4MB)"
+        },
+        {
+          "rank": 2,
+          "id": "luotSpkyCVU",
+          "artist": "Bruno Mars",
+          "title": "I Just Might",
+          "distributor": "Atlantic Records",
+          "duration": "3:33",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.4MB)"
+        },
+        {
+          "rank": 3,
+          "id": "Wd7MxRU_0Ic",
+          "artist": "Ariana Grande",
+          "title": "hate that i made you love me",
+          "distributor": "Universal Music Group",
+          "duration": "3:10",
+          "audioSpec": "opus 251 (48kHz · 142kbps · 3.2MB)"
+        },
+        {
+          "rank": 4,
+          "id": "3D2WPA9ZN30",
+          "artist": "Alex Warren",
+          "title": "FEVER DREAM",
+          "distributor": "Atlantic Records",
+          "duration": "2:34",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 2.4MB)"
+        },
+        {
+          "rank": 5,
+          "id": "VCUSH0pWnTc",
+          "artist": "Calvin Harris and Jazzy",
+          "title": "Satisfy",
+          "distributor": "CalvinHarrisVEVO",
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.9MB)"
+        },
+        {
+          "rank": 6,
+          "id": "klkjFJhHFaI",
+          "artist": "Myles Smith",
+          "title": "Hold Me in the Dark",
+          "distributor": "RCA Records Label",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
+        },
+        {
+          "rank": 7,
+          "id": "5TKQOY3C5dw",
+          "artist": "Noah Kahan",
+          "title": "Doors",
+          "distributor": "Universal Music Group",
+          "duration": "3:52",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.6MB)"
+        },
+        {
+          "rank": 8,
+          "id": "bZ8AUlC1vtk",
+          "artist": "Sabrina Carpenter",
+          "title": "House Tour",
+          "distributor": "Universal Music Group",
+          "duration": "2:49",
+          "audioSpec": "opus 251 (48kHz · 126kbps · 2.5MB)"
+        },
+        {
+          "rank": 9,
+          "id": "WNzTSVc9m08",
+          "artist": "Tate McRae",
+          "title": "NOBODY'S GIRL",
+          "distributor": "RCA Records Label",
+          "duration": "2:49",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.6MB)"
+        },
+        {
+          "rank": 10,
+          "id": "qz6hApXSHAM",
+          "artist": "SIENNA SPIRO",
+          "title": "Material Lover",
+          "distributor": "Universal Music Group",
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
+        },
+        {
+          "rank": 11,
+          "id": "a4tdS3IB294",
+          "artist": "Malcolm Todd",
+          "title": "Earrings",
+          "distributor": "MalcolmToddVEVO",
+          "duration": "2:32",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.4MB)"
+        },
+        {
+          "rank": 12,
+          "id": "dB-DrGg63Yw",
+          "artist": "Dominic Fike",
+          "title": "White Keys",
+          "distributor": "Columbia",
+          "duration": "2:25",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.3MB)"
+        },
+        {
+          "rank": 13,
+          "id": "te5HZ-zf198",
+          "artist": "Sonny Fodera & Libianca",
+          "title": "Let Me be in Your Arms",
+          "distributor": "Solotoko",
+          "duration": "3:14",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 14,
+          "id": "rBhjb66Q2xw",
+          "artist": "Tyla feat. Zara Larsson",
+          "title": "SHE DID IT AGAIN",
+          "distributor": "FAX Records/Epic",
+          "duration": "3:34",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.5MB)"
+        },
+        {
+          "rank": 15,
+          "id": "8SJb6cqovXk",
+          "artist": "FLO",
+          "title": "Leak It",
+          "distributor": "Universal Music Group",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.9MB)"
+        },
+        {
+          "rank": 16,
+          "id": "kszGYyiVDXE",
+          "artist": "Niall Horan",
+          "title": "Dinner Party",
+          "distributor": "Universal Music Group",
+          "duration": "2:35",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 2.4MB)"
+        },
+        {
+          "rank": 17,
+          "id": "vJ61uqmeVV4",
+          "artist": "Teddy Swims",
+          "title": "Mr. Know It All",
+          "distributor": "Teddy Swims",
+          "duration": "3:43",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 3.7MB)"
+        },
+        {
+          "rank": 18,
+          "id": "hLWLS-Csppw",
+          "artist": "Lewis Capaldi",
+          "title": "Stay Love",
+          "distributor": "LewisCapaldiVEVO",
+          "duration": "3:27",
+          "audioSpec": "opus 251 (48kHz · 144kbps · 3.5MB)"
+        },
+        {
+          "rank": 19,
+          "id": "9iN4RlmISdU",
+          "artist": "Lola Young",
+          "title": "From Down Here",
+          "distributor": "Universal Music Group",
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.8MB)"
+        },
+        {
+          "rank": 20,
+          "id": "N4CDC8d8jiI",
+          "artist": "Lana del Rey",
+          "title": "First Light",
+          "distributor": "Universal Music Group",
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.1MB)"
+        },
+        {
+          "rank": 21,
+          "id": "yufpDngWvhw",
+          "artist": "SIENNA SPIRO",
+          "title": "The Visitor",
+          "distributor": "Universal Music Group",
+          "duration": "3:49",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.7MB)"
+        },
+        {
+          "rank": 22,
+          "id": "9lW02FF8o-8",
+          "artist": "Gracie Abrams",
+          "title": "Hit the Wall",
+          "distributor": "Universal Music Group",
+          "duration": "3:15",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.0MB)"
+        },
+        {
+          "rank": 23,
+          "id": "iMI2LtG5IrA",
+          "artist": "Olivia Dean",
+          "title": "Baby Steps",
+          "distributor": "Universal Music Group",
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
+        },
+        {
+          "rank": 24,
+          "id": "Lf9OgcXV5cE",
+          "artist": "Justin Bieber & Nicki Minaj",
+          "title": "Beauty and a Beat (Album Version)",
+          "distributor": "JustinBieberVEVO",
+          "duration": "3:49",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.7MB)"
+        },
+        {
+          "rank": 25,
+          "id": "x2XaSd6Bk6E",
+          "artist": "Jennifer Lopez, David Guetta",
+          "title": "Save Me Tonight",
+          "distributor": "Warner Records",
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
+        },
+        {
+          "rank": 26,
+          "id": "ISkUcBd6dFk",
+          "artist": "Duran Duran, Nile Rodgers",
+          "title": "Free to Love",
+          "distributor": "The Orchard Enterprises",
+          "duration": "3:06",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.9MB)"
+        },
+        {
+          "rank": 27,
+          "id": "BD6TsB5EvGo",
+          "artist": "The Chemical Brothers",
+          "title": "Go (Radio Edit)",
+          "distributor": "Universal Music Group",
+          "duration": "3:35",
+          "audioSpec": "opus 251 (48kHz · 127kbps · 3.2MB)"
+        },
+        {
+          "rank": 28,
+          "id": "pSvsH1MTMsU",
+          "artist": "KATSEYE",
+          "title": "PINKY UP (Clean Edit)",
+          "distributor": "Universal Music Group",
+          "duration": "2:12",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.1MB)"
+        },
+        {
+          "rank": 29,
+          "id": "pSSCuJg53mI",
+          "artist": "Holly Humberstone",
+          "title": "Cruel World",
+          "distributor": "Universal Music Group",
+          "duration": "3:27",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.2MB)"
+        },
+        {
+          "rank": 30,
+          "id": "DgoHUxxrgH8",
+          "artist": "Conan Gray",
+          "title": "Door",
+          "distributor": "Universal Music Group",
+          "duration": "3:55",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.8MB)"
+        },
+        {
+          "rank": 31,
+          "id": "LOcu5aWIWIg",
+          "artist": "Niall Horan",
+          "title": "Little More Time",
+          "distributor": "Universal Music Group",
+          "duration": "3:39",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.4MB)"
+        },
+        {
+          "rank": 32,
+          "id": "vJbXZ8MgDuw",
+          "artist": "Take That",
+          "title": "You're a Superstar",
+          "distributor": "Universal Music Group",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
+        },
+        {
+          "rank": 33,
+          "id": "E2iibhohazA",
+          "artist": "The Script",
+          "title": "Man in the Arena",
+          "distributor": "BMG Rights Management (UK) Ltd",
+          "duration": "3:35",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.3MB)"
+        },
+        {
+          "rank": 34,
+          "id": "Q-o8icwaux4",
+          "artist": "Westlife",
+          "title": "Your Love Amazes Me",
+          "distributor": "Sony Music UK",
+          "duration": "2:52",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.7MB)"
+        },
+        {
+          "rank": 35,
+          "id": "hXugP2CqkYw",
+          "artist": "Jessie Ware",
+          "title": "Automatic",
+          "distributor": "Universal Music Group",
+          "duration": "2:58",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.8MB)"
+        },
+        {
+          "rank": 36,
+          "id": "UigGU6aQ_Jw",
+          "artist": "Kacey Musgraves",
+          "title": "Dry Spell",
+          "distributor": "Universal Music Group",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.3MB)"
+        },
+        {
+          "rank": 37,
+          "id": "l7dmlA5W4vg",
+          "artist": "Luke Combs",
+          "title": "Be by You",
+          "distributor": "Columbia Nashville",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 145kbps · 3.4MB)"
+        },
+        {
+          "rank": 38,
+          "id": "OTBY7wo4LuE",
+          "artist": "Ella Langley and Morgan Wallen",
+          "title": "I Can't Love You Anymore",
+          "distributor": "SAWGOD/Columbia",
+          "duration": "3:49",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.8MB)"
+        },
+        {
+          "rank": 39,
+          "id": "vlBJyCxW9oc",
+          "artist": "Shania Twain",
+          "title": "Dirty Rosie",
+          "distributor": "Universal Music Group",
+          "duration": "2:47",
+          "audioSpec": "opus 251 (48kHz · 127kbps · 2.5MB)"
+        },
+        {
+          "rank": 40,
+          "id": "hflSrbKrVCs",
+          "artist": "The Rolling Stones",
+          "title": "In the Stars",
+          "distributor": "Universal Music Group",
+          "duration": "4:14",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.9MB)"
+        },
+        {
+          "rank": 41,
+          "id": "4tXkyuwgIJs",
+          "artist": "Paul McCartney",
+          "title": "Days We Left Behind",
+          "distributor": "Universal Music Group",
+          "duration": "3:19",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.2MB)"
         }
       ]
     }

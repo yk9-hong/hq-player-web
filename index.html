@@ -920,7 +920,7 @@
 
     <!-- 최초 실행 시 1회 표시되는 유튜브 360p 화질 고정 안내 (기본 1:1 및 16:9 화면 공통 적용) -->
     <div id="quality-guide-bar" class="notice" style="display:none;">
-      <strong>초기 화질 360p 설정 안내 (최초 1회):</strong> 첫 곡 재생 후 영상 화면의 <strong>⚙️(톱니바퀴) → 화질 → 360p</strong>를 한 번 선택해 주세요. 한 번만 선택하면 <strong>기본(1:1) 화면과 16:9 화면 모두에 360p가 공통으로 저장·유지</strong>되며 오디오는 최고 음질(<code>opus 251</code>)로 재생됩니다.
+      <strong>초기 화질 360p 설정 안내 (최초 1회):</strong> 첫 곡 재생 후 영상 화면의 <strong>⚙️(톱니바퀴) → 화질 → 360p</strong>를 한 번 선택해 주세요. 한 번만 선택하면 <strong>기본(16:9) 화면과 1:1 화면 모두에 360p가 공통으로 저장·유지</strong>되며 오디오는 최고 음질(<code>opus 251</code>)로 재생됩니다.
       <div style="margin-top:8px;">
         <button id="quality-guide-close-btn" type="button" class="btn-primary" style="width:100%;">확인 · 다시 보지 않기</button>
       </div>
@@ -933,7 +933,7 @@
 
     <!-- 임베드 플레이어 영역 (정적 폴백 내장 -> JS 실행 시 환경에 맞게 마운트) -->
     <div class="card">
-      <div id="player-mount" class="player-wrap">
+      <div id="player-mount" class="player-wrap wide">
         <div class="fallback-stage">
           <div class="fallback-content">
             <div class="fallback-title">유튜브 연속 재생 바로가기</div>
@@ -949,7 +949,7 @@
           <div id="now-title" class="now-title">1위. 꿈꾸던 어른이 되었나요?</div>
           <div class="now-actions">
             <span id="vq-badge" class="vq-badge" title="현재 유튜브 영상 재생 화질">화질 대기</span>
-            <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" aria-pressed="false" title="플레이어 영상 비율 전환 (기본 1:1 224px 저데이터 뷰 ↔ 16:9)">16:9 화면</button>
+            <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" title="현재 16:9 화면 (클릭 시 1:1 화면으로 전환)" aria-label="현재 16:9 화면, 클릭 시 1:1 화면으로 전환">16:9 화면</button>
           </div>
         </div>
         <div id="now-sub" class="now-sub">머무르 (MEOMURU) · 3:28 · <span class="now-codec">opus 251 (48kHz · 135kbps · 3.3MB)</span></div>
@@ -1770,6 +1770,7 @@
       const CHART_STORAGE_KEY = "hq_selected_chart_v1";
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
       const QUALITY_GUIDE_KEY = "hq_quality_guide_done_v1";
+      const ASPECT_STORAGE_KEY = "hq_player_aspect_v1";
       const QUALITY_LABELS = {
         tiny: "144p",
         small: "240p",
@@ -3093,8 +3094,9 @@
         const iframe = document.createElement("iframe");
         iframe.id = "yt-player";
         iframe.title = "YouTube Art Track Player";
-        iframe.width = "224";
-        iframe.height = "224";
+        const isWideNow = playerMountEl.classList.contains("wide");
+        iframe.width = isWideNow ? "360" : "224";
+        iframe.height = isWideNow ? "203" : "224";
         iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
         iframe.setAttribute(
           "allow",
@@ -3296,12 +3298,40 @@
         }
       });
 
+      function applyPlayerAspect(mode, persist) {
+        const nextMode = mode === "1:1" ? "1:1" : "16:9";
+        const isWide = nextMode === "16:9";
+        playerMountEl.classList.toggle("wide", isWide);
+        if (sizeToggleBtn) {
+          sizeToggleBtn.textContent = isWide ? "16:9 화면" : "1:1 화면";
+          sizeToggleBtn.classList.toggle("active", !isWide);
+          const tip = isWide
+            ? "현재 16:9 화면 (클릭 시 1:1 화면으로 전환)"
+            : "현재 1:1 화면 (클릭 시 16:9 화면으로 전환)";
+          sizeToggleBtn.setAttribute("title", tip);
+          sizeToggleBtn.setAttribute("aria-label", tip);
+        }
+        const ytIframe = document.getElementById("yt-player");
+        if (ytIframe) {
+          ytIframe.width = isWide ? "360" : "224";
+          ytIframe.height = isWide ? "203" : "224";
+        }
+        if (persist) {
+          try {
+            window.localStorage.setItem(ASPECT_STORAGE_KEY, nextMode);
+          } catch (_) {}
+        }
+      }
+
+      let savedAspectMode = "16:9";
+      try {
+        savedAspectMode = window.localStorage.getItem(ASPECT_STORAGE_KEY) || "16:9";
+      } catch (_) {}
+      applyPlayerAspect(savedAspectMode === "1:1" ? "1:1" : "16:9", false);
+
       if (sizeToggleBtn) {
         sizeToggleBtn.addEventListener("click", () => {
-          const isWide = playerMountEl.classList.toggle("wide");
-          sizeToggleBtn.classList.toggle("active", isWide);
-          sizeToggleBtn.setAttribute("aria-pressed", isWide ? "true" : "false");
-          sizeToggleBtn.textContent = isWide ? "1:1 화면" : "16:9 화면";
+          applyPlayerAspect(playerMountEl.classList.contains("wide") ? "1:1" : "16:9", true);
         });
       }
 

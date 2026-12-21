@@ -126,6 +126,16 @@
       text-overflow: ellipsis;
       min-width: 0;
       flex: 1;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .header h1:active {
+      opacity: 0.78;
+    }
+    .header h1:focus-visible {
+      outline: 1px solid var(--accent);
+      border-radius: 6px;
     }
     .header-controls {
       display: flex;
@@ -850,10 +860,12 @@
       background: #1e2430;
       color: var(--text);
       border: 1px solid #39445a;
-      border-radius: 999px;
+      border-radius: 16px;
       padding: 10px 16px;
       font-size: 12.5px;
       font-weight: 600;
+      line-height: 1.45;
+      white-space: pre-line;
       z-index: 80;
       opacity: 0;
       pointer-events: none;
@@ -871,7 +883,7 @@
   <div class="app">
     <div class="top-pane">
       <div class="header">
-        <h1 id="page-heading">고음질 차트 플레이어</h1>
+        <h1 id="page-heading" role="button" tabindex="0" title="버전 및 제작자 정보 보기">고음질 차트 플레이어</h1>
         <div class="header-controls">
           <select id="chart-select" class="chart-select" aria-label="차트 선택">
             <option value="default">기본 TOP 30</option>
@@ -918,9 +930,9 @@
       </div>
     </div>
 
-    <!-- 최초 실행 시 1회 표시되는 유튜브 360p 화질 고정 안내 (기본 1:1 및 16:9 화면 공통 적용) -->
+    <!-- 웹/PWA(및 앱 무광고 OFF·구버전)에서 최초 1회 표시되는 고음질 · 데이터 절약 안내 (Android 앱 v1.0.6+ 자동 360p 적용 시 자동 생략) -->
     <div id="quality-guide-bar" class="notice" style="display:none;">
-      <strong>초기 화질 360p 설정 안내 (최초 1회):</strong> 첫 곡 재생 후 영상 화면의 <strong>⚙️(톱니바퀴) → 화질 → 360p</strong>를 한 번 선택해 주세요. 한 번만 선택하면 <strong>기본(16:9) 화면과 1:1 화면 모두에 360p가 공통으로 저장·유지</strong>되며 오디오는 최고 음질(<code>opus 251</code>)로 재생됩니다.
+      <strong>고음질 · 데이터 절약 안내:</strong> 영상 화질을 낮춰도 오디오는 최고 음질(<code>opus 251</code>)로 동일하게 제공됩니다. 데이터 절약을 위해 영상 화질은 <strong>360p를 권장</strong>합니다(영상 화면의 <strong>⚙️(톱니바퀴) → 화질</strong>에서 확인·변경 가능).
       <div style="margin-top:8px;">
         <button id="quality-guide-close-btn" type="button" class="btn-primary" style="width:100%;">확인 · 다시 보지 않기</button>
       </div>
@@ -1771,6 +1783,9 @@
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
       const QUALITY_GUIDE_KEY = "hq_quality_guide_done_v1";
       const ASPECT_STORAGE_KEY = "hq_player_aspect_v1";
+      const WEB_APP_VERSION = "v1.0.6";
+      const WEB_BUILD_DATE = "2026.12.21";
+      const APP_CREATOR = "yk9-hong";
       const QUALITY_LABELS = {
         tiny: "144p",
         small: "240p",
@@ -3758,13 +3773,29 @@
         document.documentElement.classList.toggle("has-top-notice", anyNoticeVisible);
       }
 
-      if (qualityGuideBarEl) {
+      function hasAndroidAuto360p() {
+        const bridge = window.AndroidPlayerBridge;
+        const installed = getInstalledAndroidVersion();
+        if (!bridge || !installed || installed.code < 7) return false;
+        if (typeof bridge.isAdPocEnabled !== "function") return true;
+        try {
+          return Boolean(bridge.isAdPocEnabled());
+        } catch (_) {
+          return false;
+        }
+      }
+
+      function syncQualityGuideUi() {
+        if (!qualityGuideBarEl) return;
         let guideDone = false;
         try {
           guideDone = window.localStorage.getItem(QUALITY_GUIDE_KEY) === "1";
         } catch (_) {}
-        qualityGuideBarEl.style.display = isHttpOrigin && !guideDone ? "block" : "none";
+        const shouldShow = isHttpOrigin && !guideDone && !hasAndroidAuto360p();
+        qualityGuideBarEl.style.display = shouldShow ? "block" : "none";
       }
+
+      syncQualityGuideUi();
       if (qualityGuideCloseBtn && qualityGuideBarEl) {
         qualityGuideCloseBtn.addEventListener("click", () => {
           try {
@@ -3772,6 +3803,34 @@
           } catch (_) {}
           qualityGuideBarEl.style.display = "none";
           syncTopNoticeLayout();
+        });
+      }
+
+      function showAppInfoToast() {
+        const installed = getInstalledAndroidVersion();
+        const msg = installed
+          ? "고음질 차트 플레이어 · App v" +
+            installed.name.replace(/^v/i, "") +
+            " (Web " +
+            WEB_BUILD_DATE +
+            ")\n제작: " +
+            APP_CREATOR
+          : "고음질 차트 플레이어 · Web " +
+            WEB_APP_VERSION +
+            " (" +
+            WEB_BUILD_DATE +
+            ")\n제작: " +
+            APP_CREATOR;
+        showToast(msg, 3000);
+      }
+
+      if (pageHeadingEl) {
+        pageHeadingEl.addEventListener("click", showAppInfoToast);
+        pageHeadingEl.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            showAppInfoToast();
+          }
         });
       }
 
@@ -3795,6 +3854,7 @@
           }
           androidBgBarEl.style.display = showNotice ? "block" : "none";
         }
+        syncQualityGuideUi();
         syncTopNoticeLayout();
         if (hasBridge) {
           checkLatestApkRelease(false);

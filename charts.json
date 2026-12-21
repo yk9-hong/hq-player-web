@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:12:24+09:00",
+  "updatedAt": "2026-12-22T06:40:29+09:00",
   "date": "2026-12-22",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -288,7 +288,7 @@
       "label": "Melon HOT 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "updatedAt": "2026-12-22T06:40:29+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -405,7 +405,7 @@
           "title": "푸른 하늘에 단비",
           "distributor": "PLAVE 플레이브",
           "duration": "3:38",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.5MB)"
+          "audioSpec": ""
         },
         {
           "rank": 14,
@@ -418,12 +418,12 @@
         },
         {
           "rank": 15,
-          "id": "GBRzoOeHV9c",
+          "id": "MLQoJJtvXeQ",
           "artist": "PLAVE",
           "title": "Rewind",
-          "distributor": "PLAVE 플레이브",
+          "distributor": "YG PLUS",
           "duration": "2:40",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 2.6MB)"
+          "audioSpec": ""
         },
         {
           "rank": 16,
@@ -432,7 +432,7 @@
           "title": "연애세포 (恋愛細胞)",
           "distributor": "ISEGYE IDOL",
           "duration": "2:54",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 2.8MB)"
+          "audioSpec": ""
         },
         {
           "rank": 17,
@@ -549,7 +549,7 @@
           "title": "CRASH",
           "distributor": "ALLDAY PROJECT",
           "duration": "2:54",
-          "audioSpec": "opus 251 (48kHz · 128kbps · 2.6MB)"
+          "audioSpec": ""
         },
         {
           "rank": 30,
@@ -567,7 +567,7 @@
       "label": "YT Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "updatedAt": "2026-12-22T06:40:29+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -618,7 +618,7 @@
           "rank": 6,
           "id": "12s3TIigzeI",
           "artist": "CODE KUNST",
-          "title": "Love is Blind",
+          "title": "Love is Blind (feat. Jung Kook)",
           "distributor": "Kakao Entertainment",
           "duration": "3:18",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
@@ -663,7 +663,7 @@
           "rank": 11,
           "id": "hmzlgMhbefo",
           "artist": "Aiobahn",
-          "title": "DEMON'S SHOT",
+          "title": "DEMON'S SHOT (feat. DEMONDICE)",
           "distributor": "avex trax",
           "duration": "4:16",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.9MB)"
@@ -724,12 +724,12 @@
         },
         {
           "rank": 18,
-          "id": "EAnOKe_B4k8",
+          "id": "za0moRpUMVY",
           "artist": "IVE",
           "title": "Looks Can Kill",
-          "distributor": "Kakao Entertainment",
+          "distributor": "The Orchard Enterprises",
           "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
+          "audioSpec": ""
         },
         {
           "rank": 19,
@@ -753,7 +753,7 @@
           "rank": 21,
           "id": "bB8rDZPNjyI",
           "artist": "Crush",
-          "title": "seesaw",
+          "title": "seesaw (feat. IU)",
           "distributor": "Kakao Entertainment",
           "duration": "3:01",
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
@@ -771,7 +771,7 @@
           "rank": 23,
           "id": "v8mCh6TZfEU",
           "artist": "Jinyoung",
-          "title": "One-sided love",
+          "title": "One-sided love (feat. Choi Yu Ree)",
           "distributor": "Kakao Entertainment",
           "duration": "3:16",
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
@@ -846,7 +846,7 @@
       "label": "YT Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T03:51:43+09:00",
+      "updatedAt": "2026-12-22T06:40:29+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -906,7 +906,7 @@
           "rank": 7,
           "id": "vUw0fWWWP1Y",
           "artist": "Justice",
-          "title": "Flower In A Hurricane",
+          "title": "Flower In A Hurricane (feat. Tame Impala, SZA & King Lizard Wizard)",
           "distributor": "Atlantic Records",
           "duration": "3:42",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.5MB)"
@@ -1032,7 +1032,7 @@
           "rank": 21,
           "id": "YxyHh1llzH8",
           "artist": "Belly Gang Kushington",
-          "title": "WTF GOIN",
+          "title": "WTF GOIN (feat. 21 Savage)",
           "distributor": "The Orchard Enterprises",
           "duration": "3:05",
           "audioSpec": "opus 251 (48kHz · 121kbps · 2.7MB)"
@@ -1095,7 +1095,7 @@
           "rank": 28,
           "id": "a1pWN2ixeVY",
           "artist": "P!nk",
-          "title": "Just Give Me A Reason",
+          "title": "Just Give Me A Reason (feat. Nate Ruess)",
           "distributor": "RCA Records Label",
           "duration": "4:03",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.8MB)"
@@ -1104,7 +1104,7 @@
           "rank": 29,
           "id": "G_FNGJeAWlk",
           "artist": "Jamie Miller",
-          "title": "Babydoll",
+          "title": "Babydoll (feat. Antonio Cipriano)",
           "distributor": "Universal Music Group",
           "duration": "2:59",
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "updatedAt": "2026-12-22T06:40:29+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1174,21 +1174,21 @@
         },
         {
           "rank": 6,
-          "id": "CHBGHjOWnm4",
-          "artist": "머무르",
-          "title": "꿈꾸던 어른이 되었나요?",
-          "distributor": "ALOADED AB",
-          "duration": "4:09",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
-        },
-        {
-          "rank": 7,
           "id": "CqQJVpO5vbQ",
           "artist": "검정치마",
           "title": "Ling Ling",
           "distributor": "Genie Music",
           "duration": "3:49",
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
+        },
+        {
+          "rank": 7,
+          "id": "CHBGHjOWnm4",
+          "artist": "머무르",
+          "title": "꿈꾸던 어른이 되었나요?",
+          "distributor": "ALOADED AB",
+          "duration": "4:09",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
         },
         {
           "rank": 8,
@@ -1201,21 +1201,21 @@
         },
         {
           "rank": 9,
-          "id": "hGqYdubpcCM",
-          "artist": "NMIXX",
-          "title": "Heavy Serenade",
-          "distributor": "JYP Entertainment Corporation",
-          "duration": "3:00",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
-        },
-        {
-          "rank": 10,
           "id": "CgmGJZjLmes",
           "artist": "팀",
           "title": "사랑한 만큼",
           "distributor": "MUSIC&NEW",
           "duration": "4:42",
           "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
+        },
+        {
+          "rank": 10,
+          "id": "hGqYdubpcCM",
+          "artist": "NMIXX",
+          "title": "Heavy Serenade",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
         },
         {
           "rank": 11,
@@ -1264,6 +1264,15 @@
         },
         {
           "rank": 16,
+          "id": "-_r_Y5nuHlo",
+          "artist": "검정치마",
+          "title": "한시 오분 (1:05)",
+          "distributor": "YG PLUS",
+          "duration": "4:00",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
+        },
+        {
+          "rank": 17,
           "id": "fKUKduhTP9I",
           "artist": "코드 쿤스트 & DPR IAN",
           "title": "Prankstar",
@@ -1272,7 +1281,7 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "id": "1uDzUPzS2w8",
           "artist": "리센느",
           "title": "LOVE ATTACK",
@@ -1281,22 +1290,13 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "id": "XDzGoMtSqZA",
           "artist": "아일릿",
           "title": "It's Me",
           "distributor": "BELIFT LAB",
           "duration": "2:19",
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
-        },
-        {
-          "rank": 19,
-          "id": "-_r_Y5nuHlo",
-          "artist": "검정치마",
-          "title": "한시 오분 (1:05)",
-          "distributor": "YG PLUS",
-          "duration": "4:00",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
           "rank": 20,
@@ -1372,6 +1372,15 @@
         },
         {
           "rank": 28,
+          "id": "PGADim6UzHE",
+          "artist": "검정치마",
+          "title": "Antifreeze",
+          "distributor": "YG PLUS",
+          "duration": "4:04",
+          "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
+        },
+        {
+          "rank": 29,
           "id": "ZrPE-8vPPRQ",
           "artist": "EXO",
           "title": "첫 눈",
@@ -1380,22 +1389,13 @@
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "id": "jWYFI10cZfw",
           "artist": "최유리",
           "title": "생각을 멈추다 보면",
           "distributor": "NHN BUGS",
           "duration": "3:17",
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
-        },
-        {
-          "rank": 30,
-          "id": "5USBozeR4eg",
-          "artist": "정승환",
-          "title": "눈사람",
-          "distributor": "Loen Entertainment Inc",
-          "duration": "3:57",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.8MB)"
         }
       ]
     },
@@ -1404,7 +1404,7 @@
       "label": "Apple Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T03:51:43+09:00",
+      "updatedAt": "2026-12-22T06:40:29+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1489,21 +1489,21 @@
         },
         {
           "rank": 10,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas (Single Version)",
-          "distributor": "Epic",
-          "duration": "4:47",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
-        },
-        {
-          "rank": 11,
           "id": "2pPhuG_VJgA",
           "artist": "Jonas Brothers",
           "title": "Like It's Christmas",
           "distributor": "Universal Music Group",
           "duration": "3:21",
           "audioSpec": "opus 251 (48kHz · 140kbps · 3.3MB)"
+        },
+        {
+          "rank": 11,
+          "id": "MLrx0P8p_s8",
+          "artist": "Wham!",
+          "title": "Last Christmas (Single Version)",
+          "distributor": "Epic",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
           "rank": 12,
@@ -1534,21 +1534,21 @@
         },
         {
           "rank": 15,
-          "id": "RQIhtiP2iRc",
-          "artist": "Justin Bieber",
-          "title": "Mistletoe",
-          "distributor": "Universal Music Group",
-          "duration": "3:04",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
-        },
-        {
-          "rank": 16,
           "id": "5LUfDEATQHM",
           "artist": "Eagles",
           "title": "Please Come Home for Christmas",
           "distributor": "Rhino/Elektra",
           "duration": "3:00",
           "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
+        },
+        {
+          "rank": 16,
+          "id": "RQIhtiP2iRc",
+          "artist": "Justin Bieber",
+          "title": "Mistletoe",
+          "distributor": "Universal Music Group",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 17,
@@ -1579,15 +1579,6 @@
         },
         {
           "rank": 20,
-          "id": "SRTNVzeiqUk",
-          "artist": "Chuck Berry",
-          "title": "Run Rudolph Run",
-          "distributor": "recordJet",
-          "duration": "2:44",
-          "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
-        },
-        {
-          "rank": 21,
           "id": "5iASnv_6qDg",
           "artist": "Dan + Shay",
           "title": "Officially Christmas",
@@ -1596,22 +1587,31 @@
           "audioSpec": "opus 251 (48kHz · 136kbps · 2.9MB)"
         },
         {
-          "rank": 22,
-          "id": "as5K53VFLzc",
-          "artist": "Eartha Kitt",
-          "title": "Santa Baby",
-          "distributor": "RCA Records Label",
-          "duration": "3:26",
-          "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
+          "rank": 21,
+          "id": "SRTNVzeiqUk",
+          "artist": "Chuck Berry",
+          "title": "Run Rudolph Run",
+          "distributor": "recordJet",
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "id": "Wi4sYuhpeEw",
           "artist": "Stevie Wonder",
           "title": "What Christmas Means To Me",
           "distributor": "Universal Music Group",
           "duration": "2:28",
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
+        },
+        {
+          "rank": 23,
+          "id": "as5K53VFLzc",
+          "artist": "Eartha Kitt",
+          "title": "Santa Baby",
+          "distributor": "RCA Records Label",
+          "duration": "3:26",
+          "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
         },
         {
           "rank": 24,
@@ -1624,15 +1624,6 @@
         },
         {
           "rank": 25,
-          "id": "btxXtQPiYJk",
-          "artist": "Don Toliver",
-          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-          "distributor": "CactusJack/Donnway/ATL",
-          "duration": "3:08",
-          "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
-        },
-        {
-          "rank": 26,
           "id": "UF19hswQUq4",
           "artist": "Doris Day",
           "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
@@ -1641,13 +1632,22 @@
           "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "id": "7QxxwMsSGhM",
           "artist": "Taylor Swift",
           "title": "Christmas Tree Farm",
           "distributor": "Universal Music Group",
           "duration": "3:53",
           "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
+        },
+        {
+          "rank": 27,
+          "id": "btxXtQPiYJk",
+          "artist": "Don Toliver",
+          "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+          "distributor": "CactusJack/Donnway/ATL",
+          "duration": "3:08",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
         },
         {
           "rank": 28,
@@ -1660,21 +1660,21 @@
         },
         {
           "rank": 29,
-          "id": "8RMXigC_SNU",
-          "artist": "Lil Baby",
-          "title": "In A Minute",
+          "id": "BQrhDx4TQ1M",
+          "artist": "Katy Perry",
+          "title": "Cozy Little Christmas",
           "distributor": "Universal Music Group",
-          "duration": "3:21",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 3.4MB)"
+          "duration": "3:03",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
         },
         {
           "rank": 30,
-          "id": "IEwwQkqJbN8",
-          "artist": "Bing Crosby",
-          "title": "White Christmas",
-          "distributor": "The Orchard Enterprises",
-          "duration": "3:08",
-          "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
+          "id": "VcMWUArO8ak",
+          "artist": "Donny Hathaway",
+          "title": "This Christmas",
+          "distributor": "Atlantic Records",
+          "duration": "3:52",
+          "audioSpec": ""
         }
       ]
     },
@@ -1683,7 +1683,7 @@
       "label": "YT Music 감성적인 팝 클래식",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T04:12:24+09:00",
+      "updatedAt": "2026-12-22T06:40:29+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1854,7 +1854,7 @@
           "title": "Fun.: We Are Young ft. Janelle Monáe",
           "distributor": "Fueled By Ramen",
           "duration": "4:11",
-          "audioSpec": "opus 251 (48kHz · 126kbps · 3.8MB)"
+          "audioSpec": ""
         },
         {
           "rank": 20,
@@ -1876,6 +1876,15 @@
         },
         {
           "rank": 22,
+          "id": "6A3PMQA5c74",
+          "artist": "Hozier",
+          "title": "Take Me To Church",
+          "distributor": "Rubyworks",
+          "duration": "4:02",
+          "audioSpec": ""
+        },
+        {
+          "rank": 23,
           "id": "B1PIEMofJuQ",
           "artist": "Lana Del Rey",
           "title": "Summertime Sadness",
@@ -1884,7 +1893,7 @@
           "audioSpec": "opus 251 (48kHz · 126kbps · 4.0MB)"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "id": "LHBbWBX_azA",
           "artist": "Maroon 5",
           "title": "She Will Be Loved",
@@ -1893,7 +1902,7 @@
           "audioSpec": "opus 251 (48kHz · 141kbps · 4.3MB)"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "id": "dNOz_LUH770",
           "artist": "Jason Mraz",
           "title": "I'm Yours [4K Remaster]",
@@ -1902,7 +1911,7 @@
           "audioSpec": "opus 251 (48kHz · 121kbps · 3.5MB)"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "id": "uLL2xTK35Qc",
           "artist": "Taylor Swift",
           "title": "Lover",
@@ -1911,7 +1920,7 @@
           "audioSpec": "opus 251 (48kHz · 133kbps · 3.5MB)"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "id": "iGbPR36zGx4",
           "artist": "The Calling",
           "title": "Wherever You Will Go",
@@ -1920,7 +1929,7 @@
           "audioSpec": "opus 251 (48kHz · 137kbps · 3.4MB)"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "id": "leXaZhbBpjA",
           "artist": "Kelly Clarkson",
           "title": "Because Of You (Official HD Video)",
@@ -1929,7 +1938,7 @@
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.8MB)"
         },
         {
-          "rank": 28,
+          "rank": 29,
           "id": "rWIHds4pSQA",
           "artist": "Savage Garden",
           "title": "Truly Madly Deeply",
@@ -1938,22 +1947,13 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 4.5MB)"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "id": "9ep1pjnt2nI",
           "artist": "Avril Lavigne",
           "title": "When You're Gone",
           "distributor": "RCA Records Label",
           "duration": "4:01",
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.9MB)"
-        },
-        {
-          "rank": 30,
-          "id": "B8IuVzHy19o",
-          "artist": "Robbie Williams",
-          "title": "Feel",
-          "distributor": "Universal Music Group",
-          "duration": "4:24",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 4.3MB)"
         }
       ]
     },

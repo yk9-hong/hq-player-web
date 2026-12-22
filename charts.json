@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:59:59+09:00",
+  "updatedAt": "2026-12-22T18:51:12+09:00",
   "date": "2026-12-22",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -567,7 +567,7 @@
       "label": "YT Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T15:59:59+09:00",
+      "updatedAt": "2026-12-22T18:51:12+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -724,7 +724,7 @@
         },
         {
           "rank": 18,
-          "id": "rV-gewuig78",
+          "id": "za0moRpUMVY",
           "artist": "IVE",
           "title": "Looks Can Kill",
           "distributor": "The Orchard Enterprises",
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T15:59:59+09:00",
+      "updatedAt": "2026-12-22T18:51:12+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1174,21 +1174,21 @@
         },
         {
           "rank": 6,
-          "id": "CqQJVpO5vbQ",
-          "artist": "검정치마",
-          "title": "Ling Ling",
-          "distributor": "Genie Music",
-          "duration": "3:49",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
-        },
-        {
-          "rank": 7,
           "id": "CHBGHjOWnm4",
           "artist": "머무르",
           "title": "꿈꾸던 어른이 되었나요?",
           "distributor": "ALOADED AB",
           "duration": "4:09",
           "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
+        },
+        {
+          "rank": 7,
+          "id": "CqQJVpO5vbQ",
+          "artist": "검정치마",
+          "title": "Ling Ling",
+          "distributor": "Genie Music",
+          "duration": "3:49",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
         },
         {
           "rank": 8,
@@ -1246,24 +1246,6 @@
         },
         {
           "rank": 14,
-          "id": "z0em-2fqIZE",
-          "artist": "식케이 & 릴 모쉬핏",
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-          "distributor": "Kakao Entertainment",
-          "duration": "4:40",
-          "audioSpec": ""
-        },
-        {
-          "rank": 15,
-          "id": "-_r_Y5nuHlo",
-          "artist": "검정치마",
-          "title": "한시 오분 (1:05)",
-          "distributor": "YG PLUS",
-          "duration": "4:00",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
-        },
-        {
-          "rank": 16,
           "id": "nrBsmCzbE0U",
           "artist": "리센느",
           "title": "백화요란 (Inside Out)",
@@ -1272,16 +1254,25 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
         },
         {
-          "rank": 17,
-          "id": "InCd0ElKUAQ",
-          "artist": "최정철",
-          "title": "사랑은 왜 해",
-          "distributor": "Recording Industry Association of Korea",
-          "duration": "3:59",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
+          "rank": 15,
+          "id": "z0em-2fqIZE",
+          "artist": "식케이 & 릴 모쉬핏",
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "distributor": "Kakao Entertainment",
+          "duration": "4:40",
+          "audioSpec": ""
         },
         {
-          "rank": 18,
+          "rank": 16,
+          "id": "-_r_Y5nuHlo",
+          "artist": "검정치마",
+          "title": "한시 오분 (1:05)",
+          "distributor": "YG PLUS",
+          "duration": "4:00",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
+        },
+        {
+          "rank": 17,
           "id": "fKUKduhTP9I",
           "artist": "코드 쿤스트 & DPR IAN",
           "title": "Prankstar",
@@ -1290,7 +1281,7 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "1uDzUPzS2w8",
           "artist": "리센느",
           "title": "LOVE ATTACK",
@@ -1299,7 +1290,7 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "XDzGoMtSqZA",
           "artist": "아일릿",
           "title": "It's Me",
@@ -1308,22 +1299,31 @@
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
         },
         {
-          "rank": 21,
-          "id": "wKF-mcbwHjo",
-          "artist": "GOT7",
-          "title": "하지하지마",
-          "distributor": "JYP Entertainment Corporation",
-          "duration": "3:17",
-          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
+          "rank": 20,
+          "id": "InCd0ElKUAQ",
+          "artist": "최정철",
+          "title": "사랑은 왜 해",
+          "distributor": "Recording Industry Association of Korea",
+          "duration": "3:59",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Epic",
           "duration": "4:47",
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 22,
+          "id": "wKF-mcbwHjo",
+          "artist": "GOT7",
+          "title": "하지하지마",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
         },
         {
           "rank": 23,
@@ -1354,24 +1354,6 @@
         },
         {
           "rank": 26,
-          "id": "PGADim6UzHE",
-          "artist": "검정치마",
-          "title": "Antifreeze",
-          "distributor": "YG PLUS",
-          "duration": "4:04",
-          "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
-        },
-        {
-          "rank": 27,
-          "id": "5USBozeR4eg",
-          "artist": "정승환",
-          "title": "눈사람",
-          "distributor": "Loen Entertainment Inc",
-          "duration": "3:57",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.8MB)"
-        },
-        {
-          "rank": 28,
           "id": "jWYFI10cZfw",
           "artist": "최유리",
           "title": "생각을 멈추다 보면",
@@ -1380,7 +1362,7 @@
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
         },
         {
-          "rank": 29,
+          "rank": 27,
           "id": "5JkTq9rOYI8",
           "artist": "투모로우바이투게더",
           "title": "Angel Bite",
@@ -1389,13 +1371,31 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
         },
         {
+          "rank": 28,
+          "id": "5USBozeR4eg",
+          "artist": "정승환",
+          "title": "눈사람",
+          "distributor": "Loen Entertainment Inc",
+          "duration": "3:57",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.8MB)"
+        },
+        {
+          "rank": 29,
+          "id": "PGADim6UzHE",
+          "artist": "검정치마",
+          "title": "Antifreeze",
+          "distributor": "YG PLUS",
+          "duration": "4:04",
+          "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
+        },
+        {
           "rank": 30,
-          "id": "ZrPE-8vPPRQ",
-          "artist": "EXO",
-          "title": "첫 눈",
+          "id": "-ECJuQPvBYU",
+          "artist": "Hearts2Hearts",
+          "title": "Lemon Tang",
           "distributor": "SM Entertainment",
-          "duration": "3:28",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
+          "duration": "2:43",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
         }
       ]
     },
@@ -1404,7 +1404,7 @@
       "label": "Apple Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T15:59:59+09:00",
+      "updatedAt": "2026-12-22T18:51:12+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1507,21 +1507,21 @@
         },
         {
           "rank": 12,
-          "id": "EwntAXX9rGc",
-          "artist": "Elton John",
-          "title": "Step into Christmas",
-          "distributor": "Universal Music Group",
-          "duration": "4:30",
-          "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
-        },
-        {
-          "rank": 13,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Epic",
           "duration": "4:47",
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 13,
+          "id": "EwntAXX9rGc",
+          "artist": "Elton John",
+          "title": "Step into Christmas",
+          "distributor": "Universal Music Group",
+          "duration": "4:30",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
         },
         {
           "rank": 14,
@@ -1579,21 +1579,21 @@
         },
         {
           "rank": 20,
-          "id": "5iASnv_6qDg",
-          "artist": "Dan + Shay",
-          "title": "Officially Christmas",
-          "distributor": "Dan + Shay - Topic",
-          "duration": "2:59",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 2.9MB)"
-        },
-        {
-          "rank": 21,
           "id": "SRTNVzeiqUk",
           "artist": "Chuck Berry",
           "title": "Run Rudolph Run",
           "distributor": "recordJet",
           "duration": "2:44",
           "audioSpec": "opus 251 (48kHz · 105kbps · 2.1MB)"
+        },
+        {
+          "rank": 21,
+          "id": "5iASnv_6qDg",
+          "artist": "Dan + Shay",
+          "title": "Officially Christmas",
+          "distributor": "Dan + Shay - Topic",
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 2.9MB)"
         },
         {
           "rank": 22,
@@ -1624,21 +1624,21 @@
         },
         {
           "rank": 25,
-          "id": "7QxxwMsSGhM",
-          "artist": "Taylor Swift",
-          "title": "Christmas Tree Farm",
-          "distributor": "Universal Music Group",
-          "duration": "3:53",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
-        },
-        {
-          "rank": 26,
           "id": "UF19hswQUq4",
           "artist": "Doris Day",
           "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
           "distributor": "Legacy/Columbia",
           "duration": "2:37",
           "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
+        },
+        {
+          "rank": 26,
+          "id": "7QxxwMsSGhM",
+          "artist": "Taylor Swift",
+          "title": "Christmas Tree Farm",
+          "distributor": "Universal Music Group",
+          "duration": "3:53",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
         },
         {
           "rank": 27,
@@ -1651,30 +1651,30 @@
         },
         {
           "rank": 28,
-          "id": "foazQajBRIc",
-          "artist": "Gwen Stefani",
-          "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
-          "distributor": "Universal Music Group",
-          "duration": "2:37",
-          "audioSpec": ""
-        },
-        {
-          "rank": 29,
-          "id": "BQrhDx4TQ1M",
-          "artist": "Katy Perry",
-          "title": "Cozy Little Christmas",
-          "distributor": "Universal Music Group",
-          "duration": "3:03",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
-        },
-        {
-          "rank": 30,
           "id": "nYmPZrvThW8",
           "artist": "Jackson 5",
           "title": "Santa Claus Is Coming To Town",
           "distributor": "Universal Music Group",
           "duration": "2:25",
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
+        },
+        {
+          "rank": 29,
+          "id": "IEwwQkqJbN8",
+          "artist": "Bing Crosby",
+          "title": "White Christmas",
+          "distributor": "The Orchard Enterprises",
+          "duration": "3:08",
+          "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
+        },
+        {
+          "rank": 30,
+          "id": "foazQajBRIc",
+          "artist": "Gwen Stefani",
+          "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+          "distributor": "Universal Music Group",
+          "duration": "2:37",
+          "audioSpec": ""
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T21:56:15+09:00",
-  "date": "2026-12-23",
+  "updatedAt": "2026-12-24T00:49:15+09:00",
+  "date": "2026-12-24",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
   "charts": {
@@ -845,8 +845,8 @@
       "id": "ytm_us",
       "label": "YT Music 미국 Top 30",
       "refreshPolicy": "3h",
-      "updated": "2026-12-22",
-      "updatedAt": "2026-12-22T06:40:29+09:00",
+      "updated": "2026-12-24",
+      "updatedAt": "2026-12-24T00:49:15+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1113,8 +1113,8 @@
           "rank": 30,
           "id": "OzAmRkR33eo",
           "artist": "STELLA LEFTY",
-          "title": "Boston (Slowed)",
-          "distributor": "Atlantic Outpost",
+          "title": "Boston",
+          "distributor": "STELLA LEFTY - Topic",
           "duration": "2:51",
           "audioSpec": "opus 251 (48kHz · 147kbps · 3.0MB)"
         }

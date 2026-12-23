@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:50:00+09:00",
+  "updatedAt": "2026-12-24T06:38:47+09:00",
   "date": "2026-12-24",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -9,7 +9,7 @@
       "label": "Melon TOP 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-24",
-      "updatedAt": "2026-12-24T03:50:00+09:00",
+      "updatedAt": "2026-12-24T06:38:47+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -193,21 +193,21 @@
         },
         {
           "rank": 21,
-          "id": "KczYjTVrK_o",
-          "artist": "AKMU (악뮤)",
-          "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
-          "distributor": "YG Entertainment",
-          "duration": "4:51",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 4.9MB)"
-        },
-        {
-          "rank": 22,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
           "duration": "4:02",
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 22,
+          "id": "KczYjTVrK_o",
+          "artist": "AKMU (악뮤)",
+          "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+          "distributor": "YG Entertainment",
+          "duration": "4:51",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 4.9MB)"
         },
         {
           "rank": 23,
@@ -566,8 +566,8 @@
       "id": "ytm_kr",
       "label": "YT Music 한국 Top 30",
       "refreshPolicy": "3h",
-      "updated": "2026-12-23",
-      "updatedAt": "2026-12-23T18:51:18+09:00",
+      "updated": "2026-12-24",
+      "updatedAt": "2026-12-24T06:38:47+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -724,7 +724,7 @@
         },
         {
           "rank": 18,
-          "id": "za0moRpUMVY",
+          "id": "rV-gewuig78",
           "artist": "IVE",
           "title": "Looks Can Kill",
           "distributor": "The Orchard Enterprises",
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-24",
-      "updatedAt": "2026-12-24T03:50:00+09:00",
+      "updatedAt": "2026-12-24T06:38:47+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1174,21 +1174,21 @@
         },
         {
           "rank": 6,
-          "id": "CHBGHjOWnm4",
-          "artist": "머무르",
-          "title": "꿈꾸던 어른이 되었나요?",
-          "distributor": "ALOADED AB",
-          "duration": "4:09",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
-        },
-        {
-          "rank": 7,
           "id": "CqQJVpO5vbQ",
           "artist": "검정치마",
           "title": "Ling Ling",
           "distributor": "Genie Music",
           "duration": "3:49",
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
+        },
+        {
+          "rank": 7,
+          "id": "CHBGHjOWnm4",
+          "artist": "머무르",
+          "title": "꿈꾸던 어른이 되었나요?",
+          "distributor": "ALOADED AB",
+          "duration": "4:09",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
         },
         {
           "rank": 8,
@@ -1246,24 +1246,6 @@
         },
         {
           "rank": 14,
-          "id": "1uDzUPzS2w8",
-          "artist": "리센느",
-          "title": "LOVE ATTACK",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
-        },
-        {
-          "rank": 15,
-          "id": "nrBsmCzbE0U",
-          "artist": "리센느",
-          "title": "백화요란 (Inside Out)",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:31",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
-        },
-        {
-          "rank": 16,
           "id": "-_r_Y5nuHlo",
           "artist": "검정치마",
           "title": "한시 오분 (1:05)",
@@ -1272,25 +1254,34 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
+          "rank": 15,
+          "id": "1uDzUPzS2w8",
+          "artist": "리센느",
+          "title": "LOVE ATTACK",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
+        },
+        {
+          "rank": 16,
+          "id": "nrBsmCzbE0U",
+          "artist": "리센느",
+          "title": "백화요란 (Inside Out)",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:31",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
+        },
+        {
           "rank": 17,
-          "id": "XDzGoMtSqZA",
-          "artist": "아일릿",
-          "title": "It's Me",
-          "distributor": "BELIFT LAB",
-          "duration": "2:19",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
+          "id": "InCd0ElKUAQ",
+          "artist": "최정철",
+          "title": "사랑은 왜 해",
+          "distributor": "Recording Industry Association of Korea",
+          "duration": "3:59",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
         },
         {
           "rank": 18,
-          "id": "fKUKduhTP9I",
-          "artist": "코드 쿤스트 & DPR IAN",
-          "title": "Prankstar",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:58",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
-        },
-        {
-          "rank": 19,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
@@ -1299,22 +1290,31 @@
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
+          "rank": 19,
+          "id": "fKUKduhTP9I",
+          "artist": "코드 쿤스트 & DPR IAN",
+          "title": "Prankstar",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
           "rank": 20,
+          "id": "XDzGoMtSqZA",
+          "artist": "아일릿",
+          "title": "It's Me",
+          "distributor": "BELIFT LAB",
+          "duration": "2:19",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
+        },
+        {
+          "rank": 21,
           "id": "z0em-2fqIZE",
           "artist": "식케이 & 릴 모쉬핏",
           "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
           "distributor": "Kakao Entertainment",
           "duration": "4:40",
           "audioSpec": ""
-        },
-        {
-          "rank": 21,
-          "id": "InCd0ElKUAQ",
-          "artist": "최정철",
-          "title": "사랑은 왜 해",
-          "distributor": "Recording Industry Association of Korea",
-          "duration": "3:59",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
         },
         {
           "rank": 22,
@@ -1363,6 +1363,24 @@
         },
         {
           "rank": 27,
+          "id": "ItlRNtYGrBQ",
+          "artist": "SIENNA SPIRO",
+          "title": "The End Of The World (From “Avengers: Doomsday”)",
+          "distributor": "Universal Music Group",
+          "duration": "2:51",
+          "audioSpec": ""
+        },
+        {
+          "rank": 28,
+          "id": "PGADim6UzHE",
+          "artist": "검정치마",
+          "title": "Antifreeze",
+          "distributor": "YG PLUS",
+          "duration": "4:04",
+          "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
+        },
+        {
+          "rank": 29,
           "id": "jWYFI10cZfw",
           "artist": "최유리",
           "title": "생각을 멈추다 보면",
@@ -1371,31 +1389,13 @@
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
         },
         {
-          "rank": 28,
+          "rank": 30,
           "id": "-ECJuQPvBYU",
           "artist": "Hearts2Hearts",
           "title": "Lemon Tang",
           "distributor": "SM Entertainment",
           "duration": "2:43",
           "audioSpec": "opus 251 (48kHz · 135kbps · 2.6MB)"
-        },
-        {
-          "rank": 29,
-          "id": "DWGROwMNFek",
-          "artist": "튜이드",
-          "title": "SUN KISS",
-          "distributor": "HYBE",
-          "duration": "3:01",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
-        },
-        {
-          "rank": 30,
-          "id": "PGADim6UzHE",
-          "artist": "검정치마",
-          "title": "Antifreeze",
-          "distributor": "YG PLUS",
-          "duration": "4:04",
-          "audioSpec": "opus 251 (48kHz · 123kbps · 3.6MB)"
         }
       ]
     },

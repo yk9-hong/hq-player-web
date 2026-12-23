@@ -17,9 +17,9 @@
     }
   ],
   "apk_release": {
-    "versionCode": 7,
-    "versionName": "1.0.6",
-    "note": "기본 화질 360p 자동 사전 설정(수동 변경 보존) 및 저데이터 스트리밍 최적화",
-    "downloadUrl": "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.6"
+    "versionCode": 8,
+    "versionName": "1.0.7",
+    "note": "무광고 ON 매 곡 버퍼링 지연 해소(fetch/XHR/ytcfg 프루닝·JSON 빈 응답·배속 폴백) 및 UI 개선",
+    "downloadUrl": "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.7"
   }
 }

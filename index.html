@@ -152,7 +152,7 @@
       background-repeat: no-repeat;
       background-position: right 11px center;
       color: var(--text);
-      border: 1px solid var(--border);
+      border: 1px solid var(--accent);
       border-radius: 8px;
       padding: 0 28px 0 11px;
       min-height: 44px;
@@ -642,14 +642,6 @@
       font-size: 12px;
       resize: vertical;
     }
-    .log {
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.5;
-      white-space: pre-line;
-      max-height: 150px;
-      overflow-y: auto;
-    }
     .drawer-backdrop {
       position: fixed;
       inset: 0;
@@ -922,11 +914,11 @@
     <!-- Android 앱 구버전 사용 시 표시되는 새 버전 업데이트 안내 배너 (일반 브라우저 및 최신 버전에서는 자동 숨김) -->
     <div id="apk-update-bar" class="notice notice-update" style="display:none;">
       <div>
-        <strong id="apk-update-title">새 앱 업데이트 (v1.0.6) 출시:</strong>
-        <span id="apk-update-note">기본 화질 360p 자동 사전 설정(수동 변경 보존) 및 저데이터 스트리밍 최적화</span>
+        <strong id="apk-update-title">새 앱 업데이트 (v1.0.7) 출시:</strong>
+        <span id="apk-update-note">무광고 ON 매 곡 버퍼링 지연 해소(fetch/XHR/ytcfg 프루닝·JSON 빈 응답·배속 폴백) 및 UI 개선</span>
       </div>
       <div class="notice-actions">
-        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.6" style="flex:1;">새 버전 다운로드 · 업데이트</a>
+        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.7" style="flex:1;">새 버전 다운로드 · 업데이트</a>
         <button id="apk-update-dismiss-btn" type="button" style="flex-shrink:0;">나중에</button>
       </div>
     </div>
@@ -967,7 +959,7 @@
       </div>
       <div class="now-playing">
         <div class="now-title-row">
-          <div id="now-title" class="now-title">1위. 꿈꾸던 어른이 되었나요?</div>
+          <div id="now-title" class="now-title">1. 꿈꾸던 어른이 되었나요?</div>
           <div class="now-actions">
             <span id="vq-badge" class="vq-badge" title="현재 유튜브 영상 재생 화질">화질 대기</span>
             <button id="size-toggle-btn" type="button" class="mini-link size-toggle-btn" title="현재 16:9 화면 (클릭 시 1:1 화면으로 전환)" aria-label="현재 16:9 화면, 클릭 시 1:1 화면으로 전환">16:9 화면</button>
@@ -1379,10 +1371,6 @@
       </div>
     </details>
 
-    <!-- 진단 로그 -->
-    <div class="card">
-      <div id="diag-log" class="log">초기화 대기 중...</div>
-    </div>
     </div>
   </div>
 
@@ -1792,8 +1780,8 @@
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
       const QUALITY_GUIDE_KEY = "hq_quality_guide_done_v1";
       const ASPECT_STORAGE_KEY = "hq_player_aspect_v1";
-      const WEB_APP_VERSION = "v1.0.6";
-      const WEB_BUILD_DATE = "2026.12.22";
+      const WEB_APP_VERSION = "v1.0.7";
+      const WEB_BUILD_DATE = "2026.12.24";
       const APP_CREATOR = "yk9-hong";
       const QUALITY_LABELS = {
         tiny: "144p",
@@ -1870,7 +1858,6 @@
       const trackCountLabelEl = document.getElementById("track-count-label");
       const trackListEl = document.getElementById("track-list");
       const autoSkipEl = document.getElementById("auto-skip");
-      const diagLogEl = document.getElementById("diag-log");
       const customIdsInput = document.getElementById("custom-ids-input");
       const applyIdsBtn = document.getElementById("apply-ids-btn");
       const resetIdsBtn = document.getElementById("reset-ids-btn");
@@ -2405,9 +2392,9 @@
       }
 
       function appendLog(msg) {
-        const time = new Date().toLocaleTimeString("ko-KR", { hour12: false });
-        const prev = diagLogEl.textContent === "초기화 대기 중..." ? "" : "\n" + diagLogEl.textContent;
-        diagLogEl.textContent = "[" + time + "] " + msg + prev;
+        if (typeof console !== "undefined" && typeof console.debug === "function") {
+          console.debug("[HQ]", msg);
+        }
       }
 
       // 자유 텍스트 또는 URL 문자열에서 11자리 YouTube Video ID 목록 추출 (중복 제거)
@@ -2969,7 +2956,7 @@
       function updateNowPlaying() {
         const t = tracks[currentIndex];
         if (!t) return;
-        nowTitleEl.textContent = t.rank + "위. " + t.title;
+        nowTitleEl.textContent = t.rank + ". " + t.title;
         nowSubEl.textContent = "";
         const parts = [t.artist];
         if (t.duration) parts.push(t.duration);
@@ -3070,7 +3057,7 @@
 
         const title = document.createElement("div");
         title.className = "fallback-title";
-        title.textContent = t.rank + "위. " + t.title;
+        title.textContent = t.rank + ". " + t.title;
 
         const desc = document.createElement("div");
         desc.className = "fallback-desc";
@@ -3698,12 +3685,12 @@
 
       // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
       const APK_DISMISS_KEY = "hq_dismissed_apk_code_v1";
-      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.6";
+      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.7";
       const APK_RELEASE_CHECK_INTERVAL_MS = 30 * 60 * 1000;
       let latestApkRelease = {
-        versionCode: 7,
-        versionName: "1.0.6",
-        note: "기본 화질 360p 자동 사전 설정(수동 변경 보존) 및 저데이터 스트리밍 최적화",
+        versionCode: 8,
+        versionName: "1.0.7",
+        note: "무광고 ON 매 곡 버퍼링 지연 해소(fetch/XHR/ytcfg 프루닝·JSON 빈 응답·배속 폴백) 및 UI 개선",
         downloadUrl: APK_DEFAULT_DOWNLOAD_URL
       };
       let lastApkReleaseCheckAt = 0;
@@ -3749,8 +3736,8 @@
       function renderApkUpdateUi() {
         const installed = getInstalledAndroidVersion();
         const hasBridge = Boolean(installed);
-        const targetCode = Number(latestApkRelease.versionCode || 7);
-        const targetName = String(latestApkRelease.versionName || "1.0.6");
+        const targetCode = Number(latestApkRelease.versionCode || 8);
+        const targetName = String(latestApkRelease.versionName || "1.0.7");
         const targetNote = String(latestApkRelease.note || "최신 안정화 및 기능 개선 버전이 출시되었습니다.");
         const targetUrl = String(latestApkRelease.downloadUrl || APK_DEFAULT_DOWNLOAD_URL);
         const isOutdated = Boolean(installed && installed.code < targetCode);
@@ -3841,7 +3828,7 @@
       if (apkUpdateDismissBtnEl && apkUpdateBarEl) {
         apkUpdateDismissBtnEl.addEventListener("click", () => {
           try {
-            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 7));
+            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 8));
           } catch (_) {}
           apkUpdateBarEl.style.display = "none";
           syncTopNoticeLayout();

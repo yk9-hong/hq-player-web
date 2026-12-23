@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:37:15+09:00",
+  "updatedAt": "2026-12-23T09:59:06+09:00",
   "date": "2026-12-23",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -9,7 +9,7 @@
       "label": "Melon TOP 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-23",
-      "updatedAt": "2026-12-23T06:37:15+09:00",
+      "updatedAt": "2026-12-23T09:59:06+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -67,15 +67,6 @@
         },
         {
           "rank": 7,
-          "id": "1uDzUPzS2w8",
-          "artist": "RESCENE (리센느)",
-          "title": "LOVE ATTACK",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
-        },
-        {
-          "rank": 8,
           "id": "12s3TIigzeI",
           "artist": "코드 쿤스트 (CODE KUNST), 정국",
           "title": "Love is Blind (Feat. Jung Kook of BTS)",
@@ -84,16 +75,16 @@
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
         },
         {
-          "rank": 9,
-          "id": "H3SmCdXw_9A",
-          "artist": "아이오아이 (I.O.I)",
-          "title": "갑자기",
-          "distributor": "Collab Asia Music",
-          "duration": "7:32",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 7.1MB)"
+          "rank": 8,
+          "id": "1uDzUPzS2w8",
+          "artist": "RESCENE (리센느)",
+          "title": "LOVE ATTACK",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "id": "nrBsmCzbE0U",
           "artist": "RESCENE (리센느)",
           "title": "백화요란 (Inside Out)",
@@ -102,34 +93,7 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
         },
         {
-          "rank": 11,
-          "id": "Jn76SCBTTpY",
-          "artist": "WOODZ",
-          "title": "Drowning",
-          "distributor": "DistroKid",
-          "duration": "2:15",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 2.2MB)"
-        },
-        {
-          "rank": 12,
-          "id": "ZrPE-8vPPRQ",
-          "artist": "EXO",
-          "title": "첫 눈",
-          "distributor": "SM Entertainment",
-          "duration": "3:28",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
-        },
-        {
-          "rank": 13,
-          "id": "_1juftZumOQ",
-          "artist": "RESCENE (리센느)",
-          "title": "Deja Vu",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:04",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
-        },
-        {
-          "rank": 14,
+          "rank": 10,
           "id": "v8mCh6TZfEU",
           "artist": "진영 (GOT7)",
           "title": "외사랑 (feat. 최유리)",
@@ -138,12 +102,48 @@
           "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
         },
         {
+          "rank": 11,
+          "id": "_1juftZumOQ",
+          "artist": "RESCENE (리센느)",
+          "title": "Deja Vu",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 12,
+          "id": "H3SmCdXw_9A",
+          "artist": "아이오아이 (I.O.I)",
+          "title": "갑자기",
+          "distributor": "Collab Asia Music",
+          "duration": "7:32",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 7.1MB)"
+        },
+        {
+          "rank": 13,
+          "id": "ZrPE-8vPPRQ",
+          "artist": "EXO",
+          "title": "첫 눈",
+          "distributor": "SM Entertainment",
+          "duration": "3:28",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
+        },
+        {
+          "rank": 14,
+          "id": "Jn76SCBTTpY",
+          "artist": "WOODZ",
+          "title": "Drowning",
+          "distributor": "DistroKid",
+          "duration": "2:15",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 2.2MB)"
+        },
+        {
           "rank": 15,
-          "id": "5sOgJQ3N03Q",
-          "artist": "CORTIS (코르티스)",
-          "title": "REDRED",
-          "distributor": "CORTIS - Topic",
-          "duration": "2:44",
+          "id": "e8yat1jrWj4",
+          "artist": "BIGBANG (빅뱅)",
+          "title": "기립 (GiiiRIP)",
+          "distributor": "YG PLUS (YGE)",
+          "duration": "2:45",
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
         {
@@ -166,21 +166,21 @@
         },
         {
           "rank": 18,
-          "id": "e8yat1jrWj4",
-          "artist": "BIGBANG (빅뱅)",
-          "title": "기립 (GiiiRIP)",
-          "distributor": "YG PLUS (YGE)",
-          "duration": "2:45",
+          "id": "5sOgJQ3N03Q",
+          "artist": "CORTIS (코르티스)",
+          "title": "REDRED",
+          "distributor": "CORTIS - Topic",
+          "duration": "2:44",
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
         {
           "rank": 19,
-          "id": "KczYjTVrK_o",
-          "artist": "AKMU (악뮤)",
-          "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
-          "distributor": "YG Entertainment",
-          "duration": "4:51",
-          "audioSpec": "opus 251 (48kHz · 141kbps · 4.9MB)"
+          "id": "hGqYdubpcCM",
+          "artist": "NMIXX",
+          "title": "Heavy Serenade",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
         },
         {
           "rank": 20,
@@ -193,24 +193,6 @@
         },
         {
           "rank": 21,
-          "id": "hGqYdubpcCM",
-          "artist": "NMIXX",
-          "title": "Heavy Serenade",
-          "distributor": "JYP Entertainment Corporation",
-          "duration": "3:00",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
-        },
-        {
-          "rank": 22,
-          "id": "QxGt54-oh1A",
-          "artist": "화사 (HWASA)",
-          "title": "Good Goodbye",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:43",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.6MB)"
-        },
-        {
-          "rank": 23,
           "id": "bB8rDZPNjyI",
           "artist": "Crush",
           "title": "삐그덕 (Feat. 아이유)",
@@ -219,16 +201,16 @@
           "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
         },
         {
-          "rank": 24,
-          "id": "XDzGoMtSqZA",
-          "artist": "아일릿(ILLIT)",
-          "title": "It′s Me",
-          "distributor": "BELIFT LAB",
-          "duration": "2:19",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
+          "rank": 22,
+          "id": "KczYjTVrK_o",
+          "artist": "AKMU (악뮤)",
+          "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+          "distributor": "YG Entertainment",
+          "duration": "4:51",
+          "audioSpec": "opus 251 (48kHz · 141kbps · 4.9MB)"
         },
         {
-          "rank": 25,
+          "rank": 23,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
@@ -237,22 +219,40 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
-          "rank": 26,
-          "id": "29lj9jFfJvY",
-          "artist": "우디 (Woody)",
-          "title": "어제보다 슬픈 오늘",
+          "rank": 24,
+          "id": "QxGt54-oh1A",
+          "artist": "화사 (HWASA)",
+          "title": "Good Goodbye",
           "distributor": "Kakao Entertainment",
-          "duration": "3:57",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.9MB)"
+          "duration": "3:43",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.6MB)"
         },
         {
-          "rank": 27,
+          "rank": 25,
+          "id": "XDzGoMtSqZA",
+          "artist": "아일릿(ILLIT)",
+          "title": "It′s Me",
+          "distributor": "BELIFT LAB",
+          "duration": "2:19",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
+        },
+        {
+          "rank": 26,
           "id": "IhKjZk5AYRg",
           "artist": "도경수(D.O.)",
           "title": "Popcorn",
           "distributor": "FLUXUS",
           "duration": "3:02",
           "audioSpec": "opus 251 (48kHz · 141kbps · 3.1MB)"
+        },
+        {
+          "rank": 27,
+          "id": "29lj9jFfJvY",
+          "artist": "우디 (Woody)",
+          "title": "어제보다 슬픈 오늘",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:57",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.9MB)"
         },
         {
           "rank": 28,
@@ -274,12 +274,12 @@
         },
         {
           "rank": 30,
-          "id": "eladlX34NSQ",
-          "artist": "NMIXX",
-          "title": "Blue Valentine",
-          "distributor": "JYP Entertainment Corporation",
-          "duration": "3:06",
-          "audioSpec": "opus 251 (48kHz · 132kbps · 2.9MB)"
+          "id": "op05giODUE0",
+          "artist": "RESCENE (리센느)",
+          "title": "Runaway",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         }
       ]
     },
@@ -288,46 +288,10 @@
       "label": "Melon HOT 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-23",
-      "updatedAt": "2026-12-23T03:50:18+09:00",
+      "updatedAt": "2026-12-23T09:59:06+09:00",
       "tracks": [
         {
           "rank": 1,
-          "id": "rodFpxo7wkE",
-          "artist": "RESCENE (리센느)",
-          "title": "With",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:11",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
-        },
-        {
-          "rank": 2,
-          "id": "12s3TIigzeI",
-          "artist": "코드 쿤스트 (CODE KUNST), 정국",
-          "title": "Love is Blind (Feat. Jung Kook of BTS)",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:18",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
-        },
-        {
-          "rank": 3,
-          "id": "nrBsmCzbE0U",
-          "artist": "RESCENE (리센느)",
-          "title": "백화요란 (Inside Out)",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:31",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
-        },
-        {
-          "rank": 4,
-          "id": "Uw6LRf2Bgu4",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "REBELS",
-          "distributor": "GENIE MUSIC",
-          "duration": "2:52",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 2.8MB)"
-        },
-        {
-          "rank": 5,
           "id": "qsqvJpOgrWw",
           "artist": "아일릿(ILLIT)",
           "title": "체포하겠어",
@@ -336,40 +300,76 @@
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
-          "rank": 6,
-          "id": "LDXdK6K3IO8",
-          "artist": "PLAVE",
-          "title": "Star Trace",
-          "distributor": "YG PLUS",
-          "duration": "2:59",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 2.8MB)"
-        },
-        {
-          "rank": 7,
-          "id": "zQhJGoSvyAg",
-          "artist": "PLAVE, RIIZE",
-          "title": "Lowkey",
-          "distributor": "SM Entertainment",
-          "duration": "3:08",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.0MB)"
-        },
-        {
-          "rank": 8,
-          "id": "V_kzqTam8lQ",
+          "rank": 2,
+          "id": "rodFpxo7wkE",
           "artist": "RESCENE (리센느)",
-          "title": "Finest Thing",
+          "title": "With",
           "distributor": "Genie Music Corporation",
-          "duration": "2:20",
-          "audioSpec": "opus 251 (48kHz · 143kbps · 2.4MB)"
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
-          "rank": 9,
+          "rank": 3,
           "id": "rlYOsUfpi3M",
           "artist": "A2O, A2O LITE",
           "title": "NEON",
           "distributor": "Genie Music Corporation",
           "duration": "3:28",
           "audioSpec": "opus 251 (48kHz · 134kbps · 3.3MB)"
+        },
+        {
+          "rank": 4,
+          "id": "12s3TIigzeI",
+          "artist": "코드 쿤스트 (CODE KUNST), 정국",
+          "title": "Love is Blind (Feat. Jung Kook of BTS)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
+        },
+        {
+          "rank": 5,
+          "id": "nrBsmCzbE0U",
+          "artist": "RESCENE (리센느)",
+          "title": "백화요란 (Inside Out)",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:31",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
+        },
+        {
+          "rank": 6,
+          "id": "e8yat1jrWj4",
+          "artist": "BIGBANG (빅뱅)",
+          "title": "기립 (GiiiRIP)",
+          "distributor": "YG PLUS (YGE)",
+          "duration": "2:45",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
+        },
+        {
+          "rank": 7,
+          "id": "EAnOKe_B4k8",
+          "artist": "IVE (아이브)",
+          "title": "Looks Can Kill",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
+        },
+        {
+          "rank": 8,
+          "id": "bB8rDZPNjyI",
+          "artist": "Crush",
+          "title": "삐그덕 (Feat. 아이유)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
+        },
+        {
+          "rank": 9,
+          "id": "V_kzqTam8lQ",
+          "artist": "RESCENE (리센느)",
+          "title": "Finest Thing",
+          "distributor": "Genie Music Corporation",
+          "duration": "2:20",
+          "audioSpec": "opus 251 (48kHz · 143kbps · 2.4MB)"
         },
         {
           "rank": 10,
@@ -391,105 +391,15 @@
         },
         {
           "rank": 12,
-          "id": "e8yat1jrWj4",
-          "artist": "BIGBANG (빅뱅)",
-          "title": "기립 (GiiiRIP)",
-          "distributor": "YG PLUS (YGE)",
-          "duration": "2:45",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
+          "id": "LDXdK6K3IO8",
+          "artist": "PLAVE",
+          "title": "Star Trace",
+          "distributor": "YG PLUS",
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.8MB)"
         },
         {
           "rank": 13,
-          "id": "E7CSVaczMJU",
-          "artist": "PLAVE",
-          "title": "푸른 하늘에 단비",
-          "distributor": "PLAVE 플레이브",
-          "duration": "3:38",
-          "audioSpec": ""
-        },
-        {
-          "rank": 14,
-          "id": "UAbzDLmL94E",
-          "artist": "PLAVE",
-          "title": "The Answer Is Yes",
-          "distributor": "YG PLUS",
-          "duration": "2:36",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
-        },
-        {
-          "rank": 15,
-          "id": "MLQoJJtvXeQ",
-          "artist": "PLAVE",
-          "title": "Rewind",
-          "distributor": "YG PLUS",
-          "duration": "2:40",
-          "audioSpec": ""
-        },
-        {
-          "rank": 16,
-          "id": "NCrqAAdZlGk",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "연애세포 (恋愛細胞)",
-          "distributor": "ISEGYE IDOL",
-          "duration": "2:54",
-          "audioSpec": ""
-        },
-        {
-          "rank": 17,
-          "id": "nxKcZUjatYk",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "BACK 2 THE FUTURE",
-          "distributor": "GENIE MUSIC",
-          "duration": "3:13",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
-        },
-        {
-          "rank": 18,
-          "id": "RFpPEZ0eBQQ",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "ANTI-HERO",
-          "distributor": "GENIE MUSIC",
-          "duration": "2:56",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
-        },
-        {
-          "rank": 19,
-          "id": "tXvMFFtxnog",
-          "artist": "PLAVE",
-          "title": "Star Trace (Afro Remix by IMLAY)",
-          "distributor": "YG PLUS",
-          "duration": "3:48",
-          "audioSpec": "opus 251 (48kHz · 144kbps · 3.9MB)"
-        },
-        {
-          "rank": 20,
-          "id": "sRke51RR_Ow",
-          "artist": "PLAVE",
-          "title": "Star Trace (Future House Remix by jeonghyeon)",
-          "distributor": "YG PLUS",
-          "duration": "2:45",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 2.7MB)"
-        },
-        {
-          "rank": 21,
-          "id": "MbH23aD990Q",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "Dream Residue",
-          "distributor": "GENIE MUSIC",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 2.9MB)"
-        },
-        {
-          "rank": 22,
-          "id": "EAnOKe_B4k8",
-          "artist": "IVE (아이브)",
-          "title": "Looks Can Kill",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
-        },
-        {
-          "rank": 23,
           "id": "5JkTq9rOYI8",
           "artist": "투모로우바이투게더",
           "title": "Angel Bite",
@@ -498,40 +408,130 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
         },
         {
-          "rank": 24,
-          "id": "bB8rDZPNjyI",
-          "artist": "Crush",
-          "title": "삐그덕 (Feat. 아이유)",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:01",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
-        },
-        {
-          "rank": 25,
-          "id": "pC4RJkujtcY",
-          "artist": "하데스(HADES)",
-          "title": "ZOOM",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:06",
+          "rank": 14,
+          "id": "zQhJGoSvyAg",
+          "artist": "PLAVE, RIIZE",
+          "title": "Lowkey",
+          "distributor": "SM Entertainment",
+          "duration": "3:08",
           "audioSpec": "opus 251 (48kHz · 134kbps · 3.0MB)"
         },
         {
-          "rank": 26,
-          "id": "wRWgoRUX3OE",
-          "artist": "하데스(HADES)",
-          "title": "ABC",
+          "rank": 15,
+          "id": "Uw6LRf2Bgu4",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "REBELS",
+          "distributor": "GENIE MUSIC",
+          "duration": "2:52",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.8MB)"
+        },
+        {
+          "rank": 16,
+          "id": "Cxa2pWMKI-w",
+          "artist": "ALLDAY PROJECT",
+          "title": "CRASH",
+          "distributor": "The Orchard Enterprises",
+          "duration": "2:53",
+          "audioSpec": ""
+        },
+        {
+          "rank": 17,
+          "id": "E7CSVaczMJU",
+          "artist": "PLAVE",
+          "title": "푸른 하늘에 단비",
+          "distributor": "PLAVE 플레이브",
+          "duration": "3:38",
+          "audioSpec": ""
+        },
+        {
+          "rank": 18,
+          "id": "UAbzDLmL94E",
+          "artist": "PLAVE",
+          "title": "The Answer Is Yes",
+          "distributor": "YG PLUS",
+          "duration": "2:36",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
+        },
+        {
+          "rank": 19,
+          "id": "MLQoJJtvXeQ",
+          "artist": "PLAVE",
+          "title": "Rewind",
+          "distributor": "YG PLUS",
+          "duration": "2:40",
+          "audioSpec": ""
+        },
+        {
+          "rank": 20,
+          "id": "SsUU0-rysY4",
+          "artist": "ATEEZ(에이티즈)",
+          "title": "Drip",
+          "distributor": "KQ Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
+        },
+        {
+          "rank": 21,
+          "id": "fKUKduhTP9I",
+          "artist": "코드 쿤스트 (CODE KUNST), DPR IAN",
+          "title": "Prankstar (Feat. DPR IAN)",
           "distributor": "Kakao Entertainment",
-          "duration": "2:04",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 2.0MB)"
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 22,
+          "id": "NCrqAAdZlGk",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "연애세포 (恋愛細胞)",
+          "distributor": "ISEGYE IDOL",
+          "duration": "2:54",
+          "audioSpec": ""
+        },
+        {
+          "rank": 23,
+          "id": "nxKcZUjatYk",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "BACK 2 THE FUTURE",
+          "distributor": "GENIE MUSIC",
+          "duration": "3:13",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 24,
+          "id": "RFpPEZ0eBQQ",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "ANTI-HERO",
+          "distributor": "GENIE MUSIC",
+          "duration": "2:56",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
+        },
+        {
+          "rank": 25,
+          "id": "MbH23aD990Q",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "Dream Residue",
+          "distributor": "GENIE MUSIC",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.9MB)"
+        },
+        {
+          "rank": 26,
+          "id": "tXvMFFtxnog",
+          "artist": "PLAVE",
+          "title": "Star Trace (Afro Remix by IMLAY)",
+          "distributor": "YG PLUS",
+          "duration": "3:48",
+          "audioSpec": "opus 251 (48kHz · 144kbps · 3.9MB)"
         },
         {
           "rank": 27,
-          "id": "LE1Ps3U5oX8",
-          "artist": "RESCENE (리센느)",
-          "title": "Magic (From \"헥스: 마녀왕국\"/Korean Single Version)",
-          "distributor": "Universal Music Group",
-          "duration": "3:48",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 3.6MB)"
+          "id": "sRke51RR_Ow",
+          "artist": "PLAVE",
+          "title": "Star Trace (Future House Remix by jeonghyeon)",
+          "distributor": "YG PLUS",
+          "duration": "2:45",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.7MB)"
         },
         {
           "rank": 28,
@@ -544,21 +544,21 @@
         },
         {
           "rank": 29,
-          "id": "F2WbQwiP5vs",
-          "artist": "RIIZE",
-          "title": "Insomnia",
-          "distributor": "SM Entertainment",
-          "duration": "3:15",
-          "audioSpec": ""
+          "id": "-ov83ClxtSI",
+          "artist": "태연 (TAEYEON)",
+          "title": "Unspecial",
+          "distributor": "TAEYEON - Topic",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
         },
         {
           "rank": 30,
-          "id": "Cxa2pWMKI-w",
-          "artist": "ALLDAY PROJECT",
-          "title": "CRASH",
-          "distributor": "The Orchard Enterprises",
-          "duration": "2:53",
-          "audioSpec": ""
+          "id": "LE1Ps3U5oX8",
+          "artist": "RESCENE (리센느)",
+          "title": "Magic (From \"헥스: 마녀왕국\"/Korean Single Version)",
+          "distributor": "Universal Music Group",
+          "duration": "3:48",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.6MB)"
         }
       ]
     },

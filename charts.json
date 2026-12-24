@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:46:01+09:00",
+  "updatedAt": "2026-12-25T06:37:38+09:00",
   "date": "2026-12-25",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-25",
-      "updatedAt": "2026-12-25T03:46:01+09:00",
+      "updatedAt": "2026-12-25T06:37:38+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1147,21 +1147,21 @@
         },
         {
           "rank": 3,
-          "id": "12s3TIigzeI",
-          "artist": "코드 쿤스트 & 정국",
-          "title": "Love is Blind",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:18",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
-        },
-        {
-          "rank": 4,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
           "duration": "4:02",
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 4,
+          "id": "12s3TIigzeI",
+          "artist": "코드 쿤스트 & 정국",
+          "title": "Love is Blind",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
         },
         {
           "rank": 5,
@@ -1174,21 +1174,21 @@
         },
         {
           "rank": 6,
-          "id": "w0t18LgzTSA",
-          "artist": "aespa",
-          "title": "KISS N TELL",
-          "distributor": "WM Japan",
-          "duration": "2:46",
-          "audioSpec": ""
-        },
-        {
-          "rank": 7,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Epic",
           "duration": "4:47",
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 7,
+          "id": "w0t18LgzTSA",
+          "artist": "aespa",
+          "title": "KISS N TELL",
+          "distributor": "WM Japan",
+          "duration": "2:46",
+          "audioSpec": ""
         },
         {
           "rank": 8,
@@ -1201,12 +1201,12 @@
         },
         {
           "rank": 9,
-          "id": "rodFpxo7wkE",
-          "artist": "리센느",
-          "title": "With",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:11",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+          "id": "E14GhREIi18",
+          "artist": "Kelly Clarkson",
+          "title": "Underneath the Tree",
+          "distributor": "Legacy Recordings",
+          "duration": "3:50",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.5MB)"
         },
         {
           "rank": 10,
@@ -1219,6 +1219,15 @@
         },
         {
           "rank": 11,
+          "id": "rodFpxo7wkE",
+          "artist": "리센느",
+          "title": "With",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 12,
           "id": "CgmGJZjLmes",
           "artist": "팀",
           "title": "사랑한 만큼",
@@ -1227,34 +1236,7 @@
           "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
         },
         {
-          "rank": 12,
-          "id": "E14GhREIi18",
-          "artist": "Kelly Clarkson",
-          "title": "Underneath the Tree",
-          "distributor": "Legacy Recordings",
-          "duration": "3:50",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 3.5MB)"
-        },
-        {
           "rank": 13,
-          "id": "DBOyG7y_FQg",
-          "artist": "코르티스",
-          "title": "REDRED",
-          "distributor": "BIGHIT MUSIC",
-          "duration": "2:44",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
-        },
-        {
-          "rank": 14,
-          "id": "hGqYdubpcCM",
-          "artist": "NMIXX",
-          "title": "Heavy Serenade",
-          "distributor": "JYP Entertainment Corporation",
-          "duration": "3:00",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
-        },
-        {
-          "rank": 15,
           "id": "Meh4tHXaaGM",
           "artist": "Michael Bublé",
           "title": "It's Beginning To Look a Lot Like Christmas",
@@ -1263,7 +1245,7 @@
           "audioSpec": ""
         },
         {
-          "rank": 16,
+          "rank": 14,
           "id": "Z0ajuTaHBtM",
           "artist": "Bobby Helms",
           "title": "Jingle Bell Rock",
@@ -1272,13 +1254,31 @@
           "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
         },
         {
-          "rank": 17,
+          "rank": 15,
+          "id": "DBOyG7y_FQg",
+          "artist": "코르티스",
+          "title": "REDRED",
+          "distributor": "BIGHIT MUSIC",
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
+        },
+        {
+          "rank": 16,
           "id": "2TEAh5SHZGs",
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
           "distributor": "Universal Music Group",
           "duration": "3:25",
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
+        },
+        {
+          "rank": 17,
+          "id": "hGqYdubpcCM",
+          "artist": "NMIXX",
+          "title": "Heavy Serenade",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
         },
         {
           "rank": 18,
@@ -1291,21 +1291,21 @@
         },
         {
           "rank": 19,
-          "id": "1uDzUPzS2w8",
-          "artist": "리센느",
-          "title": "LOVE ATTACK",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
-        },
-        {
-          "rank": 20,
           "id": "ZrPE-8vPPRQ",
           "artist": "EXO",
           "title": "첫 눈",
           "distributor": "SM Entertainment",
           "duration": "3:28",
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
+        },
+        {
+          "rank": 20,
+          "id": "1uDzUPzS2w8",
+          "artist": "리센느",
+          "title": "LOVE ATTACK",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
           "rank": 21,
@@ -1327,15 +1327,6 @@
         },
         {
           "rank": 23,
-          "id": "XDzGoMtSqZA",
-          "artist": "아일릿",
-          "title": "It's Me",
-          "distributor": "BELIFT LAB",
-          "duration": "2:19",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
-        },
-        {
-          "rank": 24,
           "id": "-_r_Y5nuHlo",
           "artist": "검정치마",
           "title": "한시 오분 (1:05)",
@@ -1344,25 +1335,16 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
+          "rank": 24,
+          "id": "XDzGoMtSqZA",
+          "artist": "아일릿",
+          "title": "It's Me",
+          "distributor": "BELIFT LAB",
+          "duration": "2:19",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
+        },
+        {
           "rank": 25,
-          "id": "fKUKduhTP9I",
-          "artist": "코드 쿤스트 & DPR IAN",
-          "title": "Prankstar",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:58",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
-        },
-        {
-          "rank": 26,
-          "id": "z0em-2fqIZE",
-          "artist": "식케이 & 릴 모쉬핏",
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-          "distributor": "Kakao Entertainment",
-          "duration": "4:40",
-          "audioSpec": ""
-        },
-        {
-          "rank": 27,
           "id": "Cb8WBeY7Rsc",
           "artist": "Dean Martin",
           "title": "Let It Snow! Let It Snow! Let It Snow!",
@@ -1371,7 +1353,34 @@
           "audioSpec": "opus 251 (48kHz · 108kbps · 1.5MB)"
         },
         {
+          "rank": 26,
+          "id": "fKUKduhTP9I",
+          "artist": "코드 쿤스트 & DPR IAN",
+          "title": "Prankstar",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 27,
+          "id": "z0em-2fqIZE",
+          "artist": "식케이 & 릴 모쉬핏",
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "distributor": "Kakao Entertainment",
+          "duration": "4:40",
+          "audioSpec": ""
+        },
+        {
           "rank": 28,
+          "id": "1HP8V9NIiDc",
+          "artist": "Sia",
+          "title": "Snowman",
+          "distributor": "Monkey Puzzle/Atlantic",
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 2.9MB)"
+        },
+        {
+          "rank": 29,
           "id": "P3sRGVn974I",
           "artist": "에이티즈",
           "title": "BAD",
@@ -1380,22 +1389,13 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
         },
         {
-          "rank": 29,
+          "rank": 30,
           "id": "wKF-mcbwHjo",
           "artist": "GOT7",
           "title": "하지하지마",
           "distributor": "JYP Entertainment Corporation",
           "duration": "3:17",
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
-        },
-        {
-          "rank": 30,
-          "id": "1HP8V9NIiDc",
-          "artist": "Sia",
-          "title": "Snowman",
-          "distributor": "Monkey Puzzle/Atlantic",
-          "duration": "3:00",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 2.9MB)"
         }
       ]
     },
@@ -1404,7 +1404,7 @@
       "label": "Apple Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-25",
-      "updatedAt": "2026-12-25T03:46:01+09:00",
+      "updatedAt": "2026-12-25T06:37:38+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1453,15 +1453,6 @@
         },
         {
           "rank": 6,
-          "id": "xjLTDaCUYuQ",
-          "artist": "Gene Autry",
-          "title": "Rudolph the Red-Nosed Reindeer",
-          "distributor": "Columbia/Legacy",
-          "duration": "3:07",
-          "audioSpec": "opus 251 (48kHz · 111kbps · 2.5MB)"
-        },
-        {
-          "rank": 7,
           "id": "g8UmqvOqB1A",
           "artist": "Nat \"King\" Cole",
           "title": "The Christmas Song (Merry Christmas to You)",
@@ -1470,13 +1461,22 @@
           "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "id": "9JQU_3Mx6xY",
           "artist": "Andy Williams",
           "title": "It's the Most Wonderful Time of the Year",
           "distributor": "Columbia/Legacy",
           "duration": "2:32",
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.3MB)"
+        },
+        {
+          "rank": 8,
+          "id": "xjLTDaCUYuQ",
+          "artist": "Gene Autry",
+          "title": "Rudolph the Red-Nosed Reindeer",
+          "distributor": "Columbia/Legacy",
+          "duration": "3:07",
+          "audioSpec": "opus 251 (48kHz · 111kbps · 2.5MB)"
         },
         {
           "rank": 9,
@@ -1489,6 +1489,15 @@
         },
         {
           "rank": 10,
+          "id": "7Ux2h2H313U",
+          "artist": "Burl Ives",
+          "title": "A Holly Jolly Christmas (Single Version)",
+          "distributor": "Virgin Music Group",
+          "duration": "2:13",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 2.2MB)"
+        },
+        {
+          "rank": 11,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
@@ -1497,22 +1506,13 @@
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "id": "2TEAh5SHZGs",
           "artist": "Ariana Grande",
           "title": "Santa Tell Me",
           "distributor": "Universal Music Group",
           "duration": "3:25",
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
-        },
-        {
-          "rank": 12,
-          "id": "Meh4tHXaaGM",
-          "artist": "Michael Bublé",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "distributor": "143/Reprise",
-          "duration": "3:27",
-          "audioSpec": ""
         },
         {
           "rank": 13,
@@ -1534,12 +1534,12 @@
         },
         {
           "rank": 15,
-          "id": "7Ux2h2H313U",
-          "artist": "Burl Ives",
-          "title": "A Holly Jolly Christmas (Single Version)",
-          "distributor": "Virgin Music Group",
-          "duration": "2:13",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 2.2MB)"
+          "id": "Meh4tHXaaGM",
+          "artist": "Michael Bublé",
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "distributor": "143/Reprise",
+          "duration": "3:27",
+          "audioSpec": ""
         },
         {
           "rank": 16,
@@ -1552,21 +1552,21 @@
         },
         {
           "rank": 17,
-          "id": "RQIhtiP2iRc",
-          "artist": "Justin Bieber",
-          "title": "Mistletoe",
-          "distributor": "Universal Music Group",
-          "duration": "3:04",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
-        },
-        {
-          "rank": 18,
           "id": "5LUfDEATQHM",
           "artist": "Eagles",
           "title": "Please Come Home for Christmas",
           "distributor": "Rhino/Elektra",
           "duration": "3:00",
           "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
+        },
+        {
+          "rank": 18,
+          "id": "RQIhtiP2iRc",
+          "artist": "Justin Bieber",
+          "title": "Mistletoe",
+          "distributor": "Universal Music Group",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 19,
@@ -1606,6 +1606,15 @@
         },
         {
           "rank": 23,
+          "id": "VcMWUArO8ak",
+          "artist": "Donny Hathaway",
+          "title": "This Christmas",
+          "distributor": "Atlantic Records",
+          "duration": "3:52",
+          "audioSpec": ""
+        },
+        {
+          "rank": 24,
           "id": "IEwwQkqJbN8",
           "artist": "Bing Crosby",
           "title": "White Christmas",
@@ -1614,22 +1623,13 @@
           "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "id": "as5K53VFLzc",
           "artist": "Eartha Kitt",
           "title": "Santa Baby (Remastered 2001)",
           "distributor": "RCA Records Label",
           "duration": "3:26",
           "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
-        },
-        {
-          "rank": 25,
-          "id": "VcMWUArO8ak",
-          "artist": "Donny Hathaway",
-          "title": "This Christmas",
-          "distributor": "Atlantic Records",
-          "duration": "3:52",
-          "audioSpec": ""
         },
         {
           "rank": 26,
@@ -1642,21 +1642,21 @@
         },
         {
           "rank": 27,
-          "id": "xukbqwRuN5w",
-          "artist": "Ella Langley",
-          "title": "Choosin' Texas",
-          "distributor": "SAWGOD/Columbia",
-          "duration": "3:52",
-          "audioSpec": "opus 251 (48kHz · 142kbps · 3.9MB)"
-        },
-        {
-          "rank": 28,
           "id": "nYmPZrvThW8",
           "artist": "Jackson 5",
           "title": "Santa Claus Is Coming To Town",
           "distributor": "Universal Music Group",
           "duration": "2:25",
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
+        },
+        {
+          "rank": 28,
+          "id": "foazQajBRIc",
+          "artist": "Gwen Stefani",
+          "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+          "distributor": "Universal Music Group",
+          "duration": "2:37",
+          "audioSpec": ""
         },
         {
           "rank": 29,
@@ -1669,12 +1669,12 @@
         },
         {
           "rank": 30,
-          "id": "foazQajBRIc",
-          "artist": "Gwen Stefani",
-          "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+          "id": "7QxxwMsSGhM",
+          "artist": "Taylor Swift",
+          "title": "Christmas Tree Farm",
           "distributor": "Universal Music Group",
-          "duration": "2:37",
-          "audioSpec": ""
+          "duration": "3:53",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
         }
       ]
     },

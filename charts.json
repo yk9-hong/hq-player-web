@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:00:07+09:00",
+  "updatedAt": "2026-12-24T18:52:07+09:00",
   "date": "2026-12-24",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -9,7 +9,7 @@
       "label": "Melon TOP 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-24",
-      "updatedAt": "2026-12-24T16:00:07+09:00",
+      "updatedAt": "2026-12-24T18:52:07+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -76,6 +76,15 @@
         },
         {
           "rank": 8,
+          "id": "fRyhqobl0sk",
+          "artist": "Mariah Carey",
+          "title": "All I Want for Christmas Is You",
+          "distributor": "Columbia",
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 9,
           "id": "ZrPE-8vPPRQ",
           "artist": "EXO",
           "title": "첫 눈",
@@ -84,22 +93,13 @@
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "id": "12s3TIigzeI",
           "artist": "코드 쿤스트 (CODE KUNST), 정국",
           "title": "Love is Blind (Feat. Jung Kook of BTS)",
           "distributor": "Kakao Entertainment",
           "duration": "3:18",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
-        },
-        {
-          "rank": 10,
-          "id": "fRyhqobl0sk",
-          "artist": "Mariah Carey",
-          "title": "All I Want for Christmas Is You",
-          "distributor": "Columbia",
-          "duration": "4:02",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
           "rank": 11,
@@ -148,21 +148,21 @@
         },
         {
           "rank": 16,
-          "id": "v8mCh6TZfEU",
-          "artist": "진영 (GOT7)",
-          "title": "외사랑 (feat. 최유리)",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
-        },
-        {
-          "rank": 17,
           "id": "P3sRGVn974I",
           "artist": "ATEEZ(에이티즈)",
           "title": "BAD",
           "distributor": "KQ Entertainment",
           "duration": "3:20",
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
+        },
+        {
+          "rank": 17,
+          "id": "v8mCh6TZfEU",
+          "artist": "진영 (GOT7)",
+          "title": "외사랑 (feat. 최유리)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
         },
         {
           "rank": 18,
@@ -202,21 +202,21 @@
         },
         {
           "rank": 22,
-          "id": "QxGt54-oh1A",
-          "artist": "화사 (HWASA)",
-          "title": "Good Goodbye",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:43",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.6MB)"
-        },
-        {
-          "rank": 23,
           "id": "KczYjTVrK_o",
           "artist": "AKMU (악뮤)",
           "title": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
           "distributor": "YG Entertainment",
           "duration": "4:51",
           "audioSpec": "opus 251 (48kHz · 141kbps · 4.9MB)"
+        },
+        {
+          "rank": 23,
+          "id": "QxGt54-oh1A",
+          "artist": "화사 (HWASA)",
+          "title": "Good Goodbye",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:43",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.6MB)"
         },
         {
           "rank": 24,
@@ -247,21 +247,21 @@
         },
         {
           "rank": 27,
-          "id": "29lj9jFfJvY",
-          "artist": "우디 (Woody)",
-          "title": "어제보다 슬픈 오늘",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:57",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.9MB)"
-        },
-        {
-          "rank": 28,
           "id": "Mur4L2B2lwE",
           "artist": "성시경, 박효신, 이석훈, 서인국, VIXX (빅스)",
           "title": "크리스마스니까",
           "distributor": "Kakao Entertainment",
           "duration": "3:46",
           "audioSpec": ""
+        },
+        {
+          "rank": 28,
+          "id": "29lj9jFfJvY",
+          "artist": "우디 (Woody)",
+          "title": "어제보다 슬픈 오늘",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:57",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.9MB)"
         },
         {
           "rank": 29,
@@ -288,7 +288,7 @@
       "label": "Melon HOT 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-24",
-      "updatedAt": "2026-12-24T16:00:07+09:00",
+      "updatedAt": "2026-12-24T18:52:07+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -337,21 +337,21 @@
         },
         {
           "rank": 6,
-          "id": "EAnOKe_B4k8",
-          "artist": "IVE (아이브)",
-          "title": "Looks Can Kill",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
-        },
-        {
-          "rank": 7,
           "id": "e8yat1jrWj4",
           "artist": "BIGBANG (빅뱅)",
           "title": "기립 (GiiiRIP)",
           "distributor": "YG PLUS (YGE)",
           "duration": "2:45",
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
+        },
+        {
+          "rank": 7,
+          "id": "EAnOKe_B4k8",
+          "artist": "IVE (아이브)",
+          "title": "Looks Can Kill",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.1MB)"
         },
         {
           "rank": 8,
@@ -364,21 +364,21 @@
         },
         {
           "rank": 9,
-          "id": "uGM5hvD6ku4",
-          "artist": "RESCENE (리센느)",
-          "title": "MEME",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:01",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
-        },
-        {
-          "rank": 10,
           "id": "V_kzqTam8lQ",
           "artist": "RESCENE (리센느)",
           "title": "Finest Thing",
           "distributor": "Genie Music Corporation",
           "duration": "2:20",
           "audioSpec": "opus 251 (48kHz · 143kbps · 2.4MB)"
+        },
+        {
+          "rank": 10,
+          "id": "uGM5hvD6ku4",
+          "artist": "RESCENE (리센느)",
+          "title": "MEME",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
         },
         {
           "rank": 11,
@@ -445,6 +445,15 @@
         },
         {
           "rank": 18,
+          "id": "SsUU0-rysY4",
+          "artist": "ATEEZ(에이티즈)",
+          "title": "Drip",
+          "distributor": "KQ Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
+        },
+        {
+          "rank": 19,
           "id": "UAbzDLmL94E",
           "artist": "PLAVE",
           "title": "The Answer Is Yes",
@@ -453,22 +462,13 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.4MB)"
         },
         {
-          "rank": 19,
+          "rank": 20,
           "id": "MLQoJJtvXeQ",
           "artist": "PLAVE",
           "title": "Rewind",
           "distributor": "YG PLUS",
           "duration": "2:40",
           "audioSpec": ""
-        },
-        {
-          "rank": 20,
-          "id": "SsUU0-rysY4",
-          "artist": "ATEEZ(에이티즈)",
-          "title": "Drip",
-          "distributor": "KQ Entertainment",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.0MB)"
         },
         {
           "rank": 21,
@@ -490,33 +490,6 @@
         },
         {
           "rank": 23,
-          "id": "RFpPEZ0eBQQ",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "ANTI-HERO",
-          "distributor": "GENIE MUSIC",
-          "duration": "2:56",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
-        },
-        {
-          "rank": 24,
-          "id": "nxKcZUjatYk",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "BACK 2 THE FUTURE",
-          "distributor": "GENIE MUSIC",
-          "duration": "3:13",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
-        },
-        {
-          "rank": 25,
-          "id": "MbH23aD990Q",
-          "artist": "이세계아이돌 (ISEGYE IDOL)",
-          "title": "Dream Residue",
-          "distributor": "GENIE MUSIC",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 2.9MB)"
-        },
-        {
-          "rank": 26,
           "id": "zmD9Stm174k",
           "artist": "NMIXX",
           "title": "긴 소원 (Birthday Wish)",
@@ -525,25 +498,34 @@
           "audioSpec": "opus 251 (48kHz · 128kbps · 3.1MB)"
         },
         {
+          "rank": 24,
+          "id": "RFpPEZ0eBQQ",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "ANTI-HERO",
+          "distributor": "GENIE MUSIC",
+          "duration": "2:56",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 2.8MB)"
+        },
+        {
+          "rank": 25,
+          "id": "nxKcZUjatYk",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "BACK 2 THE FUTURE",
+          "distributor": "GENIE MUSIC",
+          "duration": "3:13",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
+        },
+        {
+          "rank": 26,
+          "id": "MbH23aD990Q",
+          "artist": "이세계아이돌 (ISEGYE IDOL)",
+          "title": "Dream Residue",
+          "distributor": "GENIE MUSIC",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.9MB)"
+        },
+        {
           "rank": 27,
-          "id": "sRke51RR_Ow",
-          "artist": "PLAVE",
-          "title": "Star Trace (Future House Remix by jeonghyeon)",
-          "distributor": "YG PLUS",
-          "duration": "2:45",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 2.7MB)"
-        },
-        {
-          "rank": 28,
-          "id": "tXvMFFtxnog",
-          "artist": "PLAVE",
-          "title": "Star Trace (Afro Remix by IMLAY)",
-          "distributor": "YG PLUS",
-          "duration": "3:48",
-          "audioSpec": "opus 251 (48kHz · 144kbps · 3.9MB)"
-        },
-        {
-          "rank": 29,
           "id": "-ov83ClxtSI",
           "artist": "태연 (TAEYEON)",
           "title": "Unspecial",
@@ -552,13 +534,31 @@
           "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
         },
         {
-          "rank": 30,
+          "rank": 28,
           "id": "F2WbQwiP5vs",
           "artist": "RIIZE",
           "title": "Insomnia",
           "distributor": "SM Entertainment",
           "duration": "3:15",
           "audioSpec": ""
+        },
+        {
+          "rank": 29,
+          "id": "tXvMFFtxnog",
+          "artist": "PLAVE",
+          "title": "Star Trace (Afro Remix by IMLAY)",
+          "distributor": "YG PLUS",
+          "duration": "3:48",
+          "audioSpec": "opus 251 (48kHz · 144kbps · 3.9MB)"
+        },
+        {
+          "rank": 30,
+          "id": "sRke51RR_Ow",
+          "artist": "PLAVE",
+          "title": "Star Trace (Future House Remix by jeonghyeon)",
+          "distributor": "YG PLUS",
+          "duration": "2:45",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 2.7MB)"
         }
       ]
     },
@@ -567,7 +567,7 @@
       "label": "YT Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-24",
-      "updatedAt": "2026-12-24T06:38:47+09:00",
+      "updatedAt": "2026-12-24T18:52:07+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -724,7 +724,7 @@
         },
         {
           "rank": 18,
-          "id": "rV-gewuig78",
+          "id": "za0moRpUMVY",
           "artist": "IVE",
           "title": "Looks Can Kill",
           "distributor": "The Orchard Enterprises",
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-24",
-      "updatedAt": "2026-12-24T16:00:07+09:00",
+      "updatedAt": "2026-12-24T18:52:07+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1138,21 +1138,21 @@
         },
         {
           "rank": 2,
-          "id": "12s3TIigzeI",
-          "artist": "코드 쿤스트 & 정국",
-          "title": "Love is Blind",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:18",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
-        },
-        {
-          "rank": 3,
           "id": "qsqvJpOgrWw",
           "artist": "아일릿",
           "title": "체포하겠어",
           "distributor": "HYBE",
           "duration": "3:02",
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 3,
+          "id": "12s3TIigzeI",
+          "artist": "코드 쿤스트 & 정국",
+          "title": "Love is Blind",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:18",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
         },
         {
           "rank": 4,
@@ -1174,6 +1174,15 @@
         },
         {
           "rank": 6,
+          "id": "fRyhqobl0sk",
+          "artist": "Mariah Carey",
+          "title": "All I Want for Christmas Is You",
+          "distributor": "Columbia",
+          "duration": "4:02",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 7,
           "id": "CHBGHjOWnm4",
           "artist": "머무르",
           "title": "꿈꾸던 어른이 되었나요?",
@@ -1182,22 +1191,13 @@
           "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "id": "CqQJVpO5vbQ",
           "artist": "검정치마",
           "title": "Ling Ling",
           "distributor": "Genie Music",
           "duration": "3:49",
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
-        },
-        {
-          "rank": 8,
-          "id": "CgmGJZjLmes",
-          "artist": "팀",
-          "title": "사랑한 만큼",
-          "distributor": "MUSIC&NEW",
-          "duration": "4:42",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
         },
         {
           "rank": 9,
@@ -1210,24 +1210,15 @@
         },
         {
           "rank": 10,
-          "id": "fRyhqobl0sk",
-          "artist": "Mariah Carey",
-          "title": "All I Want for Christmas Is You",
-          "distributor": "Columbia",
-          "duration": "4:02",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+          "id": "CgmGJZjLmes",
+          "artist": "팀",
+          "title": "사랑한 만큼",
+          "distributor": "MUSIC&NEW",
+          "duration": "4:42",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
         },
         {
           "rank": 11,
-          "id": "DBOyG7y_FQg",
-          "artist": "코르티스",
-          "title": "REDRED",
-          "distributor": "BIGHIT MUSIC",
-          "duration": "2:44",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
-        },
-        {
-          "rank": 12,
           "id": "hGqYdubpcCM",
           "artist": "NMIXX",
           "title": "Heavy Serenade",
@@ -1236,16 +1227,16 @@
           "audioSpec": "opus 251 (48kHz · 130kbps · 2.8MB)"
         },
         {
-          "rank": 13,
-          "id": "Q4AE3ub4nBM",
-          "artist": "Hearts2Hearts",
-          "title": "RUDE!",
-          "distributor": "SM Entertainment",
-          "duration": "3:20",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 3.2MB)"
+          "rank": 12,
+          "id": "DBOyG7y_FQg",
+          "artist": "코르티스",
+          "title": "REDRED",
+          "distributor": "BIGHIT MUSIC",
+          "duration": "2:44",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 2.5MB)"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
@@ -1254,16 +1245,16 @@
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
-          "rank": 15,
-          "id": "-_r_Y5nuHlo",
-          "artist": "검정치마",
-          "title": "한시 오분 (1:05)",
-          "distributor": "YG PLUS",
-          "duration": "4:00",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
+          "rank": 14,
+          "id": "Q4AE3ub4nBM",
+          "artist": "Hearts2Hearts",
+          "title": "RUDE!",
+          "distributor": "SM Entertainment",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 3.2MB)"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "1uDzUPzS2w8",
           "artist": "리센느",
           "title": "LOVE ATTACK",
@@ -1272,16 +1263,16 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
-          "rank": 17,
-          "id": "InCd0ElKUAQ",
-          "artist": "최정철",
-          "title": "사랑은 왜 해",
-          "distributor": "Recording Industry Association of Korea",
-          "duration": "3:59",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
+          "rank": 16,
+          "id": "-_r_Y5nuHlo",
+          "artist": "검정치마",
+          "title": "한시 오분 (1:05)",
+          "distributor": "YG PLUS",
+          "duration": "4:00",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "nrBsmCzbE0U",
           "artist": "리센느",
           "title": "백화요란 (Inside Out)",
@@ -1290,16 +1281,16 @@
           "audioSpec": "opus 251 (48kHz · 135kbps · 3.4MB)"
         },
         {
-          "rank": 19,
-          "id": "fKUKduhTP9I",
-          "artist": "코드 쿤스트 & DPR IAN",
-          "title": "Prankstar",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:58",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+          "rank": 18,
+          "id": "InCd0ElKUAQ",
+          "artist": "최정철",
+          "title": "사랑은 왜 해",
+          "distributor": "Recording Industry Association of Korea",
+          "duration": "3:59",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "id": "XDzGoMtSqZA",
           "artist": "아일릿",
           "title": "It's Me",
@@ -1308,34 +1299,16 @@
           "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
         },
         {
-          "rank": 21,
-          "id": "z0em-2fqIZE",
-          "artist": "식케이 & 릴 모쉬핏",
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "rank": 20,
+          "id": "fKUKduhTP9I",
+          "artist": "코드 쿤스트 & DPR IAN",
+          "title": "Prankstar",
           "distributor": "Kakao Entertainment",
-          "duration": "4:40",
-          "audioSpec": ""
+          "duration": "3:58",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
         },
         {
-          "rank": 22,
-          "id": "wKF-mcbwHjo",
-          "artist": "GOT7",
-          "title": "하지하지마",
-          "distributor": "JYP Entertainment Corporation",
-          "duration": "3:17",
-          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
-        },
-        {
-          "rank": 23,
-          "id": "P3sRGVn974I",
-          "artist": "에이티즈",
-          "title": "BAD",
-          "distributor": "KQ Entertainment",
-          "duration": "3:20",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
-        },
-        {
-          "rank": 24,
+          "rank": 21,
           "id": "E14GhREIi18",
           "artist": "Kelly Clarkson",
           "title": "Underneath the Tree",
@@ -1344,31 +1317,58 @@
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.5MB)"
         },
         {
-          "rank": 25,
-          "id": "bB8rDZPNjyI",
-          "artist": "Crush",
-          "title": "삐그덕 (feat. 아이유)",
+          "rank": 22,
+          "id": "Meh4tHXaaGM",
+          "artist": "Michael Bublé",
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "distributor": "143/Reprise",
+          "duration": "3:27",
+          "audioSpec": ""
+        },
+        {
+          "rank": 23,
+          "id": "z0em-2fqIZE",
+          "artist": "식케이 & 릴 모쉬핏",
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
           "distributor": "Kakao Entertainment",
-          "duration": "3:01",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
+          "duration": "4:40",
+          "audioSpec": ""
+        },
+        {
+          "rank": 24,
+          "id": "Z0ajuTaHBtM",
+          "artist": "Bobby Helms",
+          "title": "Jingle Bell Rock",
+          "distributor": "Universal Music Group",
+          "duration": "2:11",
+          "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
+        },
+        {
+          "rank": 25,
+          "id": "2TEAh5SHZGs",
+          "artist": "Ariana Grande",
+          "title": "Santa Tell Me",
+          "distributor": "Universal Music Group",
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
           "rank": 26,
-          "id": "v8mCh6TZfEU",
-          "artist": "진영",
-          "title": "외사랑 (feat. 최유리)",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:16",
-          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
+          "id": "wKF-mcbwHjo",
+          "artist": "GOT7",
+          "title": "하지하지마",
+          "distributor": "JYP Entertainment Corporation",
+          "duration": "3:17",
+          "audioSpec": "opus 251 (48kHz · 132kbps · 3.1MB)"
         },
         {
           "rank": 27,
-          "id": "jWYFI10cZfw",
-          "artist": "최유리",
-          "title": "생각을 멈추다 보면",
-          "distributor": "NHN BUGS",
-          "duration": "3:17",
-          "audioSpec": "opus 251 (48kHz · 139kbps · 3.2MB)"
+          "id": "P3sRGVn974I",
+          "artist": "에이티즈",
+          "title": "BAD",
+          "distributor": "KQ Entertainment",
+          "duration": "3:20",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 3.1MB)"
         },
         {
           "rank": 28,
@@ -1381,21 +1381,21 @@
         },
         {
           "rank": 29,
-          "id": "Meh4tHXaaGM",
-          "artist": "Michael Bublé",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "distributor": "143/Reprise",
-          "duration": "3:27",
-          "audioSpec": ""
+          "id": "bB8rDZPNjyI",
+          "artist": "Crush",
+          "title": "삐그덕 (feat. 아이유)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:01",
+          "audioSpec": "opus 251 (48kHz · 139kbps · 3.0MB)"
         },
         {
           "rank": 30,
-          "id": "2TEAh5SHZGs",
-          "artist": "Ariana Grande",
-          "title": "Santa Tell Me",
-          "distributor": "Universal Music Group",
-          "duration": "3:25",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
+          "id": "v8mCh6TZfEU",
+          "artist": "진영",
+          "title": "외사랑 (feat. 최유리)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:16",
+          "audioSpec": "opus 251 (48kHz · 138kbps · 3.2MB)"
         }
       ]
     },
@@ -1404,7 +1404,7 @@
       "label": "Apple Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-24",
-      "updatedAt": "2026-12-24T16:00:07+09:00",
+      "updatedAt": "2026-12-24T18:52:07+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1489,30 +1489,30 @@
         },
         {
           "rank": 10,
-          "id": "Meh4tHXaaGM",
-          "artist": "Michael Bublé",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "distributor": "143/Reprise",
-          "duration": "3:27",
-          "audioSpec": ""
-        },
-        {
-          "rank": 11,
-          "id": "2TEAh5SHZGs",
-          "artist": "Ariana Grande",
-          "title": "Santa Tell Me",
-          "distributor": "Universal Music Group",
-          "duration": "3:25",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
-        },
-        {
-          "rank": 12,
           "id": "MLrx0P8p_s8",
           "artist": "Wham!",
           "title": "Last Christmas (Single Version)",
           "distributor": "Epic",
           "duration": "4:47",
           "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 11,
+          "id": "Meh4tHXaaGM",
+          "artist": "Michael Bublé",
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "distributor": "143/Reprise",
+          "duration": "3:27",
+          "audioSpec": ""
+        },
+        {
+          "rank": 12,
+          "id": "2TEAh5SHZGs",
+          "artist": "Ariana Grande",
+          "title": "Santa Tell Me",
+          "distributor": "Universal Music Group",
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
           "rank": 13,
@@ -1606,15 +1606,6 @@
         },
         {
           "rank": 23,
-          "id": "IEwwQkqJbN8",
-          "artist": "Bing Crosby",
-          "title": "White Christmas",
-          "distributor": "The Orchard Enterprises",
-          "duration": "3:08",
-          "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
-        },
-        {
-          "rank": 24,
           "id": "as5K53VFLzc",
           "artist": "Eartha Kitt",
           "title": "Santa Baby (Remastered 2001)",
@@ -1623,16 +1614,16 @@
           "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
         },
         {
-          "rank": 25,
-          "id": "5iASnv_6qDg",
-          "artist": "Dan + Shay",
-          "title": "Officially Christmas",
-          "distributor": "Dan + Shay - Topic",
-          "duration": "2:59",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 2.9MB)"
+          "rank": 24,
+          "id": "IEwwQkqJbN8",
+          "artist": "Bing Crosby",
+          "title": "White Christmas",
+          "distributor": "The Orchard Enterprises",
+          "duration": "3:08",
+          "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "id": "VcMWUArO8ak",
           "artist": "Donny Hathaway",
           "title": "This Christmas",
@@ -1641,16 +1632,16 @@
           "audioSpec": ""
         },
         {
-          "rank": 27,
-          "id": "xukbqwRuN5w",
-          "artist": "Ella Langley",
-          "title": "Choosin' Texas",
-          "distributor": "SAWGOD/Columbia",
-          "duration": "3:52",
-          "audioSpec": "opus 251 (48kHz · 142kbps · 3.9MB)"
+          "rank": 26,
+          "id": "5iASnv_6qDg",
+          "artist": "Dan + Shay",
+          "title": "Officially Christmas",
+          "distributor": "Dan + Shay - Topic",
+          "duration": "2:59",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 2.9MB)"
         },
         {
-          "rank": 28,
+          "rank": 27,
           "id": "Ld-j7vEAOew",
           "artist": "Ed Sheeran & Elton John",
           "title": "Merry Christmas",
@@ -1659,22 +1650,31 @@
           "audioSpec": ""
         },
         {
-          "rank": 29,
-          "id": "foazQajBRIc",
-          "artist": "Gwen Stefani",
-          "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+          "rank": 28,
+          "id": "nYmPZrvThW8",
+          "artist": "Jackson 5",
+          "title": "Santa Claus Is Coming To Town",
           "distributor": "Universal Music Group",
-          "duration": "2:37",
-          "audioSpec": ""
+          "duration": "2:25",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
         },
         {
-          "rank": 30,
+          "rank": 29,
           "id": "7QxxwMsSGhM",
           "artist": "Taylor Swift",
           "title": "Christmas Tree Farm",
           "distributor": "Universal Music Group",
           "duration": "3:53",
           "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
+        },
+        {
+          "rank": 30,
+          "id": "foazQajBRIc",
+          "artist": "Gwen Stefani",
+          "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+          "distributor": "Universal Music Group",
+          "duration": "2:37",
+          "audioSpec": ""
         }
       ]
     },

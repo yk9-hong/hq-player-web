@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:46:44+09:00",
+  "updatedAt": "2026-12-26T06:38:15+09:00",
   "date": "2026-12-26",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -566,8 +566,8 @@
       "id": "ytm_kr",
       "label": "YT Music 한국 Top 30",
       "refreshPolicy": "3h",
-      "updated": "2026-12-25",
-      "updatedAt": "2026-12-25T18:48:30+09:00",
+      "updated": "2026-12-26",
+      "updatedAt": "2026-12-26T06:38:15+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -724,7 +724,7 @@
         },
         {
           "rank": 18,
-          "id": "za0moRpUMVY",
+          "id": "rV-gewuig78",
           "artist": "IVE",
           "title": "Looks Can Kill",
           "distributor": "The Orchard Enterprises",
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-26",
-      "updatedAt": "2026-12-26T03:46:44+09:00",
+      "updatedAt": "2026-12-26T06:38:15+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1228,21 +1228,21 @@
         },
         {
           "rank": 12,
-          "id": "Cb8WBeY7Rsc",
-          "artist": "Dean Martin",
-          "title": "Let It Snow! Let It Snow! Let It Snow!",
-          "distributor": "Kontor New Media GmbH",
-          "duration": "1:54",
-          "audioSpec": "opus 251 (48kHz · 108kbps · 1.5MB)"
-        },
-        {
-          "rank": 13,
           "id": "ZrPE-8vPPRQ",
           "artist": "EXO",
           "title": "첫 눈",
           "distributor": "SM Entertainment",
           "duration": "3:28",
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.4MB)"
+        },
+        {
+          "rank": 13,
+          "id": "Cb8WBeY7Rsc",
+          "artist": "Dean Martin",
+          "title": "Let It Snow! Let It Snow! Let It Snow!",
+          "distributor": "Kontor New Media GmbH",
+          "duration": "1:54",
+          "audioSpec": "opus 251 (48kHz · 108kbps · 1.5MB)"
         },
         {
           "rank": 14,
@@ -1273,21 +1273,21 @@
         },
         {
           "rank": 17,
-          "id": "rodFpxo7wkE",
-          "artist": "리센느",
-          "title": "With",
-          "distributor": "Genie Music Corporation",
-          "duration": "3:11",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
-        },
-        {
-          "rank": 18,
           "id": "CqQJVpO5vbQ",
           "artist": "검정치마",
           "title": "Ling Ling",
           "distributor": "Genie Music",
           "duration": "3:49",
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
+        },
+        {
+          "rank": 18,
+          "id": "rodFpxo7wkE",
+          "artist": "리센느",
+          "title": "With",
+          "distributor": "Genie Music Corporation",
+          "duration": "3:11",
+          "audioSpec": "opus 251 (48kHz · 134kbps · 3.1MB)"
         },
         {
           "rank": 19,
@@ -1336,21 +1336,21 @@
         },
         {
           "rank": 24,
-          "id": "9JQU_3Mx6xY",
-          "artist": "Andy Williams",
-          "title": "It's the Most Wonderful Time of the Year",
-          "distributor": "Columbia/Legacy",
-          "duration": "2:32",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.3MB)"
-        },
-        {
-          "rank": 25,
           "id": "Mur4L2B2lwE",
           "artist": "성시경, 박효신, 이석훈, 서인국 & VIXX",
           "title": "크리스마스니까",
           "distributor": "Kakao Entertainment",
           "duration": "3:46",
           "audioSpec": ""
+        },
+        {
+          "rank": 25,
+          "id": "9JQU_3Mx6xY",
+          "artist": "Andy Williams",
+          "title": "It's the Most Wonderful Time of the Year",
+          "distributor": "Columbia/Legacy",
+          "duration": "2:32",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.3MB)"
         },
         {
           "rank": 26,
@@ -1363,21 +1363,21 @@
         },
         {
           "rank": 27,
-          "id": "1uDzUPzS2w8",
-          "artist": "리센느",
-          "title": "LOVE ATTACK",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
-        },
-        {
-          "rank": 28,
           "id": "ytENsphA_BI",
           "artist": "Alessia Cara",
           "title": "Make It to Christmas",
           "distributor": "Universal Music Group",
           "duration": "3:32",
           "audioSpec": ""
+        },
+        {
+          "rank": 28,
+          "id": "1uDzUPzS2w8",
+          "artist": "리센느",
+          "title": "LOVE ATTACK",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
           "rank": 29,
@@ -1390,12 +1390,12 @@
         },
         {
           "rank": 30,
-          "id": "XDzGoMtSqZA",
-          "artist": "아일릿",
-          "title": "It's Me",
-          "distributor": "BELIFT LAB",
-          "duration": "2:19",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 2.1MB)"
+          "id": "Q8a1Im3LIQo",
+          "artist": "이무진",
+          "title": "눈이 오잖아(feat. 헤이즈)",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:53",
+          "audioSpec": ""
         }
       ]
     },
@@ -1404,7 +1404,7 @@
       "label": "Apple Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-26",
-      "updatedAt": "2026-12-26T03:46:44+09:00",
+      "updatedAt": "2026-12-26T06:38:15+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1507,24 +1507,6 @@
         },
         {
           "rank": 12,
-          "id": "2TEAh5SHZGs",
-          "artist": "Ariana Grande",
-          "title": "Santa Tell Me",
-          "distributor": "Universal Music Group",
-          "duration": "3:25",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
-        },
-        {
-          "rank": 13,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas (Single Version)",
-          "distributor": "Epic",
-          "duration": "4:47",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
-        },
-        {
-          "rank": 14,
           "id": "EwntAXX9rGc",
           "artist": "Elton John",
           "title": "Step into Christmas",
@@ -1533,16 +1515,25 @@
           "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
         },
         {
-          "rank": 15,
-          "id": "Meh4tHXaaGM",
-          "artist": "Michael Bublé",
-          "title": "It's Beginning to Look a Lot like Christmas",
-          "distributor": "143/Reprise",
-          "duration": "3:27",
-          "audioSpec": ""
+          "rank": 13,
+          "id": "2TEAh5SHZGs",
+          "artist": "Ariana Grande",
+          "title": "Santa Tell Me",
+          "distributor": "Universal Music Group",
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
-          "rank": 16,
+          "rank": 14,
+          "id": "MLrx0P8p_s8",
+          "artist": "Wham!",
+          "title": "Last Christmas (Single Version)",
+          "distributor": "Epic",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
+        },
+        {
+          "rank": 15,
           "id": "5LUfDEATQHM",
           "artist": "Eagles",
           "title": "Please Come Home for Christmas",
@@ -1551,16 +1542,16 @@
           "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
         },
         {
-          "rank": 17,
-          "id": "RQIhtiP2iRc",
-          "artist": "Justin Bieber",
-          "title": "Mistletoe",
-          "distributor": "Universal Music Group",
-          "duration": "3:04",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+          "rank": 16,
+          "id": "Meh4tHXaaGM",
+          "artist": "Michael Bublé",
+          "title": "It's Beginning to Look a Lot like Christmas",
+          "distributor": "143/Reprise",
+          "duration": "3:27",
+          "audioSpec": ""
         },
         {
-          "rank": 18,
+          "rank": 17,
           "id": "CmIBl7P71ew",
           "artist": "José Feliciano",
           "title": "Feliz Navidad",
@@ -1569,13 +1560,22 @@
           "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "id": "2pPhuG_VJgA",
           "artist": "Jonas Brothers",
           "title": "Like It's Christmas",
           "distributor": "Universal Music Group",
           "duration": "3:21",
           "audioSpec": "opus 251 (48kHz · 140kbps · 3.3MB)"
+        },
+        {
+          "rank": 19,
+          "id": "RQIhtiP2iRc",
+          "artist": "Justin Bieber",
+          "title": "Mistletoe",
+          "distributor": "Universal Music Group",
+          "duration": "3:04",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 20,
@@ -1606,15 +1606,6 @@
         },
         {
           "rank": 23,
-          "id": "IEwwQkqJbN8",
-          "artist": "Bing Crosby",
-          "title": "White Christmas",
-          "distributor": "The Orchard Enterprises",
-          "duration": "3:08",
-          "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
-        },
-        {
-          "rank": 24,
           "id": "nYmPZrvThW8",
           "artist": "Jackson 5",
           "title": "Santa Claus Is Coming To Town",
@@ -1623,22 +1614,31 @@
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.2MB)"
         },
         {
-          "rank": 25,
-          "id": "as5K53VFLzc",
-          "artist": "Eartha Kitt",
-          "title": "Santa Baby (Remastered 2001)",
-          "distributor": "RCA Records Label",
-          "duration": "3:26",
-          "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
+          "rank": 24,
+          "id": "IEwwQkqJbN8",
+          "artist": "Bing Crosby",
+          "title": "White Christmas",
+          "distributor": "The Orchard Enterprises",
+          "duration": "3:08",
+          "audioSpec": "opus 251 (48kHz · 106kbps · 2.4MB)"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "id": "UF19hswQUq4",
           "artist": "Doris Day",
           "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
           "distributor": "Legacy/Columbia",
           "duration": "2:37",
           "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
+        },
+        {
+          "rank": 26,
+          "id": "as5K53VFLzc",
+          "artist": "Eartha Kitt",
+          "title": "Santa Baby (Remastered 2001)",
+          "distributor": "RCA Records Label",
+          "duration": "3:26",
+          "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
         },
         {
           "rank": 27,

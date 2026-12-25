@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:58:04+09:00",
+  "updatedAt": "2026-12-25T12:51:51+09:00",
   "date": "2026-12-25",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-25",
-      "updatedAt": "2026-12-25T09:58:04+09:00",
+      "updatedAt": "2026-12-25T12:51:51+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1138,21 +1138,21 @@
         },
         {
           "rank": 2,
-          "id": "qsqvJpOgrWw",
-          "artist": "아일릿",
-          "title": "체포하겠어",
-          "distributor": "HYBE",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
-        },
-        {
-          "rank": 3,
           "id": "fRyhqobl0sk",
           "artist": "Mariah Carey",
           "title": "All I Want for Christmas Is You",
           "distributor": "Columbia",
           "duration": "4:02",
           "audioSpec": "opus 251 (48kHz · 130kbps · 3.7MB)"
+        },
+        {
+          "rank": 3,
+          "id": "qsqvJpOgrWw",
+          "artist": "아일릿",
+          "title": "체포하겠어",
+          "distributor": "HYBE",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
           "rank": 4,
@@ -1192,21 +1192,21 @@
         },
         {
           "rank": 8,
-          "id": "E14GhREIi18",
-          "artist": "Kelly Clarkson",
-          "title": "Underneath the Tree",
-          "distributor": "Legacy Recordings",
-          "duration": "3:50",
-          "audioSpec": "opus 251 (48kHz · 129kbps · 3.5MB)"
-        },
-        {
-          "rank": 9,
           "id": "CHBGHjOWnm4",
           "artist": "머무르",
           "title": "꿈꾸던 어른이 되었나요?",
           "distributor": "ALOADED AB",
           "duration": "4:09",
           "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
+        },
+        {
+          "rank": 9,
+          "id": "E14GhREIi18",
+          "artist": "Kelly Clarkson",
+          "title": "Underneath the Tree",
+          "distributor": "Legacy Recordings",
+          "duration": "3:50",
+          "audioSpec": "opus 251 (48kHz · 129kbps · 3.5MB)"
         },
         {
           "rank": 10,
@@ -1300,21 +1300,21 @@
         },
         {
           "rank": 20,
-          "id": "1uDzUPzS2w8",
-          "artist": "리센느",
-          "title": "LOVE ATTACK",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:02",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
-        },
-        {
-          "rank": 21,
           "id": "InCd0ElKUAQ",
           "artist": "최정철",
           "title": "사랑은 왜 해",
           "distributor": "Recording Industry Association of Korea",
           "duration": "3:59",
           "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
+        },
+        {
+          "rank": 21,
+          "id": "1uDzUPzS2w8",
+          "artist": "리센느",
+          "title": "LOVE ATTACK",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:02",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
         },
         {
           "rank": 22,
@@ -1404,7 +1404,7 @@
       "label": "Apple Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-25",
-      "updatedAt": "2026-12-25T09:58:04+09:00",
+      "updatedAt": "2026-12-25T12:51:51+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1507,15 +1507,6 @@
         },
         {
           "rank": 12,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas (Single Version)",
-          "distributor": "Epic",
-          "duration": "4:47",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
-        },
-        {
-          "rank": 13,
           "id": "a7J35SCxAG4",
           "artist": "Darlene Love",
           "title": "Christmas (Baby Please Come Home)",
@@ -1524,7 +1515,7 @@
           "audioSpec": "opus 251 (48kHz · 114kbps · 2.3MB)"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "id": "EwntAXX9rGc",
           "artist": "Elton John",
           "title": "Step into Christmas",
@@ -1533,22 +1524,31 @@
           "audioSpec": "opus 251 (48kHz · 132kbps · 4.2MB)"
         },
         {
-          "rank": 15,
-          "id": "Meh4tHXaaGM",
-          "artist": "Michael Bublé",
-          "title": "It's Beginning To Look a Lot Like Christmas",
-          "distributor": "143/Reprise",
-          "duration": "3:27",
-          "audioSpec": ""
+          "rank": 14,
+          "id": "MLrx0P8p_s8",
+          "artist": "Wham!",
+          "title": "Last Christmas (Single Version)",
+          "distributor": "Epic",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "id": "5LUfDEATQHM",
           "artist": "Eagles",
           "title": "Please Come Home for Christmas",
           "distributor": "Rhino/Elektra",
           "duration": "3:00",
           "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
+        },
+        {
+          "rank": 16,
+          "id": "Meh4tHXaaGM",
+          "artist": "Michael Bublé",
+          "title": "It's Beginning To Look a Lot Like Christmas",
+          "distributor": "143/Reprise",
+          "duration": "3:27",
+          "audioSpec": ""
         },
         {
           "rank": 17,
@@ -1669,12 +1669,12 @@
         },
         {
           "rank": 30,
-          "id": "7QxxwMsSGhM",
-          "artist": "Taylor Swift",
-          "title": "Christmas Tree Farm",
+          "id": "BQrhDx4TQ1M",
+          "artist": "Katy Perry",
+          "title": "Cozy Little Christmas",
           "distributor": "Universal Music Group",
-          "duration": "3:53",
-          "audioSpec": "opus 251 (48kHz · 134kbps · 3.7MB)"
+          "duration": "3:03",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
         }
       ]
     },

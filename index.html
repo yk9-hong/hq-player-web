@@ -950,11 +950,11 @@
     <!-- Android 앱 구버전 사용 시 표시되는 새 버전 업데이트 안내 배너 (일반 브라우저 및 최신 버전에서는 자동 숨김) -->
     <div id="apk-update-bar" class="notice notice-update" style="display:none;">
       <div>
-        <strong id="apk-update-title">새 앱 업데이트 (v1.0.8) 출시:</strong>
-        <span id="apk-update-note">Cloudflare Pages(hq-player.pages.dev) 기본 도메인 전환 및 GitHub Pages(10kpro) 듀얼 호스트·딥링크 지원</span>
+        <strong id="apk-update-title">새 앱 업데이트 (v1.0.9) 출시:</strong>
+        <span id="apk-update-note">[PREWARM] 이중 iframe 상태 머신 보강·백그라운드 슬립 보호(30s) 및 UI 정리</span>
       </div>
       <div class="notice-actions">
-        <a id="apk-update-btn" class="btn btn-primary" href="https://hq-player.pages.dev/hq-player.apk?v=1.0.8" style="flex:1;">새 버전 다운로드 · 업데이트</a>
+        <a id="apk-update-btn" class="btn btn-primary" href="https://hq-player.pages.dev/hq-player.apk?v=1.0.9" style="flex:1;">새 버전 다운로드 · 업데이트</a>
         <button id="apk-update-dismiss-btn" type="button" style="flex-shrink:0;">나중에</button>
       </div>
     </div>
@@ -1385,7 +1385,7 @@
     </div>
 
     <!-- [PREWARM] 사전워밍 진단 로그 (접이식, 최근 20줄 표시) -->
-    <details id="prewarm-log-card" class="prewarm-log-card" open>
+    <details id="prewarm-log-card" class="prewarm-log-card">
       <summary>사전워밍 로그</summary>
       <div id="prewarm-log" class="prewarm-log"></div>
     </details>
@@ -1822,7 +1822,7 @@
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
       const QUALITY_GUIDE_KEY = "hq_quality_guide_done_v1";
       const ASPECT_STORAGE_KEY = "hq_player_aspect_v1";
-      const WEB_APP_VERSION = "v1.0.8";
+      const WEB_APP_VERSION = "v1.0.9";
       const WEB_BUILD_DATE = "2026.12.26";
       const APP_CREATOR = "10kpro";
       const QUALITY_LABELS = {
@@ -2896,8 +2896,7 @@
           customIdsInput.value = list.map((t) => t.id).join(", ");
           const sp = document.getElementById("scroll-pane");
           if (sp) sp.scrollTop = 0;
-          applyNewTrackList(list, false);
-          if (shouldAutoPlay && player) player.loadVideoById(list[0].id);
+          applyNewTrackList(list, false, shouldAutoPlay);
           if (updateHistory) {
             const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
             try { window.history.replaceState(null, "", cleanPath); } catch (_) {}
@@ -2948,8 +2947,7 @@
         customIdsInput.value = mapped.map((t) => t.id).join(", ");
         const sp = document.getElementById("scroll-pane");
         if (sp) sp.scrollTop = 0;
-        applyNewTrackList(mapped, false);
-        if (shouldAutoPlay && player) player.loadVideoById(mapped[0].id);
+        applyNewTrackList(mapped, false, shouldAutoPlay);
         if (updateHistory) {
           const cleanPath = window.location.pathname.replace(/\/index\.html$/i, "/");
           try {
@@ -2973,8 +2971,8 @@
               { src: "https://i.ytimg.com/vi/" + t.id + "/hqdefault.jpg", sizes: "480x360", type: "image/jpeg" }
             ]
           });
-          navigator.mediaSession.setActionHandler("previoustrack", () => { dualCancelStandby(); selectTrack(currentIndex - 1, true); });
-          navigator.mediaSession.setActionHandler("nexttrack", () => { dualCancelStandby(); selectTrack(currentIndex + 1, true); });
+          navigator.mediaSession.setActionHandler("previoustrack", () => { consecutiveErrors = 0; selectTrackManual(currentIndex - 1); });
+          navigator.mediaSession.setActionHandler("nexttrack", () => { consecutiveErrors = 0; selectTrackManual(currentIndex + 1); });
           navigator.mediaSession.setActionHandler("play", () => {
             if (isPlayerReady && player) player.playVideo();
           });
@@ -3031,7 +3029,7 @@
         tracks.forEach((t, idx) => {
           const row = document.createElement("div");
           row.className = "track" + (idx === currentIndex ? " active" : "");
-          row.addEventListener("click", () => { dualCancelStandby(); selectTrack(idx, true); });
+          row.addEventListener("click", () => { consecutiveErrors = 0; selectTrackManual(idx); });
 
           const left = document.createElement("div");
           left.className = "track-left";
@@ -3151,6 +3149,7 @@
           clearTimeout(autoSkipTimerId);
           autoSkipTimerId = null;
         }
+        dual.failedVid = "";
         currentIndex = ((idx % tracks.length) + tracks.length) % tracks.length;
         updateNowPlaying();
         renderTracks();
@@ -3223,6 +3222,12 @@
         ready: { a: false, b: false },
         standbyState: "IDLE",             // IDLE | WARMING | PRIMED
         standbyVid: "",
+        failedVid: "",                    // [PREWARM] 직전 워밍업 실패 트랙 (1초 주기 재시도 폭주 차단)
+        standbyMounted: false,            // [PREWARM] slot-b 지연 마운트 완료 여부
+        mountFirstId: "",
+        mountParams: null,
+        lazyMountTimerId: null,
+        lazyMountUsesIdle: false,
         warmStartAt: 0,
         primedAt: 0,
         ttlTimerId: null,
@@ -3241,6 +3246,9 @@
         dualHandleStandbyState: dualHandleStandbyState,
         dualHandleActiveEnded: dualHandleActiveEnded,
         dualCancelStandby: dualCancelStandby,
+        dualPromoteStandby: dualPromoteStandby,
+        selectTrackManual: selectTrackManual,
+        dualMountStandbySlot: dualMountStandbySlot,
       };
 
       function dualLog(event, fields) {
@@ -3285,10 +3293,29 @@
         }
       }
 
+      function dualClearLazyMount() {
+        if (dual.lazyMountTimerId !== null) {
+          if (dual.lazyMountUsesIdle && typeof window.cancelIdleCallback === "function") {
+            try { window.cancelIdleCallback(dual.lazyMountTimerId); } catch (_) {}
+          } else {
+            clearTimeout(dual.lazyMountTimerId);
+          }
+          dual.lazyMountTimerId = null;
+          dual.lazyMountUsesIdle = false;
+        }
+      }
+
+      function notifyAndroidPlaybackState(isPlaying) {
+        if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
+          try { window.AndroidPlayerBridge.onPlaybackStateChanged(Boolean(isPlaying)); } catch (_) {}
+        }
+      }
+
       function dualResetAll() {
         dualClearTtl();
         dual.standbyState = "IDLE";
         dual.standbyVid = "";
+        dual.failedVid = "";
         dual.warmStartAt = 0;
         dual.primedAt = 0;
         dual.pendingHandoverVid = "";
@@ -3342,6 +3369,8 @@
         if (dual.standbyState !== "IDLE" && dual.standbyVid !== nextVid) {
           dualCancelStandby();
         }
+        // [PREWARM] onError 발생 실패 트랙 재시도 폭주 차단 (현재 트랙 변경 시 failedVid 리셋)
+        if (dual.failedVid && nextVid === dual.failedVid) return;
         if (dual.standbyState !== "IDLE") return;
         let state = -1;
         try {
@@ -3373,6 +3402,19 @@
         const sp = dual.players[slotKey];
         if (!sp) return;
         if (dual.standbyState === "WARMING") {
+          // [PREWARM] P2-8 프리롤 광고 가드: video_id가 목표 standbyVid와 다르면 PRIMED/seekTo 보류
+          let curVid = "";
+          try {
+            if (typeof sp.getVideoData === "function") {
+              const vd = sp.getVideoData();
+              curVid = vd && vd.video_id ? String(vd.video_id) : "";
+            }
+          } catch (_) {}
+          if (curVid && dual.standbyVid && curVid !== dual.standbyVid) {
+            try { sp.mute(); } catch (_) {}
+            dualLog("WARMUP_AD_GUARD", { got: curVid, expect: dual.standbyVid, vis: document.visibilityState });
+            return;
+          }
           try {
             sp.pauseVideo();
             sp.seekTo(0, true);
@@ -3401,66 +3443,87 @@
           } catch (_) {}
         }
       }
-      // [PREWARM] 활성 곡 ENDED 처리: (a) PRIMED handover / (b) WARMING 중 스왑 / (c) false = 단일 로드 폴백
-      function dualHandleActiveEnded(t) {
-        if (!dual.enabled || !t) return false;
+
+      // [PREWARM] 공용 핸드오버 승격 헬퍼: 자동 ENDED 및 수동 트랙 이동 시 PRIMED/WARMING 슬롯 즉시 승격
+      function dualPromoteStandby(targetIdx, handoverRefVid, isManual) {
+        if (!dual.enabled || !tracks.length) return false;
+        const normIdx = ((targetIdx % tracks.length) + tracks.length) % tracks.length;
+        const target = tracks[normIdx];
+        if (!target) return false;
         const sb = dualOtherSlot(dual.activeSlot);
         const sp = dual.players[sb];
-        dualLog("ACTIVE_ENDED", { vid: t.id, standbyState: dual.standbyState, vis: document.visibilityState });
-        dual.endedAt = Date.now();
-        // [PREWARM] 가드는 "standby가 기대한 다음 곡으로 여전히 프리밍되어 있는가" 검증 —
-        // 종료된 곡(t.id)이 아니라 다음 곡(dualNextVideoId())과 비교해야 한다.
-        // (과거 버그: t.id 비교는 다중 트랙에서 절대 성립하지 않아 handover가 항상
-        //  단일 로드 폴백으로 fell back — 2026-12-26 실기기 검증에서 발견)
-        if (!sp || dual.standbyVid !== dualNextVideoId()) return false;
+        const prevState = dual.standbyState;
+        if (!sp || (prevState !== "PRIMED" && prevState !== "WARMING") || dual.standbyVid !== target.id) {
+          return false;
+        }
         dual.savedVolume = -1;
         try {
           if (player && typeof player.getVolume === "function") dual.savedVolume = player.getVolume();
         } catch (_) {}
-        if (dual.standbyState === "PRIMED") {
-          // (a) PRIMED handover: 활성 정지 -> z-index 스왑 -> unMute+볼륨복원+playVideo -> 역할 교체
-          try {
-            if (player && typeof player.stopVideo === "function") player.stopVideo();
-          } catch (_) {}
-          dual.activeSlot = sb;
-          player = sp;
-          dualApplyZ();
-          try {
-            sp.unMute();
-            if (dual.savedVolume >= 0) sp.setVolume(dual.savedVolume);
-            sp.playVideo();
-          } catch (_) {}
-          dualClearTtl();
-          dual.standbyState = "IDLE";
-          dual.standbyVid = "";
-          dual.warmStartAt = 0;
-          dual.primedAt = 0;
-          dual.pendingHandoverVid = t.id;
-          selectTrack(currentIndex + 1, true, true);
-          return true;
+        // 구 활성 슬롯 정지 (PRIMED/WARMING 공통)
+        try {
+          if (player && typeof player.stopVideo === "function") player.stopVideo();
+        } catch (_) {}
+        dual.activeSlot = sb;
+        player = sp;
+        dualApplyZ();
+        try {
+          sp.unMute();
+          if (dual.savedVolume >= 0) sp.setVolume(dual.savedVolume);
+          if (prevState === "PRIMED") sp.playVideo();
+        } catch (_) {}
+        dualClearTtl();
+        dual.standbyState = "IDLE";
+        dual.standbyVid = "";
+        dual.warmStartAt = 0;
+        dual.primedAt = 0;
+        if (isManual) {
+          dual.endedAt = Date.now();
+          dualLog("MANUAL_HANDOVER", { vid: target.id, standbyState: prevState, vis: document.visibilityState });
         }
-        if (dual.standbyState === "WARMING") {
-          // (b) WARMING 중 종료: 취소하지 않고 스왑 + unMute만 — 남은 백오프는 계속 진행
-          dual.activeSlot = sb;
-          player = sp;
-          dualApplyZ();
-          try {
-            sp.unMute();
-          } catch (_) {}
-          dual.pendingHandoverVid = t.id;
-          selectTrack(currentIndex + 1, true, true);
-          return true;
-        }
-        return false;
+        dual.pendingHandoverVid = handoverRefVid || target.id;
+        selectTrack(normIdx, true, true);
+        return true;
       }
+
+      // [PREWARM] 수동 트랙 이동 헬퍼: 목표 곡이 이미 PRIMED/WARMING 중이면 폐기 대신 즉시 재사용
+      function selectTrackManual(idx) {
+        if (tracks.length === 0) return;
+        const normIdx = ((idx % tracks.length) + tracks.length) % tracks.length;
+        const target = tracks[normIdx];
+        if (
+          dual.enabled &&
+          target &&
+          (dual.standbyState === "PRIMED" || dual.standbyState === "WARMING") &&
+          dual.standbyVid === target.id &&
+          dualPromoteStandby(normIdx, target.id, true)
+        ) {
+          return;
+        }
+        dualCancelStandby();
+        selectTrack(normIdx, true);
+      }
+
+      // [PREWARM] 활성 곡 ENDED 처리: (a) PRIMED handover / (b) WARMING 중 스왑 / (c) false = 단일 로드 폴백
+      function dualHandleActiveEnded(t) {
+        if (!dual.enabled || !t) return false;
+        dualLog("ACTIVE_ENDED", { vid: t.id, standbyState: dual.standbyState, vis: document.visibilityState });
+        dual.endedAt = Date.now();
+        // [PREWARM] 가드는 "standby가 기대한 다음 곡으로 여전히 프리밍되어 있는가" 검증 —
+        // 종료된 곡(t.id)이 아니라 다음 곡(dualNextVideoId())과 비교해야 한다.
+        if (dual.standbyVid !== dualNextVideoId()) return false;
+        return dualPromoteStandby(currentIndex + 1, t.id, false);
+      }
+
       // [PREWARM] 겹친 듀얼 슬롯 iframe 생성 (display/visibility 숨김 금지 — z-index + pointer-events만)
       function dualCreateSlotIframe(slotKey, videoId, params) {
         const iframe = document.createElement("iframe");
         iframe.id = "yt-player-" + slotKey;
         iframe.title = "YouTube Art Track Player (" + slotKey + ")";
         iframe.className = "dual-slot";
-        iframe.width = "360";
-        iframe.height = "203";
+        const isWideNow = playerMountEl.classList.contains("wide");
+        iframe.width = isWideNow ? "360" : "224";
+        iframe.height = isWideNow ? "203" : "224";
         iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
         iframe.setAttribute(
           "allow",
@@ -3472,25 +3535,60 @@
         return iframe;
       }
 
-      // [PREWARM] 듀얼 마운트: firstId로 iframe 2개 생성(slot-b는 CUED 대기) 후 YT.Player a/b 구성
+      // [PREWARM] slot-b 지연 마운트 (slot-a 첫 PLAYING 이후 유휴 시점에 실행)
+      function dualMountStandbySlot() {
+        if (!dual.enabled || dual.standbyMounted) return;
+        if (!window.YT || !window.YT.Player || !dual.mountParams) return;
+        dualClearLazyMount();
+        const vid = dual.mountFirstId || (tracks[currentIndex] ? tracks[currentIndex].id : "");
+        if (!vid) return;
+        dual.standbyMounted = true;
+        dual.ready.b = false;
+        dual.iframes.b = dualCreateSlotIframe("b", vid, dual.mountParams);
+        dual.players.b = new window.YT.Player(dual.iframes.b, {
+          events: buildYouTubeSlotEvents("b")
+        });
+        dualApplyZ();
+        appendLog("[PREWARM] slot-b 지연 마운트 완료 (standby=b)");
+      }
+
+      function dualScheduleStandbyMount() {
+        if (!dual.enabled || dual.standbyMounted || dual.lazyMountTimerId !== null) return;
+        const run = () => {
+          dual.lazyMountTimerId = null;
+          dual.lazyMountUsesIdle = false;
+          dualMountStandbySlot();
+        };
+        if (typeof window.requestIdleCallback === "function") {
+          dual.lazyMountUsesIdle = true;
+          dual.lazyMountTimerId = window.requestIdleCallback(run, { timeout: 1500 });
+        } else {
+          dual.lazyMountUsesIdle = false;
+          dual.lazyMountTimerId = setTimeout(run, 0);
+        }
+      }
+
+      // [PREWARM] 듀얼 마운트: 콜드 스타트 부하 절감을 위해 slot-a만 먼저 마운트하고 slot-b는 첫 PLAYING 직후 지연 마운트
       function dualMountSlots(firstId, params) {
         dual.enabled = true;
         dual.activeSlot = "a";
         dual.ready.a = false;
         dual.ready.b = false;
+        dual.iframes.b = null;
+        dual.players.b = null;
+        dual.standbyMounted = false;
+        dual.mountFirstId = firstId;
+        dual.mountParams = params;
+        dualClearLazyMount();
         dualResetAll();
         dual.iframes.a = dualCreateSlotIframe("a", firstId, params);
-        dual.iframes.b = dualCreateSlotIframe("b", firstId, params);
         dual.players.a = new window.YT.Player(dual.iframes.a, {
           events: buildYouTubeSlotEvents("a")
-        });
-        dual.players.b = new window.YT.Player(dual.iframes.b, {
-          events: buildYouTubeSlotEvents("b")
         });
         player = dual.players.a;
         dualApplyZ();
         dualStartPoller();
-        appendLog("[PREWARM] 듀얼 iframe 마운트 완료 (active=a, standby=b)");
+        appendLog("[PREWARM] 듀얼 iframe 초기 마운트 완료 (active=a, standby=b 지연 대기)");
       }
       // [PREWARM] 슬롯별 이벤트 빌더 — standby: 상태 머신으로만 / active: 기존 로직 + handover 진단
       function buildYouTubeSlotEvents(slotKey) {
@@ -3550,21 +3648,19 @@
                 dualLog("HANDOVER_PLAYING", { vid: t.id, gapMs: gapMs, vis: document.visibilityState });
                 dual.pendingHandoverVid = "";
               }
-              if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
-                try { window.AndroidPlayerBridge.onPlaybackStateChanged(true); } catch (_) {}
+              // [PREWARM] slot-a 첫 PLAYING 진입 직후 유휴 시점에 slot-b 지연 마운트
+              if (dual.enabled && !dual.standbyMounted && dual.lazyMountTimerId === null) {
+                dualScheduleStandbyMount();
               }
+              notifyAndroidPlaybackState(true);
             } else if (e.data === window.YT.PlayerState.BUFFERING) {
               syncVideoQualityFromPlayer();
             } else if (e.data === window.YT.PlayerState.PAUSED) {
-              if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
-                try { window.AndroidPlayerBridge.onPlaybackStateChanged(false); } catch (_) {}
-              }
+              notifyAndroidPlaybackState(false);
             } else if (e.data === window.YT.PlayerState.CUED) {
               syncDurationFromPlayer();
             } else if (e.data === window.YT.PlayerState.ENDED) {
-              if (window.AndroidPlayerBridge && typeof window.AndroidPlayerBridge.onPlaybackStateChanged === "function") {
-                try { window.AndroidPlayerBridge.onPlaybackStateChanged(false); } catch (_) {}
-              }
+              // [PREWARM] P0-3: 자동 전환/핸드오버 진입 시 onPlaybackStateChanged(false) 즉시 호출 유예
               appendLog(t.rank + "위 재생 완료 → 다음 곡 이동");
               // [PREWARM] 듀얼 handover를 먼저 시도하고, 실패 시 기존 단일 로드 폴백
               if (!dualHandleActiveEnded(t)) {
@@ -3573,8 +3669,9 @@
             }
           },
           onError: (e) => {
-            // [PREWARM] standby 슬롯 오류: 자동 스킵 로직 없이 IDLE로만 리셋
+            // [PREWARM] standby 슬롯 오류: 자동 스킵 로직 없이 IDLE로만 리셋 + failedVid 기록으로 재시도 폭주 차단
             if (slotKey !== dual.activeSlot) {
+              const errVid = dual.standbyVid;
               dualClearTtl();
               const sp = dual.players[slotKey];
               try {
@@ -3584,6 +3681,10 @@
               dual.standbyVid = "";
               dual.warmStartAt = 0;
               dual.primedAt = 0;
+              if (errVid) {
+                dual.failedVid = errVid;
+                dualLog("WARMUP_ERROR", { vid: errVid, code: e && e.data, vis: document.visibilityState });
+              }
               return;
             }
             const t = tracks[currentIndex];
@@ -3608,9 +3709,12 @@
                   selectTrack(currentIndex + 1, true);
                 }, 1200);
               } else {
+                notifyAndroidPlaybackState(false);
                 showToast("모든 트랙이 재생 불가 상태여서 자동 스킵을 중단했습니다.", 2500);
                 appendLog("모든 수록곡의 임베드 재생이 제한되어 자동 스킵을 중단했습니다.");
               }
+            } else {
+              notifyAndroidPlaybackState(false);
             }
           }
         };
@@ -3707,8 +3811,9 @@
         return true;
       }
 
-      function applyNewTrackList(newTracks, updateUrl) {
+      function applyNewTrackList(newTracks, updateUrl, autoPlay) {
         dualCancelStandby();
+        dual.failedVid = "";
         tracks = newTracks;
         currentIndex = 0;
         consecutiveErrors = 0;
@@ -3729,7 +3834,11 @@
 
         if (isHttpOrigin || forceEmbedInLocal) {
           if (isPlayerReady && player) {
-            player.cueVideoById(tracks[0].id);
+            if (autoPlay) {
+              player.loadVideoById(tracks[0].id);
+            } else {
+              player.cueVideoById(tracks[0].id);
+            }
           } else {
             requestYouTubeApi();
           }
@@ -3741,14 +3850,12 @@
       // 컨트롤 이벤트 바인딩
       prevBtn.addEventListener("click", () => {
         consecutiveErrors = 0;
-        dualCancelStandby();
-        selectTrack(currentIndex - 1, true);
+        selectTrackManual(currentIndex - 1);
       });
 
       nextBtn.addEventListener("click", () => {
         consecutiveErrors = 0;
-        dualCancelStandby();
-        selectTrack(currentIndex + 1, true);
+        selectTrackManual(currentIndex + 1);
       });
 
       toggleBtn.addEventListener("click", () => {
@@ -3778,11 +3885,13 @@
           sizeToggleBtn.setAttribute("title", tip);
           sizeToggleBtn.setAttribute("aria-label", tip);
         }
-        const ytIframe = document.getElementById("yt-player");
-        if (ytIframe) {
-          ytIframe.width = isWide ? "360" : "224";
-          ytIframe.height = isWide ? "203" : "224";
-        }
+        ["yt-player", "yt-player-a", "yt-player-b"].forEach((id) => {
+          const ytIframe = document.getElementById(id);
+          if (ytIframe) {
+            ytIframe.width = isWide ? "360" : "224";
+            ytIframe.height = isWide ? "203" : "224";
+          }
+        });
         if (persist) {
           try {
             window.localStorage.setItem(ASPECT_STORAGE_KEY, nextMode);
@@ -4065,12 +4174,12 @@
 
       // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
       const APK_DISMISS_KEY = "hq_dismissed_apk_code_v1";
-      const APK_DEFAULT_DOWNLOAD_URL = "https://hq-player.pages.dev/hq-player.apk?v=1.0.8";
+      const APK_DEFAULT_DOWNLOAD_URL = "https://hq-player.pages.dev/hq-player.apk?v=1.0.9";
       const APK_RELEASE_CHECK_INTERVAL_MS = 30 * 60 * 1000;
       let latestApkRelease = {
-        versionCode: 9,
-        versionName: "1.0.8",
-        note: "Cloudflare Pages(hq-player.pages.dev) 기본 도메인 전환 및 GitHub Pages(10kpro) 듀얼 호스트·딥링크 지원",
+        versionCode: 10,
+        versionName: "1.0.9",
+        note: "[PREWARM] 이중 iframe 상태 머신 보강·백그라운드 슬립 보호(30s) 및 UI 정리",
         downloadUrl: APK_DEFAULT_DOWNLOAD_URL
       };
       let lastApkReleaseCheckAt = 0;
@@ -4116,8 +4225,8 @@
       function renderApkUpdateUi() {
         const installed = getInstalledAndroidVersion();
         const hasBridge = Boolean(installed);
-        const targetCode = Number(latestApkRelease.versionCode || 8);
-        const targetName = String(latestApkRelease.versionName || "1.0.7");
+        const targetCode = Number(latestApkRelease.versionCode || 10);
+        const targetName = String(latestApkRelease.versionName || "1.0.9");
         const targetNote = String(latestApkRelease.note || "최신 안정화 및 기능 개선 버전이 출시되었습니다.");
         const targetUrl = String(latestApkRelease.downloadUrl || APK_DEFAULT_DOWNLOAD_URL);
         const isOutdated = Boolean(installed && installed.code < targetCode);
@@ -4208,7 +4317,7 @@
       if (apkUpdateDismissBtnEl && apkUpdateBarEl) {
         apkUpdateDismissBtnEl.addEventListener("click", () => {
           try {
-            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 8));
+            window.localStorage.setItem(APK_DISMISS_KEY, String(latestApkRelease.versionCode || 10));
           } catch (_) {}
           apkUpdateBarEl.style.display = "none";
           syncTopNoticeLayout();

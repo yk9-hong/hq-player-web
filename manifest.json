@@ -17,9 +17,9 @@
     }
   ],
   "apk_release": {
-    "versionCode": 9,
-    "versionName": "1.0.8",
-    "note": "Cloudflare Pages(hq-player.pages.dev) 기본 도메인 전환 및 GitHub Pages(10kpro) 듀얼 호스트·딥링크 지원",
-    "downloadUrl": "https://hq-player.pages.dev/hq-player.apk?v=1.0.8"
+    "versionCode": 10,
+    "versionName": "1.0.9",
+    "note": "[PREWARM] 이중 iframe 상태 머신 보강·백그라운드 슬립 보호(30s) 및 UI 정리",
+    "downloadUrl": "https://hq-player.pages.dev/hq-player.apk?v=1.0.9"
   }
 }

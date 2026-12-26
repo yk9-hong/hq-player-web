@@ -950,11 +950,11 @@
     <!-- Android 앱 구버전 사용 시 표시되는 새 버전 업데이트 안내 배너 (일반 브라우저 및 최신 버전에서는 자동 숨김) -->
     <div id="apk-update-bar" class="notice notice-update" style="display:none;">
       <div>
-        <strong id="apk-update-title">새 앱 업데이트 (v1.0.7) 출시:</strong>
-        <span id="apk-update-note">무광고 ON 매 곡 버퍼링 지연 해소(fetch/XHR/ytcfg 프루닝·JSON 빈 응답·배속 폴백) 및 UI 개선</span>
+        <strong id="apk-update-title">새 앱 업데이트 (v1.0.8) 출시:</strong>
+        <span id="apk-update-note">Cloudflare Pages(hq-player.pages.dev) 기본 도메인 전환 및 GitHub Pages(10kpro) 듀얼 호스트·딥링크 지원</span>
       </div>
       <div class="notice-actions">
-        <a id="apk-update-btn" class="btn btn-primary" href="https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.7" style="flex:1;">새 버전 다운로드 · 업데이트</a>
+        <a id="apk-update-btn" class="btn btn-primary" href="https://hq-player.pages.dev/hq-player.apk?v=1.0.8" style="flex:1;">새 버전 다운로드 · 업데이트</a>
         <button id="apk-update-dismiss-btn" type="button" style="flex-shrink:0;">나중에</button>
       </div>
     </div>
@@ -977,7 +977,7 @@
 
     <!-- 1차 방어선: JS가 막힌 스마트폰 기본 HTML 뷰어에서도 즉시 표시되는 안내 배너 (HTTP/HTTPS 정상 실행 시 JS가 자동 숨김) -->
     <div id="env-notice" class="notice">
-      <strong>기본 HTML 뷰어(자바스크립트 제한 환경) 안내:</strong> 스마트폰 파일 앱에서 직접 열면 기본 뷰어가 스크립트와 임베드 플레이어를 차단합니다. 지금 화면에서도 상단의 <strong>유튜브에서 연속 재생 열기</strong> 버튼은 바로 작동하며, 자체 연속 재생 플레이어를 쓰려면 <strong>Chrome/브라우저에서 <code>https://yk9-hong.github.io/hq-player-web/</code> 주소(또는 <code>?ids=...</code> 공유 링크)로 접속</strong>하세요.
+      <strong>기본 HTML 뷰어(자바스크립트 제한 환경) 안내:</strong> 스마트폰 파일 앱에서 직접 열면 기본 뷰어가 스크립트와 임베드 플레이어를 차단합니다. 지금 화면에서도 상단의 <strong>유튜브에서 연속 재생 열기</strong> 버튼은 바로 작동하며, 자체 연속 재생 플레이어를 쓰려면 <strong>Chrome/브라우저에서 <code>https://hq-player.pages.dev/</code> 주소(또는 <code>?ids=...</code> 공유 링크)로 접속</strong>하세요.
     </div>
 
     <!-- 임베드 플레이어 영역 (정적 폴백 내장 -> JS 실행 시 환경에 맞게 마운트) -->
@@ -1822,9 +1822,9 @@
       const META_CACHE_KEY = "hq_arttrack_meta_cache_v1";
       const QUALITY_GUIDE_KEY = "hq_quality_guide_done_v1";
       const ASPECT_STORAGE_KEY = "hq_player_aspect_v1";
-      const WEB_APP_VERSION = "v1.0.7";
-      const WEB_BUILD_DATE = "2026.12.24";
-      const APP_CREATOR = "yk9-hong";
+      const WEB_APP_VERSION = "v1.0.8";
+      const WEB_BUILD_DATE = "2026.12.26";
+      const APP_CREATOR = "10kpro";
       const QUALITY_LABELS = {
         tiny: "144p",
         small: "240p",
@@ -1864,7 +1864,7 @@
         if (!nk || nk === "custom") return false;
         return PRESET_CHART_KEYS.has(nk) || Boolean(remoteChartsData && Object.prototype.hasOwnProperty.call(remoteChartsData, nk));
       }
-      const HOSTED_BASE_URL = "https://yk9-hong.github.io/hq-player-web/";
+      const HOSTED_BASE_URL = "https://hq-player.pages.dev/";
       const DEFAULT_TRACK_MAP = new Map(DEFAULT_TRACKS.map((t) => [t.id, t]));
       const isHttpOrigin = window.location.protocol === "http:" || window.location.protocol === "https:";
       const SUPPORTS_OPUS = (() => {
@@ -4060,17 +4060,17 @@
         envNoticeEl.innerHTML =
           "현재 <strong>로컬 경로(<code>" +
           window.location.protocol +
-          "</code>)</strong>에서 열려 있습니다. 자바스크립트 기능(목록 적용·전용 링크 생성·곡별 새 탭 열기)은 정상 작동하지만, 유튜브 임베드는 HTTP Referer 부재로 <strong>오류 153</strong>이 발생합니다. 임베드 연속 재생을 쓰려면 <strong><code>https://yk9-hong.github.io/hq-player-web/</code> 배포 주소(또는 <code>?ids=...</code>)</strong>로 접속하세요.";
+          "</code>)</strong>에서 열려 있습니다. 자바스크립트 기능(목록 적용·전용 링크 생성·곡별 새 탭 열기)은 정상 작동하지만, 유튜브 임베드는 HTTP Referer 부재로 <strong>오류 153</strong>이 발생합니다. 임베드 연속 재생을 쓰려면 <strong><code>https://hq-player.pages.dev/</code> 배포 주소(또는 <code>?ids=...</code>)</strong>로 접속하세요.";
       }
 
       // Android 앱(BackgroundWebView) 네이티브 미디어 세션 연동 훅
       const APK_DISMISS_KEY = "hq_dismissed_apk_code_v1";
-      const APK_DEFAULT_DOWNLOAD_URL = "https://github.com/yk9-hong/hq-player-web/raw/main/hq-player.apk?v=1.0.7";
+      const APK_DEFAULT_DOWNLOAD_URL = "https://hq-player.pages.dev/hq-player.apk?v=1.0.8";
       const APK_RELEASE_CHECK_INTERVAL_MS = 30 * 60 * 1000;
       let latestApkRelease = {
-        versionCode: 8,
-        versionName: "1.0.7",
-        note: "무광고 ON 매 곡 버퍼링 지연 해소(fetch/XHR/ytcfg 프루닝·JSON 빈 응답·배속 폴백) 및 UI 개선",
+        versionCode: 9,
+        versionName: "1.0.8",
+        note: "Cloudflare Pages(hq-player.pages.dev) 기본 도메인 전환 및 GitHub Pages(10kpro) 듀얼 호스트·딥링크 지원",
         downloadUrl: APK_DEFAULT_DOWNLOAD_URL
       };
       let lastApkReleaseCheckAt = 0;

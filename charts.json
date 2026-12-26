@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:38:15+09:00",
+  "updatedAt": "2026-12-26T09:57:24+09:00",
   "date": "2026-12-26",
   "refreshCycleHours": 3,
   "now_weekly_updated_at": "2026-12-22T04:12:24+09:00",
@@ -567,7 +567,7 @@
       "label": "YT Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-26",
-      "updatedAt": "2026-12-26T06:38:15+09:00",
+      "updatedAt": "2026-12-26T09:57:24+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -727,7 +727,7 @@
           "id": "rV-gewuig78",
           "artist": "IVE",
           "title": "Looks Can Kill",
-          "distributor": "The Orchard Enterprises",
+          "distributor": "IVE - Topic",
           "duration": "3:16",
           "audioSpec": ""
         },
@@ -1125,7 +1125,7 @@
       "label": "Apple Music 한국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-26",
-      "updatedAt": "2026-12-26T06:38:15+09:00",
+      "updatedAt": "2026-12-26T09:57:24+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1165,21 +1165,21 @@
         },
         {
           "rank": 5,
-          "id": "Z0ajuTaHBtM",
-          "artist": "Bobby Helms",
-          "title": "Jingle Bell Rock",
-          "distributor": "Universal Music Group",
-          "duration": "2:11",
-          "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
-        },
-        {
-          "rank": 6,
           "id": "qsqvJpOgrWw",
           "artist": "아일릿",
           "title": "체포하겠어",
           "distributor": "HYBE",
           "duration": "3:02",
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
+        },
+        {
+          "rank": 6,
+          "id": "Z0ajuTaHBtM",
+          "artist": "Bobby Helms",
+          "title": "Jingle Bell Rock",
+          "distributor": "Universal Music Group",
+          "duration": "2:11",
+          "audioSpec": "opus 251 (48kHz · 104kbps · 1.6MB)"
         },
         {
           "rank": 7,
@@ -1192,21 +1192,21 @@
         },
         {
           "rank": 8,
-          "id": "2TEAh5SHZGs",
-          "artist": "Ariana Grande",
-          "title": "Santa Tell Me",
-          "distributor": "Universal Music Group",
-          "duration": "3:25",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
-        },
-        {
-          "rank": 9,
           "id": "12s3TIigzeI",
           "artist": "코드 쿤스트 & 정국",
           "title": "Love is Blind",
           "distributor": "Kakao Entertainment",
           "duration": "3:18",
           "audioSpec": "opus 251 (48kHz · 129kbps · 3.0MB)"
+        },
+        {
+          "rank": 9,
+          "id": "2TEAh5SHZGs",
+          "artist": "Ariana Grande",
+          "title": "Santa Tell Me",
+          "distributor": "Universal Music Group",
+          "duration": "3:25",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.3MB)"
         },
         {
           "rank": 10,
@@ -1246,15 +1246,6 @@
         },
         {
           "rank": 14,
-          "id": "1HP8V9NIiDc",
-          "artist": "Sia",
-          "title": "Snowman",
-          "distributor": "Monkey Puzzle/Atlantic",
-          "duration": "3:00",
-          "audioSpec": "opus 251 (48kHz · 137kbps · 2.9MB)"
-        },
-        {
-          "rank": 15,
           "id": "CgmGJZjLmes",
           "artist": "팀",
           "title": "사랑한 만큼",
@@ -1263,22 +1254,31 @@
           "audioSpec": "opus 251 (48kHz · 137kbps · 4.6MB)"
         },
         {
-          "rank": 16,
-          "id": "CHBGHjOWnm4",
-          "artist": "머무르",
-          "title": "꿈꾸던 어른이 되었나요?",
-          "distributor": "ALOADED AB",
-          "duration": "4:09",
-          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
+          "rank": 15,
+          "id": "1HP8V9NIiDc",
+          "artist": "Sia",
+          "title": "Snowman",
+          "distributor": "Monkey Puzzle/Atlantic",
+          "duration": "3:00",
+          "audioSpec": "opus 251 (48kHz · 137kbps · 2.9MB)"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "id": "CqQJVpO5vbQ",
           "artist": "검정치마",
           "title": "Ling Ling",
           "distributor": "Genie Music",
           "duration": "3:49",
           "audioSpec": "opus 251 (48kHz · 131kbps · 3.6MB)"
+        },
+        {
+          "rank": 17,
+          "id": "CHBGHjOWnm4",
+          "artist": "머무르",
+          "title": "꿈꾸던 어른이 되었나요?",
+          "distributor": "ALOADED AB",
+          "duration": "4:09",
+          "audioSpec": "opus 251 (48kHz · 136kbps · 4.0MB)"
         },
         {
           "rank": 18,
@@ -1336,24 +1336,6 @@
         },
         {
           "rank": 24,
-          "id": "Mur4L2B2lwE",
-          "artist": "성시경, 박효신, 이석훈, 서인국 & VIXX",
-          "title": "크리스마스니까",
-          "distributor": "Kakao Entertainment",
-          "duration": "3:46",
-          "audioSpec": ""
-        },
-        {
-          "rank": 25,
-          "id": "9JQU_3Mx6xY",
-          "artist": "Andy Williams",
-          "title": "It's the Most Wonderful Time of the Year",
-          "distributor": "Columbia/Legacy",
-          "duration": "2:32",
-          "audioSpec": "opus 251 (48kHz · 130kbps · 2.3MB)"
-        },
-        {
-          "rank": 26,
           "id": "InCd0ElKUAQ",
           "artist": "최정철",
           "title": "사랑은 왜 해",
@@ -1362,7 +1344,34 @@
           "audioSpec": "opus 251 (48kHz · 137kbps · 3.9MB)"
         },
         {
+          "rank": 25,
+          "id": "Mur4L2B2lwE",
+          "artist": "성시경, 박효신, 이석훈, 서인국 & VIXX",
+          "title": "크리스마스니까",
+          "distributor": "Kakao Entertainment",
+          "duration": "3:46",
+          "audioSpec": ""
+        },
+        {
+          "rank": 26,
+          "id": "9JQU_3Mx6xY",
+          "artist": "Andy Williams",
+          "title": "It's the Most Wonderful Time of the Year",
+          "distributor": "Columbia/Legacy",
+          "duration": "2:32",
+          "audioSpec": "opus 251 (48kHz · 130kbps · 2.3MB)"
+        },
+        {
           "rank": 27,
+          "id": "-_r_Y5nuHlo",
+          "artist": "검정치마",
+          "title": "한시 오분 (1:05)",
+          "distributor": "YG PLUS",
+          "duration": "4:00",
+          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
+        },
+        {
+          "rank": 28,
           "id": "ytENsphA_BI",
           "artist": "Alessia Cara",
           "title": "Make It to Christmas",
@@ -1371,22 +1380,13 @@
           "audioSpec": ""
         },
         {
-          "rank": 28,
+          "rank": 29,
           "id": "1uDzUPzS2w8",
           "artist": "리센느",
           "title": "LOVE ATTACK",
           "distributor": "Kakao Entertainment",
           "duration": "3:02",
           "audioSpec": "opus 251 (48kHz · 131kbps · 2.8MB)"
-        },
-        {
-          "rank": 29,
-          "id": "-_r_Y5nuHlo",
-          "artist": "검정치마",
-          "title": "한시 오분 (1:05)",
-          "distributor": "YG PLUS",
-          "duration": "4:00",
-          "audioSpec": "opus 251 (48kHz · 135kbps · 3.9MB)"
         },
         {
           "rank": 30,
@@ -1404,7 +1404,7 @@
       "label": "Apple Music 미국 Top 30",
       "refreshPolicy": "3h",
       "updated": "2026-12-26",
-      "updatedAt": "2026-12-26T06:38:15+09:00",
+      "updatedAt": "2026-12-26T09:57:24+09:00",
       "tracks": [
         {
           "rank": 1,
@@ -1525,21 +1525,21 @@
         },
         {
           "rank": 14,
-          "id": "MLrx0P8p_s8",
-          "artist": "Wham!",
-          "title": "Last Christmas (Single Version)",
-          "distributor": "Epic",
-          "duration": "4:47",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
-        },
-        {
-          "rank": 15,
           "id": "5LUfDEATQHM",
           "artist": "Eagles",
           "title": "Please Come Home for Christmas",
           "distributor": "Rhino/Elektra",
           "duration": "3:00",
           "audioSpec": "opus 251 (48kHz · 143kbps · 3.0MB)"
+        },
+        {
+          "rank": 15,
+          "id": "MLrx0P8p_s8",
+          "artist": "Wham!",
+          "title": "Last Christmas (Single Version)",
+          "distributor": "Epic",
+          "duration": "4:47",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 4.6MB)"
         },
         {
           "rank": 16,
@@ -1552,24 +1552,15 @@
         },
         {
           "rank": 17,
-          "id": "CmIBl7P71ew",
-          "artist": "José Feliciano",
-          "title": "Feliz Navidad",
-          "distributor": "Sony Music Catalog",
-          "duration": "3:03",
-          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
+          "id": "Wi4sYuhpeEw",
+          "artist": "Stevie Wonder",
+          "title": "What Christmas Means To Me",
+          "distributor": "Universal Music Group",
+          "duration": "2:28",
+          "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
         },
         {
           "rank": 18,
-          "id": "2pPhuG_VJgA",
-          "artist": "Jonas Brothers",
-          "title": "Like It's Christmas",
-          "distributor": "Universal Music Group",
-          "duration": "3:21",
-          "audioSpec": "opus 251 (48kHz · 140kbps · 3.3MB)"
-        },
-        {
-          "rank": 19,
           "id": "RQIhtiP2iRc",
           "artist": "Justin Bieber",
           "title": "Mistletoe",
@@ -1578,13 +1569,22 @@
           "audioSpec": "opus 251 (48kHz · 136kbps · 3.0MB)"
         },
         {
-          "rank": 20,
-          "id": "Wi4sYuhpeEw",
-          "artist": "Stevie Wonder",
-          "title": "What Christmas Means To Me",
+          "rank": 19,
+          "id": "2pPhuG_VJgA",
+          "artist": "Jonas Brothers",
+          "title": "Like It's Christmas",
           "distributor": "Universal Music Group",
-          "duration": "2:28",
-          "audioSpec": "opus 251 (48kHz · 131kbps · 2.3MB)"
+          "duration": "3:21",
+          "audioSpec": "opus 251 (48kHz · 140kbps · 3.3MB)"
+        },
+        {
+          "rank": 20,
+          "id": "CmIBl7P71ew",
+          "artist": "José Feliciano",
+          "title": "Feliz Navidad",
+          "distributor": "Sony Music Catalog",
+          "duration": "3:03",
+          "audioSpec": "opus 251 (48kHz · 133kbps · 2.9MB)"
         },
         {
           "rank": 21,
@@ -1624,21 +1624,21 @@
         },
         {
           "rank": 25,
-          "id": "UF19hswQUq4",
-          "artist": "Doris Day",
-          "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
-          "distributor": "Legacy/Columbia",
-          "duration": "2:37",
-          "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
-        },
-        {
-          "rank": 26,
           "id": "as5K53VFLzc",
           "artist": "Eartha Kitt",
           "title": "Santa Baby (Remastered 2001)",
           "distributor": "RCA Records Label",
           "duration": "3:26",
           "audioSpec": "opus 251 (48kHz · 115kbps · 2.8MB)"
+        },
+        {
+          "rank": 26,
+          "id": "UF19hswQUq4",
+          "artist": "Doris Day",
+          "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+          "distributor": "Legacy/Columbia",
+          "duration": "2:37",
+          "audioSpec": "opus 251 (48kHz · 114kbps · 2.1MB)"
         },
         {
           "rank": 27,
